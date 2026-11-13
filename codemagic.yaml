@@ -48,6 +48,12 @@ workflows:
           set -e
           xcode-project use-profiles --project "Unity-iPhone.xcodeproj"
 
+      - name: Set UnityRuntime MinimumOSVersion to 26.0
+        script: |
+          set -e
+          /usr/libexec/PlistBuddy -c "Set :MinimumOSVersion 26.0" Frameworks/UnityRuntime.framework/Info.plist
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" Frameworks/UnityRuntime.framework/Info.plist
+
       - name: Build iOS ipa
         script: |
           set -e
