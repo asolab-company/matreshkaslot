@@ -12,6 +12,13 @@ workflows:
         - Matreshka
 
     scripts:
+      - name: Pull Git LFS files
+        script: |
+          set -e
+          git lfs install
+          git lfs pull
+          ls -lh Frameworks/UnityRuntime.framework/UnityRuntime
+
       - name: Sanity check env
         script: |
           set -e
@@ -45,7 +52,7 @@ workflows:
         script: |
           set -e
           xcode-project build-ipa \
-            --workspace "Unity-iPhone.xcodeproj" \
+            --project "Unity-iPhone.xcodeproj" \
             --scheme "Unity-iPhone" \
             --config Release
 
