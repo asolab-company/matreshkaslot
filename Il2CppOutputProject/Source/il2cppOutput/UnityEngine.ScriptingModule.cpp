@@ -298,6 +298,7 @@ struct RejectDragAndDropMaterial_t0D5DDEA64ADC71FAAC55863ECEC68D1191027445  : pu
 };
 struct RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
 {
+	String_t* ___U3CNameU3Ek__BackingField;
 	bool ___U3COptionalU3Ek__BackingField;
 	bool ___U3CGenerateProxyU3Ek__BackingField;
 };
@@ -649,6 +650,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B SystemReflectionMarshalling_UnmarshalRuntimeTypeHandle_m6C8FDF990AC7ACFB505BFF67D4777D7E67AB8BB5 (intptr_t ___0_handlePtr, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UsedByNativeCodeAttribute_set_Name_m09634BC24D79F3A31969848ADB7C82072A8D5494_inline (UsedByNativeCodeAttribute_tED735F025C1CC74BAA6B34A9BD2FC7CB1CB74BFE* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute_set_Name_m99F533EEADEACAF185EA404C0920B689DC94A623_inline (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, String_t* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute_set_Optional_mCFD7F94B50EEDB547C839C503F9676CB2E047B0D_inline (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, bool ___0_value, const RuntimeMethod* method) ;
 #ifdef __clang__
 #pragma clang diagnostic push
@@ -2136,12 +2138,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute__ctor_m85C
 		return;
 	}
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute__ctor_m999CC5AAA2D52BC7BD717C9D4E822157210F2D66 (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		String_t* L_0 = ___0_name;
+		RequiredByNativeCodeAttribute_set_Name_m99F533EEADEACAF185EA404C0920B689DC94A623_inline(__this, L_0, NULL);
+		return;
+	}
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute__ctor_m4E90B21E31D7E7A19B6BB7FB6F7094EF26417BBE (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, bool ___0_optional, const RuntimeMethod* method) 
 {
 	{
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
 		bool L_0 = ___0_optional;
 		RequiredByNativeCodeAttribute_set_Optional_mCFD7F94B50EEDB547C839C503F9676CB2E047B0D_inline(__this, L_0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute_set_Name_m99F533EEADEACAF185EA404C0920B689DC94A623 (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___0_value;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
@@ -2307,6 +2327,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 	}
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UsedByNativeCodeAttribute_set_Name_m09634BC24D79F3A31969848ADB7C82072A8D5494_inline (UsedByNativeCodeAttribute_tED735F025C1CC74BAA6B34A9BD2FC7CB1CB74BFE* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___0_value;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RequiredByNativeCodeAttribute_set_Name_m99F533EEADEACAF185EA404C0920B689DC94A623_inline (RequiredByNativeCodeAttribute_tC3699422778E86188FB8C37313809DF50628C1A5* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
 		String_t* L_0 = ___0_value;

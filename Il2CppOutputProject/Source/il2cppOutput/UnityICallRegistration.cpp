@@ -670,6 +670,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Animator_get_hasBoundPlayables_Injected();
 		Register_UnityEngine_Animator_get_hasBoundPlayables_Injected();
 
+		//System.Boolean UnityEngine.Animator::get_logWarnings_Injected(System.IntPtr)
+		void Register_UnityEngine_Animator_get_logWarnings_Injected();
+		Register_UnityEngine_Animator_get_logWarnings_Injected();
+
 		//System.Int32 UnityEngine.Animator::StringToHash_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Animator_StringToHash_Injected();
 		Register_UnityEngine_Animator_StringToHash_Injected();
@@ -681,6 +685,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Animator::SetTriggerString_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Animator_SetTriggerString_Injected();
 		Register_UnityEngine_Animator_SetTriggerString_Injected();
+
+		//System.Void UnityEngine.Animator::set_logWarnings_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Animator_set_logWarnings_Injected();
+		Register_UnityEngine_Animator_set_logWarnings_Injected();
 
 	//End Registrations for type : UnityEngine.Animator
 
@@ -1166,6 +1174,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Camera_set_rect_Injected();
 		Register_UnityEngine_Camera_set_rect_Injected();
 
+		//System.Void UnityEngine.Camera::set_stereoTargetEyeInternal_Injected(System.IntPtr,UnityEngine.StereoTargetEyeMask)
+		void Register_UnityEngine_Camera_set_stereoTargetEyeInternal_Injected();
+		Register_UnityEngine_Camera_set_stereoTargetEyeInternal_Injected();
+
 		//System.Void UnityEngine.Camera::set_targetTexture_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_Camera_set_targetTexture_Injected();
 		Register_UnityEngine_Camera_set_targetTexture_Injected();
@@ -1189,6 +1201,10 @@ void RegisterAllStrippedInternalCalls()
 		//UnityEngine.Rendering.OpaqueSortMode UnityEngine.Camera::get_opaqueSortMode_Injected(System.IntPtr)
 		void Register_UnityEngine_Camera_get_opaqueSortMode_Injected();
 		Register_UnityEngine_Camera_get_opaqueSortMode_Injected();
+
+		//UnityEngine.StereoTargetEyeMask UnityEngine.Camera::get_stereoTargetEyeInternal_Injected(System.IntPtr)
+		void Register_UnityEngine_Camera_get_stereoTargetEyeInternal_Injected();
+		Register_UnityEngine_Camera_get_stereoTargetEyeInternal_Injected();
 
 	//End Registrations for type : UnityEngine.Camera
 
@@ -1485,6 +1501,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Collider2D::GetShapeBounds_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&,System.Boolean,System.Boolean,UnityEngine.Bounds&)
 		void Register_UnityEngine_Collider2D_GetShapeBounds_Injected();
 		Register_UnityEngine_Collider2D_GetShapeBounds_Injected();
+
+		//System.Void UnityEngine.Collider2D::get_bounds_Injected(System.IntPtr,UnityEngine.Bounds&)
+		void Register_UnityEngine_Collider2D_get_bounds_Injected();
+		Register_UnityEngine_Collider2D_get_bounds_Injected();
 
 	//End Registrations for type : UnityEngine.Collider2D
 

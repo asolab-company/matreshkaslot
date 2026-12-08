@@ -6462,6 +6462,7 @@ struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic
 	int32_t ___m_FillOrigin;
 	float ___m_AlphaHitTestMinimumThreshold;
 	bool ___m_Tracked;
+	bool ___m_TooManyTilesErrorLogged;
 	bool ___m_UseSpriteMesh;
 	float ___m_PixelsPerUnitMultiplier;
 	float ___m_CachedReferencePixelsPerUnit;
@@ -6773,6 +6774,7 @@ struct Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_StaticFields
 struct TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields
 {
 	TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0* ___s_Instance;
+	int32_t ___s_DeviceSimulatorCount;
 };
 struct ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields
 {
@@ -8354,6 +8356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputEventListener_tB0B541BC249BB696401201CF9
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double InputState_get_currentTime_m9C0661AF1D774AF749A9B9207EEB6090D77AA364 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double InputEventPtr_get_time_mD2C90C66C334E767E2F9B5B9A3711B500027B185 (InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputSystem_QueueStateEvent_TisTouchState_tB05024FB4BCE85BAB82D2224AD4BF1E8B4589A97_m75F650C67ACBF9096BDC8A3C1EC71482303F92EF (InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* ___0_device, TouchState_tB05024FB4BCE85BAB82D2224AD4BF1E8B4589A97 ___1_state, double ___2_time, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_CancelAllTouches_m88E27FC9D6BFAA90C654184AE478A9014B24082C (TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gamepad_MakeCurrent_m78B45631A8F9D2189CDABC3E67C1E849166748BA (Gamepad_tA8C0E40B4F0828615C6C6E1A69AAEBE5AA643A4C* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DualShockGamepad_set_current_m93FA2FA12D03CECB36DB8B0305B863BC19FAA2B7_inline (DualShockGamepad_tFD374BEA0FEDE61EBC323C8F8CD595BAB5171C8B* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gamepad_OnRemoved_m3B43B26E9BA2751108CFAEAFD9581F2C674EF6AF (Gamepad_tA8C0E40B4F0828615C6C6E1A69AAEBE5AA643A4C* __this, const RuntimeMethod* method) ;
@@ -22320,6 +22323,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_OnEvent_m1D309DAE95183E2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputControl_1_ReadValueFromState_m1748B48FE53C7B329B8138F43857E231AC6FC24E_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputControl_1_ReadValueFromState_m8653D1564BFE81C2D6C0AB381F9CD84492F350F7_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputControl_1_ReadValueFromState_m90076063D4500290705DBD1D85DA8743D4652C37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
@@ -22340,8 +22344,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_OnEvent_m1D309DAE95183E2
 	void* V_12 = NULL;
 	float V_13 = 0.0f;
 	int32_t V_14 = 0;
-	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* G_B9_0 = NULL;
-	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* G_B8_0 = NULL;
+	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* G_B11_0 = NULL;
+	Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* G_B10_0 = NULL;
 	{
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_0 = ___1_device;
 		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_1;
@@ -22357,237 +22361,249 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_OnEvent_m1D309DAE95183E2
 
 IL_000a:
 	{
-		PointerU5BU5D_t6F6E984891F08931C028795EC4B34CEE20568FE5* L_2 = __this->___m_Pointers;
-		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_3 = ___1_device;
-		int32_t L_4 = __this->___m_NumPointers;
-		int32_t L_5;
-		L_5 = ArrayHelpers_IndexOfReference_TisPointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_TisInputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B_m7255E2EDA1E06E6C8F99AF1564A17FCA40A970BB(L_2, L_3, L_4, NULL);
-		V_0 = L_5;
-		int32_t L_6 = V_0;
-		if ((((int32_t)L_6) >= ((int32_t)0)))
+		int32_t L_2 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount;
+		if ((((int32_t)L_2) <= ((int32_t)0)))
 		{
-			goto IL_0022;
+			goto IL_0013;
 		}
 	}
 	{
 		return;
 	}
 
-IL_0022:
+IL_0013:
 	{
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_7;
-		L_7 = InputEventPtr_get_type_m15241E84546FBC6172CF80B8E0D4EDA9B0FABC69((&___0_eventPtr), NULL);
-		V_1 = L_7;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_8 = V_1;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_9;
-		L_9 = FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline(((int32_t)1398030676), NULL);
-		bool L_10;
-		L_10 = FourCC_op_Inequality_m8E764B9EF56D488E40480A3E69230EF623C7B92B_inline(L_8, L_9, NULL);
-		if (!L_10)
+		PointerU5BU5D_t6F6E984891F08931C028795EC4B34CEE20568FE5* L_3 = __this->___m_Pointers;
+		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_4 = ___1_device;
+		int32_t L_5 = __this->___m_NumPointers;
+		int32_t L_6;
+		L_6 = ArrayHelpers_IndexOfReference_TisPointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_TisInputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B_m7255E2EDA1E06E6C8F99AF1564A17FCA40A970BB(L_3, L_4, L_5, NULL);
+		V_0 = L_6;
+		int32_t L_7 = V_0;
+		if ((((int32_t)L_7) >= ((int32_t)0)))
 		{
-			goto IL_004f;
-		}
-	}
-	{
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_11 = V_1;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_12;
-		L_12 = FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline(((int32_t)1145852993), NULL);
-		bool L_13;
-		L_13 = FourCC_op_Inequality_m8E764B9EF56D488E40480A3E69230EF623C7B92B_inline(L_11, L_12, NULL);
-		if (!L_13)
-		{
-			goto IL_004f;
+			goto IL_002b;
 		}
 	}
 	{
 		return;
 	}
 
-IL_004f:
+IL_002b:
 	{
-		PointerU5BU5D_t6F6E984891F08931C028795EC4B34CEE20568FE5* L_14 = __this->___m_Pointers;
-		int32_t L_15 = V_0;
-		NullCheck(L_14);
-		int32_t L_16 = L_15;
-		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
-		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_18 = L_17;
-		NullCheck(L_18);
-		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_19;
-		L_19 = Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline(L_18, NULL);
-		V_2 = L_19;
-		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_20 = V_2;
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_21 = ___0_eventPtr;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_22 = V_1;
-		void* L_23;
-		L_23 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_20, L_21, L_22, NULL);
-		V_3 = L_23;
-		void* L_24 = V_3;
-		uintptr_t L_25 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
-		if ((((intptr_t)L_24) == ((intptr_t)L_25)))
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_8;
+		L_8 = InputEventPtr_get_type_m15241E84546FBC6172CF80B8E0D4EDA9B0FABC69((&___0_eventPtr), NULL);
+		V_1 = L_8;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_9 = V_1;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_10;
+		L_10 = FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline(((int32_t)1398030676), NULL);
+		bool L_11;
+		L_11 = FourCC_op_Inequality_m8E764B9EF56D488E40480A3E69230EF623C7B92B_inline(L_9, L_10, NULL);
+		if (!L_11)
 		{
-			G_B9_0 = L_18;
-			goto IL_007f;
-		}
-		G_B8_0 = L_18;
-	}
-	{
-		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_26 = __this->___m_CurrentPositions;
-		int32_t L_27 = V_0;
-		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_28 = V_2;
-		void* L_29 = V_3;
-		NullCheck(L_28);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30;
-		L_30 = InputControl_1_ReadValueFromState_m90076063D4500290705DBD1D85DA8743D4652C37(L_28, L_29, InputControl_1_ReadValueFromState_m90076063D4500290705DBD1D85DA8743D4652C37_RuntimeMethod_var);
-		NullCheck(L_26);
-		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(L_27), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_30);
-		G_B9_0 = G_B8_0;
-	}
-
-IL_007f:
-	{
-		NullCheck(G_B9_0);
-		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_31;
-		L_31 = Pointer_get_displayIndex_mD4258A9C397671E55D04352B04A2E7AB56C11AB5_inline(G_B9_0, NULL);
-		V_4 = L_31;
-		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_32 = V_4;
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_33 = ___0_eventPtr;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_34 = V_1;
-		void* L_35;
-		L_35 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_32, L_33, L_34, NULL);
-		V_5 = L_35;
-		void* L_36 = V_5;
-		uintptr_t L_37 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
-		if ((((intptr_t)L_36) == ((intptr_t)L_37)))
-		{
-			goto IL_00a8;
+			goto IL_0058;
 		}
 	}
 	{
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_38 = __this->___m_CurrentDisplayIndices;
-		int32_t L_39 = V_0;
-		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_40 = V_4;
-		void* L_41 = V_5;
-		NullCheck(L_40);
-		int32_t L_42;
-		L_42 = InputControl_1_ReadValueFromState_m8653D1564BFE81C2D6C0AB381F9CD84492F350F7(L_40, L_41, InputControl_1_ReadValueFromState_m8653D1564BFE81C2D6C0AB381F9CD84492F350F7_RuntimeMethod_var);
-		NullCheck(L_38);
-		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(L_39), (int32_t)L_42);
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_12 = V_1;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_13;
+		L_13 = FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline(((int32_t)1145852993), NULL);
+		bool L_14;
+		L_14 = FourCC_op_Inequality_m8E764B9EF56D488E40480A3E69230EF623C7B92B_inline(L_12, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		return;
 	}
 
-IL_00a8:
+IL_0058:
+	{
+		PointerU5BU5D_t6F6E984891F08931C028795EC4B34CEE20568FE5* L_15 = __this->___m_Pointers;
+		int32_t L_16 = V_0;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* L_19 = L_18;
+		NullCheck(L_19);
+		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_20;
+		L_20 = Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline(L_19, NULL);
+		V_2 = L_20;
+		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_21 = V_2;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_22 = ___0_eventPtr;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_23 = V_1;
+		void* L_24;
+		L_24 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_21, L_22, L_23, NULL);
+		V_3 = L_24;
+		void* L_25 = V_3;
+		uintptr_t L_26 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		if ((((intptr_t)L_25) == ((intptr_t)L_26)))
+		{
+			G_B11_0 = L_19;
+			goto IL_0088;
+		}
+		G_B10_0 = L_19;
+	}
+	{
+		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_27 = __this->___m_CurrentPositions;
+		int32_t L_28 = V_0;
+		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_29 = V_2;
+		void* L_30 = V_3;
+		NullCheck(L_29);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31;
+		L_31 = InputControl_1_ReadValueFromState_m90076063D4500290705DBD1D85DA8743D4652C37(L_29, L_30, InputControl_1_ReadValueFromState_m90076063D4500290705DBD1D85DA8743D4652C37_RuntimeMethod_var);
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_31);
+		G_B11_0 = G_B10_0;
+	}
+
+IL_0088:
+	{
+		NullCheck(G_B11_0);
+		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_32;
+		L_32 = Pointer_get_displayIndex_mD4258A9C397671E55D04352B04A2E7AB56C11AB5_inline(G_B11_0, NULL);
+		V_4 = L_32;
+		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_33 = V_4;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_34 = ___0_eventPtr;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_35 = V_1;
+		void* L_36;
+		L_36 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_33, L_34, L_35, NULL);
+		V_5 = L_36;
+		void* L_37 = V_5;
+		uintptr_t L_38 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		if ((((intptr_t)L_37) == ((intptr_t)L_38)))
+		{
+			goto IL_00b1;
+		}
+	}
+	{
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_39 = __this->___m_CurrentDisplayIndices;
+		int32_t L_40 = V_0;
+		IntegerControl_tA24544EFF42204852F638FF5147F754962C997AB* L_41 = V_4;
+		void* L_42 = V_5;
+		NullCheck(L_41);
+		int32_t L_43;
+		L_43 = InputControl_1_ReadValueFromState_m8653D1564BFE81C2D6C0AB381F9CD84492F350F7(L_41, L_42, InputControl_1_ReadValueFromState_m8653D1564BFE81C2D6C0AB381F9CD84492F350F7_RuntimeMethod_var);
+		NullCheck(L_39);
+		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (int32_t)L_43);
+	}
+
+IL_00b1:
 	{
 		V_6 = 0;
-		goto IL_0110;
+		goto IL_0119;
 	}
 
-IL_00ad:
+IL_00b6:
 	{
-		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_43 = __this->___m_Touches;
-		int32_t L_44 = V_6;
-		NullCheck(L_43);
-		int32_t L_45 = L_44;
-		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_46 = (L_43)->GetAt(static_cast<il2cpp_array_size_t>(L_45));
-		V_7 = L_46;
-		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_47 = V_7;
-		if (!L_47)
-		{
-			goto IL_010a;
-		}
-	}
-	{
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_44 = __this->___m_Touches;
+		int32_t L_45 = V_6;
+		NullCheck(L_44);
+		int32_t L_46 = L_45;
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
+		V_7 = L_47;
 		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_48 = V_7;
-		NullCheck(L_48);
-		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_49;
-		L_49 = InputControl_get_device_mAB3E013F566CF3407B8C36BC781EBD751DFAB324_inline(L_48, NULL);
-		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_50 = ___1_device;
-		if ((!(((RuntimeObject*)(InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B*)L_49) == ((RuntimeObject*)(InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B*)L_50))))
+		if (!L_48)
 		{
-			goto IL_010a;
+			goto IL_0113;
 		}
 	}
 	{
-		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_51 = V_7;
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_52 = ___0_eventPtr;
-		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_53 = V_1;
-		void* L_54;
-		L_54 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_51, L_52, L_53, NULL);
-		V_8 = L_54;
-		void* L_55 = V_8;
-		uintptr_t L_56 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
-		if ((!(((uintptr_t)L_55) == ((uintptr_t)L_56))))
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_49 = V_7;
+		NullCheck(L_49);
+		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_50;
+		L_50 = InputControl_get_device_mAB3E013F566CF3407B8C36BC781EBD751DFAB324_inline(L_49, NULL);
+		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_51 = ___1_device;
+		if ((!(((RuntimeObject*)(InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B*)L_50) == ((RuntimeObject*)(InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B*)L_51))))
 		{
-			goto IL_00e9;
+			goto IL_0113;
 		}
 	}
 	{
-		void* L_57 = V_3;
-		uintptr_t L_58 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
-		if ((((intptr_t)L_57) == ((intptr_t)L_58)))
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_52 = V_7;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_53 = ___0_eventPtr;
+		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_54 = V_1;
+		void* L_55;
+		L_55 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_52, L_53, L_54, NULL);
+		V_8 = L_55;
+		void* L_56 = V_8;
+		uintptr_t L_57 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		if ((!(((uintptr_t)L_56) == ((uintptr_t)L_57))))
 		{
-			goto IL_010a;
+			goto IL_00f2;
 		}
 	}
 	{
-		int32_t L_59 = V_6;
-		int32_t L_60 = V_0;
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_61 = ___0_eventPtr;
-		TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_59, L_60, 2, L_61, NULL);
-		goto IL_010a;
+		void* L_58 = V_3;
+		uintptr_t L_59 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		if ((((intptr_t)L_58) == ((intptr_t)L_59)))
+		{
+			goto IL_0113;
+		}
+	}
+	{
+		int32_t L_60 = V_6;
+		int32_t L_61 = V_0;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_62 = ___0_eventPtr;
+		TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_60, L_61, 2, L_62, NULL);
+		goto IL_0113;
 	}
 
-IL_00e9:
+IL_00f2:
 	{
-		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_62 = V_7;
-		void* L_63 = V_8;
-		NullCheck(L_62);
-		float L_64;
-		L_64 = InputControl_1_ReadValueFromState_m1748B48FE53C7B329B8138F43857E231AC6FC24E(L_62, L_63, InputControl_1_ReadValueFromState_m1748B48FE53C7B329B8138F43857E231AC6FC24E_RuntimeMethod_var);
-		float L_65 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonPressPoint;
-		float L_66 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonReleaseThreshold;
-		if ((!(((float)L_64) < ((float)((float)il2cpp_codegen_multiply(L_65, L_66))))))
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_63 = V_7;
+		void* L_64 = V_8;
+		NullCheck(L_63);
+		float L_65;
+		L_65 = InputControl_1_ReadValueFromState_m1748B48FE53C7B329B8138F43857E231AC6FC24E(L_63, L_64, InputControl_1_ReadValueFromState_m1748B48FE53C7B329B8138F43857E231AC6FC24E_RuntimeMethod_var);
+		float L_66 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonPressPoint;
+		float L_67 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonReleaseThreshold;
+		if ((!(((float)L_65) < ((float)((float)il2cpp_codegen_multiply(L_66, L_67))))))
 		{
-			goto IL_010a;
+			goto IL_0113;
 		}
 	}
 	{
-		int32_t L_67 = V_6;
-		int32_t L_68 = V_0;
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_69 = ___0_eventPtr;
-		TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_67, L_68, 3, L_69, NULL);
+		int32_t L_68 = V_6;
+		int32_t L_69 = V_0;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_70 = ___0_eventPtr;
+		TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_68, L_69, 3, L_70, NULL);
 	}
 
-IL_010a:
-	{
-		int32_t L_70 = V_6;
-		V_6 = ((int32_t)il2cpp_codegen_add(L_70, 1));
-	}
-
-IL_0110:
+IL_0113:
 	{
 		int32_t L_71 = V_6;
-		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_72 = __this->___m_Touches;
-		NullCheck(L_72);
-		int32_t L_73 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_72)->max_length),NULL));
-		if ((((int32_t)L_71) < ((int32_t)L_73)))
+		V_6 = ((int32_t)il2cpp_codegen_add(L_71, 1));
+	}
+
+IL_0119:
+	{
+		int32_t L_72 = V_6;
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_73 = __this->___m_Touches;
+		NullCheck(L_73);
+		int32_t L_74 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_73)->max_length),NULL));
+		if ((((int32_t)L_72) < ((int32_t)L_74)))
 		{
-			goto IL_00ad;
+			goto IL_00b6;
 		}
 	}
 	{
-		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_74 = ___0_eventPtr;
-		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_75 = ___1_device;
-		InputEventControlCollection_t63B58F806FC82F1D8E18E88557E8FCC26388F3BE L_76;
-		L_76 = InputControlExtensions_EnumerateControls_m9D7E9EAACBDCB1D105D829B9E9FFD2B3E8CF7BC0(L_74, 1, L_75, (0.0f), NULL);
-		V_10 = L_76;
-		InputEventControlEnumerator_tB4810CBA4520ACCDFE385C107283A75EC91CD6DB L_77;
-		L_77 = InputEventControlCollection_GetEnumerator_m04011F47500AE715F1268E93152514FBE4209869((&V_10), NULL);
-		V_9 = L_77;
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_75 = ___0_eventPtr;
+		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_76 = ___1_device;
+		InputEventControlCollection_t63B58F806FC82F1D8E18E88557E8FCC26388F3BE L_77;
+		L_77 = InputControlExtensions_EnumerateControls_m9D7E9EAACBDCB1D105D829B9E9FFD2B3E8CF7BC0(L_75, 1, L_76, (0.0f), NULL);
+		V_10 = L_77;
+		InputEventControlEnumerator_tB4810CBA4520ACCDFE385C107283A75EC91CD6DB L_78;
+		L_78 = InputEventControlCollection_GetEnumerator_m04011F47500AE715F1268E93152514FBE4209869((&V_10), NULL);
+		V_9 = L_78;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_01d6:
+FINALLY_01df:
 			{
 				InputEventControlEnumerator_Dispose_mE7168656062DFF53F7C09478087ADAA636EA2FAB((&V_9), NULL);
 				return;
@@ -22596,100 +22612,100 @@ FINALLY_01d6:
 		try
 		{
 			{
-				goto IL_01c8_1;
+				goto IL_01d1_1;
 			}
 
-IL_0139_1:
+IL_0142_1:
 			{
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_78;
-				L_78 = InputEventControlEnumerator_get_Current_mD0540A0B5BE8EC847B80D28B66BA8389A1AF17BB_inline((&V_9), NULL);
-				V_11 = L_78;
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_79 = V_11;
-				NullCheck(L_79);
-				bool L_80;
-				L_80 = InputControl_get_isButton_m4634F4F40450AA969DA851B73E2A2226239F3BEF(L_79, NULL);
-				if (!L_80)
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_79;
+				L_79 = InputEventControlEnumerator_get_Current_mD0540A0B5BE8EC847B80D28B66BA8389A1AF17BB_inline((&V_9), NULL);
+				V_11 = L_79;
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_80 = V_11;
+				NullCheck(L_80);
+				bool L_81;
+				L_81 = InputControl_get_isButton_m4634F4F40450AA969DA851B73E2A2226239F3BEF(L_80, NULL);
+				if (!L_81)
 				{
-					goto IL_01c8_1;
+					goto IL_01d1_1;
 				}
 			}
 			{
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_81 = V_11;
-				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_82 = ___0_eventPtr;
-				FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_83 = V_1;
-				void* L_84;
-				L_84 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_81, L_82, L_83, NULL);
-				V_12 = L_84;
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_82 = V_11;
+				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_83 = ___0_eventPtr;
+				FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_84 = V_1;
+				void* L_85;
+				L_85 = InputControlExtensions_GetStatePtrFromStateEventUnchecked_m8076A50F95247F90A0C8C06EF4D74C8F0F73AAA6(L_82, L_83, L_84, NULL);
+				V_12 = L_85;
 				V_13 = (0.0f);
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_85 = V_11;
-				void* L_86 = V_12;
-				void* L_87;
-				L_87 = il2cpp_codegen_unsafe_cast((&V_13));
-				NullCheck(L_85);
-				VirtualActionInvoker3< void*, void*, int32_t >::Invoke(9, L_85, L_86, L_87, 4);
-				float L_88 = V_13;
-				float L_89 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonPressPoint;
-				if ((((float)L_88) <= ((float)L_89)))
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_86 = V_11;
+				void* L_87 = V_12;
+				void* L_88;
+				L_88 = il2cpp_codegen_unsafe_cast((&V_13));
+				NullCheck(L_86);
+				VirtualActionInvoker3< void*, void*, int32_t >::Invoke(9, L_86, L_87, L_88, 4);
+				float L_89 = V_13;
+				float L_90 = ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_StaticFields*)il2cpp_codegen_static_fields_for(ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var))->___s_GlobalDefaultButtonPressPoint;
+				if ((((float)L_89) <= ((float)L_90)))
 				{
-					goto IL_01c8_1;
+					goto IL_01d1_1;
 				}
 			}
 			{
-				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_90 = __this->___m_Touches;
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_91 = V_11;
-				int32_t L_92;
-				L_92 = ArrayHelpers_IndexOfReference_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_TisInputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E_mCF9137BEBBCF508C0D1E21C926C31E9A44FABA97(L_90, L_91, (-1), NULL);
-				V_14 = L_92;
-				int32_t L_93 = V_14;
-				if ((((int32_t)L_93) >= ((int32_t)0)))
+				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_91 = __this->___m_Touches;
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_92 = V_11;
+				int32_t L_93;
+				L_93 = ArrayHelpers_IndexOfReference_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_TisInputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E_mCF9137BEBBCF508C0D1E21C926C31E9A44FABA97(L_91, L_92, (-1), NULL);
+				V_14 = L_93;
+				int32_t L_94 = V_14;
+				if ((((int32_t)L_94) >= ((int32_t)0)))
 				{
-					goto IL_01bd_1;
+					goto IL_01c6_1;
 				}
 			}
 			{
-				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_94 = __this->___m_Touches;
-				int32_t L_95;
-				L_95 = ArrayHelpers_IndexOfReference_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_mB09BF2856995673BC9969B5E877CC8A9B8BCD443(L_94, (ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)NULL, (-1), NULL);
-				V_14 = L_95;
-				int32_t L_96 = V_14;
-				if ((((int32_t)L_96) < ((int32_t)0)))
+				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_95 = __this->___m_Touches;
+				int32_t L_96;
+				L_96 = ArrayHelpers_IndexOfReference_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_TisButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_mB09BF2856995673BC9969B5E877CC8A9B8BCD443(L_95, (ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)NULL, (-1), NULL);
+				V_14 = L_96;
+				int32_t L_97 = V_14;
+				if ((((int32_t)L_97) < ((int32_t)0)))
 				{
-					goto IL_01c8_1;
+					goto IL_01d1_1;
 				}
 			}
 			{
-				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_97 = __this->___m_Touches;
-				int32_t L_98 = V_14;
-				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_99 = V_11;
-				NullCheck(L_97);
-				ArrayElementTypeCheck (L_97, ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)CastclassClass((RuntimeObject*)L_99, ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var)));
-				(L_97)->SetAt(static_cast<il2cpp_array_size_t>(L_98), (ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)CastclassClass((RuntimeObject*)L_99, ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var)));
-				int32_t L_100 = V_14;
-				int32_t L_101 = V_0;
-				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_102 = ___0_eventPtr;
-				TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_100, L_101, 1, L_102, NULL);
-				goto IL_01c8_1;
+				ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_98 = __this->___m_Touches;
+				int32_t L_99 = V_14;
+				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_100 = V_11;
+				NullCheck(L_98);
+				ArrayElementTypeCheck (L_98, ((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)CastclassClass((RuntimeObject*)L_100, ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var)));
+				(L_98)->SetAt(static_cast<il2cpp_array_size_t>(L_99), (ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)((ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF*)CastclassClass((RuntimeObject*)L_100, ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF_il2cpp_TypeInfo_var)));
+				int32_t L_101 = V_14;
+				int32_t L_102 = V_0;
+				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_103 = ___0_eventPtr;
+				TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_101, L_102, 1, L_103, NULL);
+				goto IL_01d1_1;
 			}
 
-IL_01bd_1:
+IL_01c6_1:
 			{
-				int32_t L_103 = V_14;
-				int32_t L_104 = V_0;
-				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_105 = ___0_eventPtr;
-				TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_103, L_104, 2, L_105, NULL);
+				int32_t L_104 = V_14;
+				int32_t L_105 = V_0;
+				InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_106 = ___0_eventPtr;
+				TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_104, L_105, 2, L_106, NULL);
 			}
 
-IL_01c8_1:
+IL_01d1_1:
 			{
-				bool L_106;
-				L_106 = InputEventControlEnumerator_MoveNext_m0A9182DFD78818A01CC3B038519B8B9ACCC55107((&V_9), NULL);
-				if (L_106)
+				bool L_107;
+				L_107 = InputEventControlEnumerator_MoveNext_m0A9182DFD78818A01CC3B038519B8B9ACCC55107((&V_9), NULL);
+				if (L_107)
 				{
-					goto IL_0139_1;
+					goto IL_0142_1;
 				}
 			}
 			{
-				goto IL_01e4;
+				goto IL_01ed;
 			}
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -22702,7 +22718,7 @@ IL_01c8_1:
 		}
 	}
 
-IL_01e4:
+IL_01ed:
 	{
 		InputEventPtr_set_handled_m855A75D4B98470B0A814FB8627608595FC9E9EF0((&___0_eventPtr), (bool)1, NULL);
 		return;
@@ -23240,6 +23256,165 @@ IL_009d:
 	}
 
 IL_00c3:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_IncreaseDeviceSimulatorCount_m861F89D51EEE48C478E957B5F09C3F91BA5A1A4B (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		int32_t L_0 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount;
+		((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		int32_t L_1 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount;
+		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0* L_2 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_Instance;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0* L_4 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_Instance;
+		NullCheck(L_4);
+		TouchSimulation_CancelAllTouches_m88E27FC9D6BFAA90C654184AE478A9014B24082C(L_4, NULL);
+	}
+
+IL_002b:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_DecreaseDeviceSimulatorCount_mFE977B746C892C846D6EC63174E4CE38F28E1252 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = ((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount;
+		((TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_StaticFields*)il2cpp_codegen_static_fields_for(TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_il2cpp_TypeInfo_var))->___s_DeviceSimulatorCount = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchSimulation_CancelAllTouches_m88E27FC9D6BFAA90C654184AE478A9014B24082C (TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_0 = __this->___m_Touches;
+		if (!L_0)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_1;
+		L_1 = TouchSimulation_get_simulatedTouchscreen_m6EF0A38A3FE1CC9665317B0A2321D87E9D01AE50_inline(__this, NULL);
+		if (!L_1)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_2;
+		L_2 = TouchSimulation_get_simulatedTouchscreen_m6EF0A38A3FE1CC9665317B0A2321D87E9D01AE50_inline(__this, NULL);
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = InputDevice_get_added_m27CF78B0777E142AAF9139ABFD88F67BBAABA15C(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_001e;
+		}
+	}
+
+IL_001d:
+	{
+		return;
+	}
+
+IL_001e:
+	{
+		V_0 = 0;
+		goto IL_0065;
+	}
+
+IL_0022:
+	{
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_4 = __this->___m_Touches;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		if (!L_7)
+		{
+			goto IL_0061;
+		}
+	}
+	{
+		PointerU5BU5D_t6F6E984891F08931C028795EC4B34CEE20568FE5* L_8 = __this->___m_Pointers;
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_9 = __this->___m_Touches;
+		int32_t L_10 = V_0;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck(L_12);
+		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_13;
+		L_13 = InputControl_get_device_mAB3E013F566CF3407B8C36BC781EBD751DFAB324_inline(L_12, NULL);
+		int32_t L_14 = __this->___m_NumPointers;
+		int32_t L_15;
+		L_15 = ArrayHelpers_IndexOfReference_TisPointer_t800EF2832B62E889AC9C182E3B18098AF220E32A_TisInputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B_m7255E2EDA1E06E6C8F99AF1564A17FCA40A970BB(L_8, L_13, L_14, NULL);
+		V_1 = L_15;
+		int32_t L_16 = V_1;
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0061;
+		}
+	}
+	{
+		int32_t L_17 = V_0;
+		int32_t L_18 = V_1;
+		il2cpp_codegen_initobj((&V_2), sizeof(InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0));
+		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_19 = V_2;
+		TouchSimulation_UpdateTouch_mFC046EBC56223C3DAED35D7BB52C39C1B11450CE(__this, L_17, L_18, 4, L_19, NULL);
+	}
+
+IL_0061:
+	{
+		int32_t L_20 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_0065:
+	{
+		int32_t L_21 = V_0;
+		ButtonControlU5BU5D_tB9DA99391F4FFB9835CF78F4F7A3DC7894AC83D7* L_22 = __this->___m_Touches;
+		NullCheck(L_22);
+		int32_t L_23 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_22)->max_length),NULL));
+		if ((((int32_t)L_21) < ((int32_t)L_23)))
+		{
+			goto IL_0022;
+		}
+	}
 	{
 		return;
 	}

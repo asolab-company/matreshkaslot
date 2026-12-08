@@ -3650,6 +3650,7 @@ struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic
 	int32_t ___m_FillOrigin;
 	float ___m_AlphaHitTestMinimumThreshold;
 	bool ___m_Tracked;
+	bool ___m_TooManyTilesErrorLogged;
 	bool ___m_UseSpriteMesh;
 	float ___m_PixelsPerUnitMultiplier;
 	float ___m_CachedReferencePixelsPerUnit;

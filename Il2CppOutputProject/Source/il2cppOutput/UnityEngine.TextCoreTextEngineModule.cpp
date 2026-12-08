@@ -355,6 +355,7 @@ IL2CPP_EXTERN_C RuntimeClass* Func_2_tEDCDCD7BE3F7A4F5A742A5FD711EA63155BC825E_i
 IL2CPP_EXTERN_C RuntimeClass* Func_2_tF80AFEAB653E375ACD0F49E44AE42BAE8761DB6F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* HashSet_1_t079A33BC313C233180D2B4A99D6B9DDC5AE4EBCB_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* HorizontalAlignment_t671E4AFA8AB13903A7304392F6C320D8F0FB48EC_il2cpp_TypeInfo_var;
@@ -598,6 +599,8 @@ IL2CPP_EXTERN_C const RuntimeMethod* FontAsset_InitializeLookup_TisList_1_t420B1
 IL2CPP_EXTERN_C const RuntimeMethod* FontAsset_InitializeLookup_TisMarkToBaseAdjustmentRecord_t4BE0F5A88932146F70A2B521176BDA91A20D8607_m47ABA2FB22B525FCB9FE49D67119455F88E2BD7E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* FontAsset_InitializeLookup_TisMarkToMarkAdjustmentRecord_tD53618A3728435D5C904857DAC644EE27640807C_m48AB452732DCCB1D505BB344206A0AE1B7E797B5_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* FontAsset_U3CTryAddGlyphsU3Eb__236_0_mF420DFB0C1C0C63831D69C126A3AFD532DC9C93B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Add_mDA8E52933A6A885D9FCF549C99489EF5E095BE1E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Add_mEF2032E85A90C5A9FE2E025C342CA259A5399F16_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Contains_m02385B663B65E53485251FFFD116D0F26BA172B9_RuntimeMethod_var;
@@ -1637,6 +1640,17 @@ struct GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E
 	float ___m_YPlacement;
 	float ___m_XAdvance;
 	float ___m_YAdvance;
+};
+struct HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3 
+{
+	uint32_t ____v1;
+	uint32_t ____v2;
+	uint32_t ____v3;
+	uint32_t ____v4;
+	uint32_t ____queue1;
+	uint32_t ____queue2;
+	uint32_t ____queue3;
+	uint32_t ____length;
 };
 struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
 {
@@ -3561,6 +3575,10 @@ struct GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_StaticFields
 {
 	GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D ___s_ZeroGlyphRect;
 };
+struct HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticFields
+{
+	uint32_t ___s_seed;
+};
 struct IntPtr_t_StaticFields
 {
 	intptr_t ___Zero;
@@ -4437,6 +4455,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpanAction_2__ctor_m96DB983F9AFF7705E7BE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Create_TisNativeArray_1_t32EE7AF88C534DBAA1A88B1DD5D55F78660D508A_m77B0472E47109F70DA0AC26A0CB2060AE61C067F (int32_t ___0_length, NativeArray_1_t32EE7AF88C534DBAA1A88B1DD5D55F78660D508A ___1_state, SpanAction_2_t1C5C8112191AED3917994F761BC9E3D53AF59946* ___2_action, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Span_1_get_Length_m4CED98A19744D579382FDCEDEF16DBC11586BE1C_fshared_inline (Span_1_tDEB40BEFA77B5E4BB49B058CD3050EEA4DD36C54* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisIl2CppFullySharedGenericStruct_m13C618FD69BBAB7D8C77632BF8A9116FCD17D234_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisIntPtr_t_mF1D41D11D95BC74254F3428EC95FA0883006D815 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, intptr_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, Il2CppChar ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mEA6FA08100B9B3D829549E68C49D158BCDEB9E22 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m9BC725DA16EDE0DC27FE8A1F3E7577B658E07E90 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mCCB510CEA29F9A76C591762EDDA36AF2DCF4EE26_gshared (Dictionary_2_tD0440E07D985650AC1025D1820557444E7873E73* __this, uint32_t ___0_key, Il2CppSharedGenericObject** ___1_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, int32_t ___0_index, const RuntimeMethod* method) ;
@@ -4952,12 +4976,40 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_values, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeTextGenerationSettings_ToString_m84C204918B5C4F40D1EADDB371DCE76FF098E84D (NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntPtr_GetHashCode_m669B16AD7483C1C396E48F41D9CAC4B719E38F3D (intptr_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisIntPtr_t_mF1D41D11D95BC74254F3428EC95FA0883006D815 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, intptr_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF (intptr_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295 (int32_t* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3 (bool* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Color32_GetHashCode_mC09D9C32E6809810098AE12F6643F827C71779C4_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, Il2CppChar ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mEA6FA08100B9B3D829549E68C49D158BCDEB9E22 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+inline void HashCode_Add_TisFontStyles_t284AF8C10031F4774DF8BC8DE6DF9EC11EE14668_mDEB53ABDE9FC954ADDEA42840AF7546C75826279 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+inline void HashCode_Add_TisTextFontWeight_t789E26840C291C6C1270D4434CE007ACDFA40350_mC2E1900271644BC1227551B36DF350EF8E946515 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, bool ___0_value, const RuntimeMethod* method) ;
+inline void HashCode_Add_TisTextOverflow_t83A490A0D7D1788215EF4FA8FDEC28BBBEB0CD3E_mE2EF2285E797E84184952255FC81D0591CCB1C24 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+inline void HashCode_Add_TisLanguageDirection_tF200DFFA6ED7E53A36D2481CDF7E9E925661B733_m3A25F25B327DCE2E0A65CCFCEC1B8BDABCDB7463 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+inline void HashCode_Add_TisHorizontalAlignment_t671E4AFA8AB13903A7304392F6C320D8F0FB48EC_m867EBEF5F04C5328E1770C9F522E05A65E80FAE6 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+inline void HashCode_Add_TisVerticalAlignment_tED7B4EE5125B3287AAB4A2AD434A933CCD4633F8_m21520CA7CBDBD2E873570ED404F751313F59A3E9 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, int32_t ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3*, int32_t, const RuntimeMethod*))HashCode_Add_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mF341B045FD2AF28F721B620B408115BB21D2E800_gshared)(__this, ___0_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashCode_Add_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m9BC725DA16EDE0DC27FE8A1F3E7577B658E07E90 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HashCode_ToHashCode_m46F1808BB3E3D7FC7404554A252D2CC67838CCB1 (HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeTextGenerationSettings_GetHashCode_mBF7FCAD581628C1CA7F83606AF96305FB03AD858 (NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Color32_Equals_m0CE0B99BCB0D93CC71AAADCAF47B3141752CB7FD_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* ___0_other, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeTextBuffer_get_isCreated_mA2A0298984D2A0FFCFDF6D32828D5DF0BD42F027 (NativeTextBuffer_t82CCF3B6C4D98F7C70F26D6BB8B88AA78CB795D0* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeTextBuffer_get_length_m8720D1156AA201D7F27CC1F6662A504630B14851_inline (NativeTextBuffer_t82CCF3B6C4D98F7C70F26D6BB8B88AA78CB795D0* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SpriteAsset_t1D3CF1D9DC350A4690CB09DE228A8B59F2F02313* TextSettings_get_defaultSpriteAsset_m8FA900F9747B7ADBCD2A2F612E7D977DB58D6445_inline (TextSettings_tB7F55685AFFD4A96F714427BCACFD6958E357D64* __this, const RuntimeMethod* method) ;
@@ -5013,7 +5065,6 @@ inline int32_t ReadOnlySpan_1_get_Length_m36BD32453530B535FE60A8123643219FEAABC3
 {
 	return ((  int32_t (*) (ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1*, const RuntimeMethod*))ReadOnlySpan_1_get_Length_m4430960CA0D0458B1A1106DD246CA9AB746B5DB2_fshared_inline)(__this, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mB16A8EC9CCDE68A166108BE32B6DDA7D7C88BC17_inline (ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
 inline bool Dictionary_2_ContainsKey_m029BF4D87905342A762089C182F248B72D2A2CC8 (Dictionary_2_tB7C3A62EC9C45EBD6E4C34E6A7240B3D11B625CE* __this, uint32_t ___0_key, const RuntimeMethod* method)
 {
@@ -15594,137 +15645,106 @@ IL2CPP_EXTERN_C  String_t* NativeTextGenerationSettings_ToString_m84C204918B5C4F
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeTextGenerationSettings_GetHashCode_mBF7FCAD581628C1CA7F83606AF96305FB03AD858 (NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* __this, const RuntimeMethod* method) 
 {
-	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	int32_t V_0 = 0;
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit);
+	HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	Il2CppChar* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		V_0 = ((int32_t)17);
-		int32_t L_0 = V_0;
-		intptr_t* L_1 = (intptr_t*)(&__this->___fontAsset);
-		int32_t L_2;
-		L_2 = IntPtr_GetHashCode_m669B16AD7483C1C396E48F41D9CAC4B719E38F3D(L_1, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_0, ((int32_t)23))), L_2));
-		int32_t L_3 = V_0;
-		intptr_t* L_4 = (intptr_t*)(&__this->___textSettings);
-		int32_t L_5;
-		L_5 = IntPtr_GetHashCode_m669B16AD7483C1C396E48F41D9CAC4B719E38F3D(L_4, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_3, ((int32_t)23))), L_5));
-		intptr_t L_6 = __this->___textBufferPtr;
-		bool L_7;
-		L_7 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_6, 0, NULL);
-		if (!L_7)
+		il2cpp_codegen_initobj((&V_0), sizeof(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3));
+		intptr_t L_0 = __this->___fontAsset;
+		CHECKED_LOCAL_INIT(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit,(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HashCode_Add_TisIntPtr_t_mF1D41D11D95BC74254F3428EC95FA0883006D815((&V_0), L_0, NULL);
+		intptr_t L_1 = __this->___textSettings;
+		HashCode_Add_TisIntPtr_t_mF1D41D11D95BC74254F3428EC95FA0883006D815((&V_0), L_1, NULL);
+		intptr_t L_2 = __this->___textBufferPtr;
+		bool L_3;
+		L_3 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_2, 0, NULL);
+		if (!L_3)
 		{
-			goto IL_006a;
+			goto IL_0068;
 		}
 	}
 	{
-		int32_t L_8 = __this->___textBufferLength;
-		if ((((int32_t)L_8) <= ((int32_t)0)))
+		int32_t L_4 = __this->___textBufferLength;
+		if ((((int32_t)L_4) <= ((int32_t)0)))
 		{
-			goto IL_006a;
+			goto IL_0068;
 		}
 	}
 	{
-		intptr_t L_9 = __this->___textBufferPtr;
-		void* L_10;
-		L_10 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_9, NULL);
-		V_1 = (Il2CppChar*)L_10;
+		intptr_t L_5 = __this->___textBufferPtr;
+		void* L_6;
+		L_6 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_5, NULL);
+		V_1 = (Il2CppChar*)L_6;
 		V_2 = 0;
-		goto IL_0061;
+		goto IL_005f;
 	}
 
-IL_0050:
+IL_004d:
 	{
-		int32_t L_11 = V_0;
-		Il2CppChar* L_12 = V_1;
-		int32_t L_13 = V_2;
-		intptr_t L_14 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_13,NULL));
-		int32_t L_15 = ((int32_t)*(((uint16_t*)((Il2CppChar*)il2cpp_codegen_add((intptr_t)L_12, ((intptr_t)il2cpp_codegen_multiply(L_14, 2)))))));
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_11, ((int32_t)23))), L_15));
-		int32_t L_16 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+		Il2CppChar* L_7 = V_1;
+		int32_t L_8 = V_2;
+		intptr_t L_9 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = ((int32_t)*(((uint16_t*)((Il2CppChar*)il2cpp_codegen_add((intptr_t)L_7, ((intptr_t)il2cpp_codegen_multiply(L_9, 2)))))));
+		CHECKED_LOCAL_INIT(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit,(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4((&V_0), L_10, HashCode_Add_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m967639623A8A12823B34EDD22A0E73AA70D23EB4_RuntimeMethod_var);
+		int32_t L_11 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_0061:
+IL_005f:
 	{
-		int32_t L_17 = V_2;
-		int32_t L_18 = __this->___textBufferLength;
-		if ((((int32_t)L_17) < ((int32_t)L_18)))
+		int32_t L_12 = V_2;
+		int32_t L_13 = __this->___textBufferLength;
+		if ((((int32_t)L_12) < ((int32_t)L_13)))
 		{
-			goto IL_0050;
+			goto IL_004d;
 		}
 	}
 
-IL_006a:
+IL_0068:
 	{
-		int32_t L_19 = V_0;
-		int32_t L_20 = __this->___screenWidth;
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)23))), L_20));
-		int32_t L_21 = V_0;
-		int32_t L_22 = __this->___screenHeight;
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_21, ((int32_t)23))), L_22));
-		int32_t L_23 = V_0;
-		int32_t L_24 = __this->___fontSize;
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_23, ((int32_t)23))), L_24));
-		int32_t L_25 = V_0;
-		int32_t* L_26 = (int32_t*)(&__this->___fontStyle);
-		int32_t L_27;
-		L_27 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_26, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_25, ((int32_t)23))), L_27));
-		int32_t L_28 = V_0;
-		int32_t* L_29 = (int32_t*)(&__this->___fontWeight);
-		int32_t L_30;
-		L_30 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_29, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_28, ((int32_t)23))), L_30));
-		int32_t L_31 = V_0;
-		bool* L_32 = (bool*)(&__this->___wordWrapEnabled);
-		CHECKED_LOCAL_INIT(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit,(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		int32_t L_33;
-		L_33 = Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3(L_32, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_31, ((int32_t)23))), L_33));
-		int32_t L_34 = V_0;
-		int32_t* L_35 = (int32_t*)(&__this->___overflow);
-		int32_t L_36;
-		L_36 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_35, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_34, ((int32_t)23))), L_36));
-		int32_t L_37 = V_0;
-		int32_t* L_38 = (int32_t*)(&__this->___languageDirection);
-		int32_t L_39;
-		L_39 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_38, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_37, ((int32_t)23))), L_39));
-		int32_t L_40 = V_0;
-		int32_t* L_41 = (int32_t*)(&__this->___horizontalAlignment);
-		int32_t L_42;
-		L_42 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_41, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_40, ((int32_t)23))), L_42));
-		int32_t L_43 = V_0;
-		int32_t* L_44 = (int32_t*)(&__this->___verticalAlignment);
-		int32_t L_45;
-		L_45 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_44, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_43, ((int32_t)23))), L_45));
-		int32_t L_46 = V_0;
-		bool* L_47 = (bool*)(&__this->___bestFit);
-		int32_t L_48;
-		L_48 = Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3(L_47, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_46, ((int32_t)23))), L_48));
-		int32_t L_49 = V_0;
-		bool* L_50 = (bool*)(&__this->___disableAdvancedFontFeatures);
-		int32_t L_51;
-		L_51 = Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3(L_50, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_49, ((int32_t)23))), L_51));
-		int32_t L_52 = V_0;
-		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_53 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___color);
-		int32_t L_54;
-		L_54 = Color32_GetHashCode_mC09D9C32E6809810098AE12F6643F827C71779C4_inline(L_53, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_52, ((int32_t)23))), L_54));
-		int32_t L_55 = V_0;
-		bool* L_56 = (bool*)(&__this->___richTextEnabled);
-		int32_t L_57;
-		L_57 = Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3(L_56, NULL);
-		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_55, ((int32_t)23))), L_57));
-		int32_t L_58 = V_0;
-		return L_58;
+		int32_t L_14 = __this->___screenWidth;
+		CHECKED_LOCAL_INIT(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit,(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HashCode_Add_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mEA6FA08100B9B3D829549E68C49D158BCDEB9E22((&V_0), L_14, NULL);
+		int32_t L_15 = __this->___screenHeight;
+		HashCode_Add_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mEA6FA08100B9B3D829549E68C49D158BCDEB9E22((&V_0), L_15, NULL);
+		int32_t L_16 = __this->___fontSize;
+		HashCode_Add_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mEA6FA08100B9B3D829549E68C49D158BCDEB9E22((&V_0), L_16, NULL);
+		int32_t L_17 = __this->___fontStyle;
+		HashCode_Add_TisFontStyles_t284AF8C10031F4774DF8BC8DE6DF9EC11EE14668_mDEB53ABDE9FC954ADDEA42840AF7546C75826279((&V_0), L_17, NULL);
+		int32_t L_18 = __this->___fontWeight;
+		HashCode_Add_TisTextFontWeight_t789E26840C291C6C1270D4434CE007ACDFA40350_mC2E1900271644BC1227551B36DF350EF8E946515((&V_0), L_18, NULL);
+		bool L_19 = __this->___wordWrapEnabled;
+		HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89((&V_0), L_19, HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var);
+		int32_t L_20 = __this->___overflow;
+		HashCode_Add_TisTextOverflow_t83A490A0D7D1788215EF4FA8FDEC28BBBEB0CD3E_mE2EF2285E797E84184952255FC81D0591CCB1C24((&V_0), L_20, NULL);
+		int32_t L_21 = __this->___languageDirection;
+		HashCode_Add_TisLanguageDirection_tF200DFFA6ED7E53A36D2481CDF7E9E925661B733_m3A25F25B327DCE2E0A65CCFCEC1B8BDABCDB7463((&V_0), L_21, NULL);
+		int32_t L_22 = __this->___horizontalAlignment;
+		HashCode_Add_TisHorizontalAlignment_t671E4AFA8AB13903A7304392F6C320D8F0FB48EC_m867EBEF5F04C5328E1770C9F522E05A65E80FAE6((&V_0), L_22, NULL);
+		int32_t L_23 = __this->___verticalAlignment;
+		HashCode_Add_TisVerticalAlignment_tED7B4EE5125B3287AAB4A2AD434A933CCD4633F8_m21520CA7CBDBD2E873570ED404F751313F59A3E9((&V_0), L_23, NULL);
+		bool L_24 = __this->___bestFit;
+		HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89((&V_0), L_24, HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var);
+		bool L_25 = __this->___disableAdvancedFontFeatures;
+		HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89((&V_0), L_25, HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var);
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_26 = __this->___color;
+		HashCode_Add_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m9BC725DA16EDE0DC27FE8A1F3E7577B658E07E90((&V_0), L_26, NULL);
+		bool L_27 = __this->___richTextEnabled;
+		HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89((&V_0), L_27, HashCode_Add_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEA1F67EF8834607227E505C6AD99001D60C53E89_RuntimeMethod_var);
+		int32_t L_28;
+		L_28 = HashCode_ToHashCode_m46F1808BB3E3D7FC7404554A252D2CC67838CCB1((&V_0), NULL);
+		return L_28;
 	}
 }
 IL2CPP_EXTERN_C  int32_t NativeTextGenerationSettings_GetHashCode_mBF7FCAD581628C1CA7F83606AF96305FB03AD858_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
@@ -15734,6 +15754,242 @@ IL2CPP_EXTERN_C  int32_t NativeTextGenerationSettings_GetHashCode_mBF7FCAD581628
 	int32_t _returnValue;
 	_returnValue = NativeTextGenerationSettings_GetHashCode_mBF7FCAD581628C1CA7F83606AF96305FB03AD858(_thisAdjusted, method);
 	return _returnValue;
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeTextGenerationSettings_EqualsIgnoringTextBuffer_m4F4172C74E36410EDABC6120515238B4FF432094 (NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* __this, NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* ___0_other, const RuntimeMethod* method) 
+{
+	{
+		intptr_t L_0 = __this->___fontAsset;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_1 = ___0_other;
+		intptr_t L_2 = L_1->___fontAsset;
+		bool L_3;
+		L_3 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		intptr_t L_4 = __this->___textSettings;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_5 = ___0_other;
+		intptr_t L_6 = L_5->___textSettings;
+		bool L_7;
+		L_7 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_4, L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_8 = __this->___screenWidth;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_9 = ___0_other;
+		int32_t L_10 = L_9->___screenWidth;
+		if ((!(((uint32_t)L_8) == ((uint32_t)L_10))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_11 = __this->___screenHeight;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_12 = ___0_other;
+		int32_t L_13 = L_12->___screenHeight;
+		if ((!(((uint32_t)L_11) == ((uint32_t)L_13))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		bool L_14 = __this->___wordWrapEnabled;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_15 = ___0_other;
+		bool L_16 = L_15->___wordWrapEnabled;
+		if ((!(((uint32_t)L_14) == ((uint32_t)L_16))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_17 = __this->___overflow;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_18 = ___0_other;
+		int32_t L_19 = L_18->___overflow;
+		if ((!(((uint32_t)L_17) == ((uint32_t)L_19))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_20 = __this->___languageDirection;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_21 = ___0_other;
+		int32_t L_22 = L_21->___languageDirection;
+		if ((!(((uint32_t)L_20) == ((uint32_t)L_22))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_23 = __this->___vertexPadding;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_24 = ___0_other;
+		int32_t L_25 = L_24->___vertexPadding;
+		if ((!(((uint32_t)L_23) == ((uint32_t)L_25))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_26 = __this->___horizontalAlignment;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_27 = ___0_other;
+		int32_t L_28 = L_27->___horizontalAlignment;
+		if ((!(((uint32_t)L_26) == ((uint32_t)L_28))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_29 = __this->___verticalAlignment;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_30 = ___0_other;
+		int32_t L_31 = L_30->___verticalAlignment;
+		if ((!(((uint32_t)L_29) == ((uint32_t)L_31))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_32 = __this->___preProcessFlags;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_33 = ___0_other;
+		int32_t L_34 = L_33->___preProcessFlags;
+		if ((!(((uint32_t)L_32) == ((uint32_t)L_34))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_35 = __this->___fontSize;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_36 = ___0_other;
+		int32_t L_37 = L_36->___fontSize;
+		if ((!(((uint32_t)L_35) == ((uint32_t)L_37))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		bool L_38 = __this->___bestFit;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_39 = ___0_other;
+		bool L_40 = L_39->___bestFit;
+		if ((!(((uint32_t)L_38) == ((uint32_t)L_40))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_41 = __this->___maxFontSize;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_42 = ___0_other;
+		int32_t L_43 = L_42->___maxFontSize;
+		if ((!(((uint32_t)L_41) == ((uint32_t)L_43))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_44 = __this->___minFontSize;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_45 = ___0_other;
+		int32_t L_46 = L_45->___minFontSize;
+		if ((!(((uint32_t)L_44) == ((uint32_t)L_46))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_47 = __this->___fontStyle;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_48 = ___0_other;
+		int32_t L_49 = L_48->___fontStyle;
+		if ((!(((uint32_t)L_47) == ((uint32_t)L_49))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_50 = __this->___fontWeight;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_51 = ___0_other;
+		int32_t L_52 = L_51->___fontWeight;
+		if ((!(((uint32_t)L_50) == ((uint32_t)L_52))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_53 = __this->___characterSpacing;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_54 = ___0_other;
+		int32_t L_55 = L_54->___characterSpacing;
+		if ((!(((uint32_t)L_53) == ((uint32_t)L_55))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_56 = __this->___wordSpacing;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_57 = ___0_other;
+		int32_t L_58 = L_57->___wordSpacing;
+		if ((!(((uint32_t)L_56) == ((uint32_t)L_58))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_59 = __this->___paragraphSpacing;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_60 = ___0_other;
+		int32_t L_61 = L_60->___paragraphSpacing;
+		if ((!(((uint32_t)L_59) == ((uint32_t)L_61))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_62 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___color);
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_63 = ___0_other;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_64 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&L_63->___color);
+		bool L_65;
+		L_65 = Color32_Equals_m0CE0B99BCB0D93CC71AAADCAF47B3141752CB7FD_inline(L_62, L_64, NULL);
+		if (!L_65)
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		bool L_66 = __this->___disableAdvancedFontFeatures;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_67 = ___0_other;
+		bool L_68 = L_67->___disableAdvancedFontFeatures;
+		if ((!(((uint32_t)L_66) == ((uint32_t)L_68))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		bool L_69 = __this->___richTextEnabled;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_70 = ___0_other;
+		bool L_71 = L_70->___richTextEnabled;
+		if ((!(((uint32_t)L_69) == ((uint32_t)L_71))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_72 = __this->___hoveredTag;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_73 = ___0_other;
+		int32_t L_74 = L_73->___hoveredTag;
+		if ((!(((uint32_t)L_72) == ((uint32_t)L_74))))
+		{
+			goto IL_019e;
+		}
+	}
+	{
+		int32_t L_75 = __this->___pixelsPerPointFixed64;
+		NativeTextGenerationSettings_t2F77A4671666C1EB65AADCE42D64244F0168A62A* L_76 = ___0_other;
+		int32_t L_77 = L_76->___pixelsPerPointFixed64;
+		return (bool)((((int32_t)L_75) == ((int32_t)L_77))? 1 : 0);
+	}
+
+IL_019e:
+	{
+		return (bool)0;
+	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -31687,13 +31943,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 		return L_20;
 	}
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Color32_GetHashCode_mC09D9C32E6809810098AE12F6643F827C71779C4_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, const RuntimeMethod* method) 
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
 	{
-		int32_t* L_0 = (int32_t*)(&__this->___rgba);
-		int32_t L_1;
-		L_1 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_0, NULL);
-		return L_1;
+		intptr_t L_0 = ___0_value1;
+		intptr_t L_1 = ___1_value2;
+		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Color32_Equals_m0CE0B99BCB0D93CC71AAADCAF47B3141752CB7FD_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* ___0_other, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___rgba;
+		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_1 = ___0_other;
+		int32_t L_2 = L_1->___rgba;
+		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
 	}
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeTextBuffer_get_length_m8720D1156AA201D7F27CC1F6662A504630B14851_inline (NativeTextBuffer_t82CCF3B6C4D98F7C70F26D6BB8B88AA78CB795D0* __this, const RuntimeMethod* method) 
@@ -31817,14 +32081,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextStyleSheet_t86A0FA5523897465F
 	{
 		TextStyleSheet_t86A0FA5523897465F371A2ABC17DFA3558C8D15E* L_0 = __this->___m_DefaultStyleSheet;
 		return L_0;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
-{
-	{
-		intptr_t L_0 = ___0_value1;
-		intptr_t L_1 = ___1_value2;
-		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* TextSettings_get_defaultFontAssetPath_mF7B1713753CFAE048C745C3572332CE18CD51D3B_inline (TextSettings_tB7F55685AFFD4A96F714427BCACFD6958E357D64* __this, const RuntimeMethod* method) 

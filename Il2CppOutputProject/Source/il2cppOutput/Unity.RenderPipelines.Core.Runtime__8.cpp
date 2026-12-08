@@ -446,18 +446,21 @@ struct ResourceReaderData_t1B57A9C4CC76875899745E115AA53FF40C6412EC
 struct ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC 
 {
 	bool ___written;
+	bool ___countedAsUnused;
 	int32_t ___writePassId;
 	int32_t ___numReaders;
 };
 struct ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_pinvoke
 {
 	int32_t ___written;
+	int32_t ___countedAsUnused;
 	int32_t ___writePassId;
 	int32_t ___numReaders;
 };
 struct ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_com
 {
 	int32_t ___written;
+	int32_t ___countedAsUnused;
 	int32_t ___writePassId;
 	int32_t ___numReaders;
 };
@@ -2079,6 +2082,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeListExtensions_Last
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stack_1_Push_m01B52EC5FBD7A21C40F63AF235F95286BEA4E2F4 (Stack_1_t203B2FF266D9F3DB14269C61FE4F31F08663D284* __this, ResourceHandle_tD3B1FFBD59EB9C23F0A020351836F834C4BD276C ___0_item, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FixedAttachmentArray_1_Add_m6B45DE557698180E1E4B742FD2A77CF06CC6ECB1 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* ___0_data, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t FixedAttachmentArray_1_get_size_mA4BDFEBEFCD0756435BE8A7A6CBF067DEC8D6CCF_inline (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_m5C26FDEA56FCA88F0F92BF3A83802D04BA6B62CA (FixedAttachmentArray_1_tEFFF2A913823035718F09AB3C6DD33263A082714* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_mBFCFCF2453666F1F4735457FCB0438788109C520 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_m74D9F7FFE70EDBA1D97C5318E9020EE1038EBBE9 (FixedAttachmentArray_1_t74727BB5F586B5A943D14A73DE3B503914222023* __this, const RuntimeMethod* method) ;
@@ -2089,7 +2093,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DynamicArray_1_Add_m90B10923A7246B0D4
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* NativeList_1_ElementAt_mE4AF903E5C51DDABE3BB1097923E18A0DAC7EB19 (NativeList_1_tA510052F24CA28040AE5D7A8BE6C6002296124A7* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* NativeList_1_ElementAt_m4FD2253E1E5DEC5A5C16D92B33CB1201074CFE44 (NativeList_1_tCE9294F8D50CBBA2C6B0936EF47668AABCBFC129* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* NativeList_1_ElementAt_m8B0B6BED39B9E5267859CB0B83B6C8B06BFB1ECD (NativeList_1_tC4B04B5B98BEA4587A1187DC60F8C87F0920C4B1* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD NativeList_1_get_Item_mE048F5E43C609D3A18A70E72EC285AD96FFE64FC_inline (NativeList_1_tA510052F24CA28040AE5D7A8BE6C6002296124A7* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PooledObject_tF0578D2ED5B0FC8E22A1DB912ED155A6A5F7F8E7 HashSetPool_1_Get_m6B7DE609547BD0FF02BE79F03155879003C9C990 (HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2** ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledObject_System_IDisposable_Dispose_mD734AB7A8CE2AB14B06CEA5DB2B1269C92CA59CC_gshared (PooledObject_t42DFE6F40709CEDB91999103D5FA096C28E0A1DD* __this, const RuntimeMethod* method) ;
@@ -2198,6 +2201,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DB
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativePassData_AddDepthAttachmentFromDepthInputAttachment_mE047A1AABB90A8E86A083CB4F7D845CEE19C19EE (NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* __this, CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* ___0_contextData, PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* ___1_depthInputAttachment, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativePassData_TryMergeNativeSubPass_mB5CDD456320675A7FBAAB2EDDA8FC1ED431A7758 (CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* ___0_contextData, NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* ___1_nativePass, PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* ___2_passToMerge, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F (Exception_t* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativePassData_GetSubPassFlagForMerging_mB5522FAA2FDED3E8E0B87E0D2320F72A5998DD6B (int32_t ___0_depthAccessFlags, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_m5C26FDEA56FCA88F0F92BF3A83802D04BA6B62CA (FixedAttachmentArray_1_tEFFF2A913823035718F09AB3C6DD33263A082714* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_mBFCFCF2453666F1F4735457FCB0438788109C520 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedAttachmentArray_1_Clear_m74D9F7FFE70EDBA1D97C5318E9020EE1038EBBE9 (FixedAttachmentArray_1_t74727BB5F586B5A943D14A73DE3B503914222023* __this, const RuntimeMethod* method) ;
@@ -2215,7 +2220,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* NativeList_1_ElementAt_m4FD2253E1E5DEC5A5C16D92B33CB1201074CFE44 (NativeList_1_tCE9294F8D50CBBA2C6B0936EF47668AABCBFC129* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativePassData_CanMergeMSAASamples_mE1A1EA5B495B3B12786A00BA3D0FF464E7B26309 (NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* ___0_nativePass, PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* ___1_passToMerge, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* NativeList_1_ElementAt_m8B0B6BED39B9E5267859CB0B83B6C8B06BFB1ECD (NativeList_1_tC4B04B5B98BEA4587A1187DC60F8C87F0920C4B1* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29 (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativePassData_AreExtendedFeatureFlagsCompatible_mC6A3CBBF79BAFF3840A93B8A758702C2E8D8D30E (int32_t ___0_flags0, int32_t ___1_flags1, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativePassData_get_hasShadingRateImage_m3ADFB995D1B3AAA14DAC1EDCE36098E78C57C67B (NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlySpan_1_t5D5DD3148CFA9A9039AB9D6C3D1E0E570A804E34 PassData_SampledTexturesIfRaster_m81F828A4DCD6B47F436EACE66F8433A06C50A1BC_inline (PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* __this, CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* ___0_ctx, const RuntimeMethod* method) ;
@@ -4655,6 +4659,13 @@ IL_01fb:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativePassData_GetSubPassFlagForMerging_m4A9051B5589D3F15583798F5E7AA7B1E406EA9C1 (NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit);
 	{
 		bool L_0 = __this->___hasDepth;
 		if (L_0)
@@ -4669,6 +4680,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativePassData_GetSubPassFlagForMergi
 	}
 
 IL_0013:
+	{
+		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* L_2 = (FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C*)(&__this->___fragments);
+		CHECKED_LOCAL_INIT(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit,(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_3;
+		L_3 = FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29(L_2, 0, NULL);
+		int32_t L_4 = L_3->___accessFlags;
+		int32_t L_5;
+		L_5 = NativePassData_GetSubPassFlagForMerging_mB5522FAA2FDED3E8E0B87E0D2320F72A5998DD6B(L_4, NULL);
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativePassData_GetSubPassFlagForMerging_mB5522FAA2FDED3E8E0B87E0D2320F72A5998DD6B (int32_t ___0_depthAccessFlags, const RuntimeMethod* method) 
+{
 	{
 		return (int32_t)(2);
 	}
@@ -5785,7 +5809,7 @@ IL_0433:
 IL_0451:
 	{
 		NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* L_242 = V_1;
-		int32_t L_243 = L_242->___numGraphPasses;
+		int32_t L_243 = L_242->___numNativeSubPasses;
 		if (((((int32_t)L_243) < ((int32_t)8))? 1 : 0))
 		{
 			goto IL_046e;
@@ -6148,17 +6172,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativePassData_CanMergeNativeSubPass_m17
 	FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* V_4 = NULL;
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
-	ReadOnlySpan_1_t78DDDA91D3B852BA5CC6CB683C25798669394299 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	int32_t V_8 = 0;
-	PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* V_9 = NULL;
-	int32_t V_10 = 0;
+	int32_t V_7 = 0;
+	ReadOnlySpan_1_t78DDDA91D3B852BA5CC6CB683C25798669394299 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	int32_t V_9 = 0;
+	PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* V_10 = NULL;
 	int32_t V_11 = 0;
-	FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* V_13 = NULL;
-	int32_t V_14 = 0;
+	int32_t V_12 = 0;
+	FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C V_13;
+	memset((&V_13), 0, sizeof(V_13));
+	PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* V_14 = NULL;
 	int32_t V_15 = 0;
+	int32_t V_16 = 0;
 	int32_t G_B8_0 = 0;
 	int32_t G_B21_0 = 0;
 	{
@@ -6297,17 +6322,17 @@ IL_0086:
 		CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* L_35 = ___0_contextData;
 		ReadOnlySpan_1_t78DDDA91D3B852BA5CC6CB683C25798669394299 L_36;
 		L_36 = PassData_Fragments_m9EA2D621BB4215DD8227A4C4D4CE036121A679B1_inline(L_34, L_35, NULL);
-		V_7 = L_36;
-		V_8 = 0;
+		V_8 = L_36;
+		V_9 = 0;
 		goto IL_013d;
 	}
 
 IL_00a2:
 	{
-		int32_t L_37 = V_8;
+		int32_t L_37 = V_9;
 		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_38;
-		L_38 = il2cpp_span_get_item((PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C*)((Il2CppByReference*)&(((&V_7))->____pointer))->value, (L_37), ((&V_7))->____length);
-		V_9 = L_38;
+		L_38 = il2cpp_span_get_item((PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C*)((Il2CppByReference*)&(((&V_8))->____pointer))->value, (L_37), ((&V_8))->____length);
+		V_10 = L_38;
 		bool L_39 = V_1;
 		if (!L_39)
 		{
@@ -6322,7 +6347,7 @@ IL_00a2:
 		}
 	}
 	{
-		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_41 = V_9;
+		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_41 = V_10;
 		int32_t L_42 = L_41->___accessFlags;
 		int32_t L_43 = L_42;
 		int32_t L_44 = 2;
@@ -6350,8 +6375,8 @@ IL_00d1:
 
 IL_00d4:
 	{
-		V_10 = (-1);
-		V_11 = 0;
+		V_11 = (-1);
+		V_12 = 0;
 		goto IL_0103;
 	}
 
@@ -6359,12 +6384,12 @@ IL_00dc:
 	{
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* L_46 = V_4;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C L_47 = (*(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C*)L_46);
-		V_12 = L_47;
-		int32_t L_48 = V_11;
+		V_13 = L_47;
+		int32_t L_48 = V_12;
 		CHECKED_LOCAL_INIT(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit,(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_49;
-		L_49 = FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29((&V_12), L_48, NULL);
-		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_50 = V_9;
+		L_49 = FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29((&V_13), L_48, NULL);
+		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_50 = V_10;
 		bool L_51;
 		L_51 = PassFragmentData_SameSubResource_mB9C78E44D1BA88237FE9CB6DCD1CDE88BAC9D603_inline(L_49, L_50, NULL);
 		if (!L_51)
@@ -6373,26 +6398,26 @@ IL_00dc:
 		}
 	}
 	{
-		int32_t L_52 = V_11;
-		V_10 = L_52;
+		int32_t L_52 = V_12;
+		V_11 = L_52;
 		goto IL_0117;
 	}
 
 IL_00fd:
 	{
-		int32_t L_53 = V_11;
-		V_11 = ((int32_t)il2cpp_codegen_add(L_53, 1));
+		int32_t L_53 = V_12;
+		V_12 = ((int32_t)il2cpp_codegen_add(L_53, 1));
 	}
 
 IL_0103:
 	{
-		int32_t L_54 = V_11;
+		int32_t L_54 = V_12;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* L_55 = V_4;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C L_56 = (*(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C*)L_55);
-		V_12 = L_56;
+		V_13 = L_56;
 		CHECKED_LOCAL_INIT(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit,(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_57;
-		L_57 = FixedAttachmentArray_1_get_size_mA4BDFEBEFCD0756435BE8A7A6CBF067DEC8D6CCF_inline((&V_12), NULL);
+		L_57 = FixedAttachmentArray_1_get_size_mA4BDFEBEFCD0756435BE8A7A6CBF067DEC8D6CCF_inline((&V_13), NULL);
 		if ((((int32_t)L_54) < ((int32_t)L_57)))
 		{
 			goto IL_00dc;
@@ -6401,14 +6426,14 @@ IL_0103:
 
 IL_0117:
 	{
-		int32_t L_58 = V_10;
+		int32_t L_58 = V_11;
 		if ((((int32_t)L_58) < ((int32_t)0)))
 		{
 			goto IL_012f;
 		}
 	}
 	{
-		int32_t L_59 = V_10;
+		int32_t L_59 = V_11;
 		SubPassDescriptor_t912FE0FF4C99BF293A1E4442353C35B2BB8997A9* L_60 = V_0;
 		AttachmentIndexArray_tDC550BA2CD14AFB3B5545B02331C26903ADA90B5* L_61 = (AttachmentIndexArray_tDC550BA2CD14AFB3B5545B02331C26903ADA90B5*)(&L_60->___colorOutputs);
 		int32_t L_62 = V_5;
@@ -6431,15 +6456,15 @@ IL_0131:
 	{
 		int32_t L_65 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_65, 1));
-		int32_t L_66 = V_8;
-		V_8 = ((int32_t)il2cpp_codegen_add(L_66, 1));
+		int32_t L_66 = V_9;
+		V_9 = ((int32_t)il2cpp_codegen_add(L_66, 1));
 	}
 
 IL_013d:
 	{
-		int32_t L_67 = V_8;
+		int32_t L_67 = V_9;
 		int32_t L_68;
-		L_68 = ReadOnlySpan_1_get_Length_m2CE6382DC8EF1B399A28AFDA69B18DFB79300CA7_inline((&V_7), NULL);
+		L_68 = ReadOnlySpan_1_get_Length_m2CE6382DC8EF1B399A28AFDA69B18DFB79300CA7_inline((&V_8), NULL);
 		if ((((int32_t)L_67) < ((int32_t)L_68)))
 		{
 			goto IL_00a2;
@@ -6451,19 +6476,19 @@ IL_013d:
 		CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* L_70 = ___0_contextData;
 		ReadOnlySpan_1_t78DDDA91D3B852BA5CC6CB683C25798669394299 L_71;
 		L_71 = PassData_FragmentInputs_mE7CF2448E53E828C03F4A289399A5AA0601E5275_inline(L_69, L_70, NULL);
-		V_7 = L_71;
-		V_8 = 0;
+		V_8 = L_71;
+		V_9 = 0;
 		goto IL_01ce;
 	}
 
 IL_015c:
 	{
-		int32_t L_72 = V_8;
+		int32_t L_72 = V_9;
 		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_73;
-		L_73 = il2cpp_span_get_item((PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C*)((Il2CppByReference*)&(((&V_7))->____pointer))->value, (L_72), ((&V_7))->____length);
-		V_13 = L_73;
-		V_14 = (-1);
-		V_15 = 0;
+		L_73 = il2cpp_span_get_item((PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C*)((Il2CppByReference*)&(((&V_8))->____pointer))->value, (L_72), ((&V_8))->____length);
+		V_14 = L_73;
+		V_15 = (-1);
+		V_16 = 0;
 		goto IL_0196;
 	}
 
@@ -6471,12 +6496,12 @@ IL_016f:
 	{
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* L_74 = V_4;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C L_75 = (*(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C*)L_74);
-		V_12 = L_75;
-		int32_t L_76 = V_15;
+		V_13 = L_75;
+		int32_t L_76 = V_16;
 		CHECKED_LOCAL_INIT(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit,(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_77;
-		L_77 = FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29((&V_12), L_76, NULL);
-		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_78 = V_13;
+		L_77 = FixedAttachmentArray_1_get_Item_mC94C2BC3C10FAEC2EAFA359D31D56F1BB262FC29((&V_13), L_76, NULL);
+		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C* L_78 = V_14;
 		bool L_79;
 		L_79 = PassFragmentData_SameSubResource_mB9C78E44D1BA88237FE9CB6DCD1CDE88BAC9D603_inline(L_77, L_78, NULL);
 		if (!L_79)
@@ -6485,26 +6510,26 @@ IL_016f:
 		}
 	}
 	{
-		int32_t L_80 = V_15;
-		V_14 = L_80;
+		int32_t L_80 = V_16;
+		V_15 = L_80;
 		goto IL_01aa;
 	}
 
 IL_0190:
 	{
-		int32_t L_81 = V_15;
-		V_15 = ((int32_t)il2cpp_codegen_add(L_81, 1));
+		int32_t L_81 = V_16;
+		V_16 = ((int32_t)il2cpp_codegen_add(L_81, 1));
 	}
 
 IL_0196:
 	{
-		int32_t L_82 = V_15;
+		int32_t L_82 = V_16;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C* L_83 = V_4;
 		FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C L_84 = (*(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C*)L_83);
-		V_12 = L_84;
+		V_13 = L_84;
 		CHECKED_LOCAL_INIT(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_StaticInit,(FixedAttachmentArray_1_t097F263B4BA144B4ACC3DC76BEBD68D2B99E582C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_85;
-		L_85 = FixedAttachmentArray_1_get_size_mA4BDFEBEFCD0756435BE8A7A6CBF067DEC8D6CCF_inline((&V_12), NULL);
+		L_85 = FixedAttachmentArray_1_get_size_mA4BDFEBEFCD0756435BE8A7A6CBF067DEC8D6CCF_inline((&V_13), NULL);
 		if ((((int32_t)L_82) < ((int32_t)L_85)))
 		{
 			goto IL_016f;
@@ -6513,14 +6538,14 @@ IL_0196:
 
 IL_01aa:
 	{
-		int32_t L_86 = V_14;
+		int32_t L_86 = V_15;
 		if ((((int32_t)L_86) < ((int32_t)0)))
 		{
 			goto IL_01c0;
 		}
 	}
 	{
-		int32_t L_87 = V_14;
+		int32_t L_87 = V_15;
 		SubPassDescriptor_t912FE0FF4C99BF293A1E4442353C35B2BB8997A9* L_88 = V_0;
 		AttachmentIndexArray_tDC550BA2CD14AFB3B5545B02331C26903ADA90B5* L_89 = (AttachmentIndexArray_tDC550BA2CD14AFB3B5545B02331C26903ADA90B5*)(&L_88->___inputs);
 		int32_t L_90 = V_6;
@@ -6542,15 +6567,15 @@ IL_01c2:
 	{
 		int32_t L_92 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_92, 1));
-		int32_t L_93 = V_8;
-		V_8 = ((int32_t)il2cpp_codegen_add(L_93, 1));
+		int32_t L_93 = V_9;
+		V_9 = ((int32_t)il2cpp_codegen_add(L_93, 1));
 	}
 
 IL_01ce:
 	{
-		int32_t L_94 = V_8;
+		int32_t L_94 = V_9;
 		int32_t L_95;
-		L_95 = ReadOnlySpan_1_get_Length_m2CE6382DC8EF1B399A28AFDA69B18DFB79300CA7_inline((&V_7), NULL);
+		L_95 = ReadOnlySpan_1_get_Length_m2CE6382DC8EF1B399A28AFDA69B18DFB79300CA7_inline((&V_8), NULL);
 		if ((((int32_t)L_94) < ((int32_t)L_95)))
 		{
 			goto IL_015c;
@@ -6573,10 +6598,43 @@ IL_01ce:
 
 IL_01f3:
 	{
-		int32_t L_101 = V_3;
-		SubPassDescriptor_t912FE0FF4C99BF293A1E4442353C35B2BB8997A9* L_102 = V_0;
-		int32_t L_103 = L_102->___flags;
-		return (bool)((((int32_t)L_101) == ((int32_t)L_103))? 1 : 0);
+		SubPassDescriptor_t912FE0FF4C99BF293A1E4442353C35B2BB8997A9* L_101 = V_0;
+		int32_t L_102 = L_101->___flags;
+		V_7 = L_102;
+		bool L_103 = V_1;
+		if (!L_103)
+		{
+			goto IL_0226;
+		}
+	}
+	{
+		NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* L_104 = ___1_nativePass;
+		bool L_105 = L_104->___hasDepth;
+		if (L_105)
+		{
+			goto IL_0226;
+		}
+	}
+	{
+		int32_t L_106 = V_7;
+		CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* L_107 = ___0_contextData;
+		NullCheck(L_107);
+		NativeList_1_tC4B04B5B98BEA4587A1187DC60F8C87F0920C4B1* L_108 = (NativeList_1_tC4B04B5B98BEA4587A1187DC60F8C87F0920C4B1*)(&L_107->___fragmentData);
+		PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* L_109 = ___2_passToMerge;
+		int32_t L_110 = L_109->___firstFragment;
+		PassFragmentData_t67D0B4EC16AF3DBC4233CC7537B93A27C78BFA8C L_111;
+		L_111 = NativeList_1_get_Item_mD689BA9211E7707FC8F31E2366E2695E4E8AA4F2_inline(L_108, L_110, NULL);
+		int32_t L_112 = L_111.___accessFlags;
+		int32_t L_113;
+		L_113 = NativePassData_GetSubPassFlagForMerging_mB5522FAA2FDED3E8E0B87E0D2320F72A5998DD6B(L_112, NULL);
+		V_7 = ((int32_t)((int32_t)L_106|(int32_t)L_113));
+	}
+
+IL_0226:
+	{
+		int32_t L_114 = V_3;
+		int32_t L_115 = V_7;
+		return (bool)((((int32_t)L_114) == ((int32_t)L_115))? 1 : 0);
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativePassData_TryMergeNativeSubPass_mB5CDD456320675A7FBAAB2EDDA8FC1ED431A7758 (CompilerContextData_t0E7B5B9E1A939E4546A3AE9D8357556FC956A77D* ___0_contextData, NativePassData_tC0F1669A8ED49F7203325B91DF9C473D65AA9CD2* ___1_nativePass, PassData_t88911D47229A306D70A3F6A7D3B2FC8FF12F8BAD* ___2_passToMerge, const RuntimeMethod* method) 
@@ -8570,6 +8628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResourceUnversionedData_InitializeNullRe
 IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshal_pinvoke(const ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC& unmarshaled, ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_pinvoke& marshaled)
 {
 	marshaled.___written = static_cast<int32_t>(unmarshaled.___written);
+	marshaled.___countedAsUnused = static_cast<int32_t>(unmarshaled.___countedAsUnused);
 	marshaled.___writePassId = unmarshaled.___writePassId;
 	marshaled.___numReaders = unmarshaled.___numReaders;
 }
@@ -8578,12 +8637,15 @@ IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19
 	bool unmarshaledwritten_temp_0 = false;
 	unmarshaledwritten_temp_0 = static_cast<bool>(marshaled.___written);
 	unmarshaled.___written = unmarshaledwritten_temp_0;
-	int32_t unmarshaledwritePassId_temp_1 = 0;
-	unmarshaledwritePassId_temp_1 = marshaled.___writePassId;
-	unmarshaled.___writePassId = unmarshaledwritePassId_temp_1;
-	int32_t unmarshalednumReaders_temp_2 = 0;
-	unmarshalednumReaders_temp_2 = marshaled.___numReaders;
-	unmarshaled.___numReaders = unmarshalednumReaders_temp_2;
+	bool unmarshaledcountedAsUnused_temp_1 = false;
+	unmarshaledcountedAsUnused_temp_1 = static_cast<bool>(marshaled.___countedAsUnused);
+	unmarshaled.___countedAsUnused = unmarshaledcountedAsUnused_temp_1;
+	int32_t unmarshaledwritePassId_temp_2 = 0;
+	unmarshaledwritePassId_temp_2 = marshaled.___writePassId;
+	unmarshaled.___writePassId = unmarshaledwritePassId_temp_2;
+	int32_t unmarshalednumReaders_temp_3 = 0;
+	unmarshalednumReaders_temp_3 = marshaled.___numReaders;
+	unmarshaled.___numReaders = unmarshalednumReaders_temp_3;
 }
 IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshal_pinvoke_cleanup(ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_pinvoke& marshaled)
 {
@@ -8591,6 +8653,7 @@ IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19
 IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshal_com(const ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC& unmarshaled, ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_com& marshaled)
 {
 	marshaled.___written = static_cast<int32_t>(unmarshaled.___written);
+	marshaled.___countedAsUnused = static_cast<int32_t>(unmarshaled.___countedAsUnused);
 	marshaled.___writePassId = unmarshaled.___writePassId;
 	marshaled.___numReaders = unmarshaled.___numReaders;
 }
@@ -8599,12 +8662,15 @@ IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19
 	bool unmarshaledwritten_temp_0 = false;
 	unmarshaledwritten_temp_0 = static_cast<bool>(marshaled.___written);
 	unmarshaled.___written = unmarshaledwritten_temp_0;
-	int32_t unmarshaledwritePassId_temp_1 = 0;
-	unmarshaledwritePassId_temp_1 = marshaled.___writePassId;
-	unmarshaled.___writePassId = unmarshaledwritePassId_temp_1;
-	int32_t unmarshalednumReaders_temp_2 = 0;
-	unmarshalednumReaders_temp_2 = marshaled.___numReaders;
-	unmarshaled.___numReaders = unmarshalednumReaders_temp_2;
+	bool unmarshaledcountedAsUnused_temp_1 = false;
+	unmarshaledcountedAsUnused_temp_1 = static_cast<bool>(marshaled.___countedAsUnused);
+	unmarshaled.___countedAsUnused = unmarshaledcountedAsUnused_temp_1;
+	int32_t unmarshaledwritePassId_temp_2 = 0;
+	unmarshaledwritePassId_temp_2 = marshaled.___writePassId;
+	unmarshaled.___writePassId = unmarshaledwritePassId_temp_2;
+	int32_t unmarshalednumReaders_temp_3 = 0;
+	unmarshalednumReaders_temp_3 = marshaled.___numReaders;
+	unmarshaled.___numReaders = unmarshalednumReaders_temp_3;
 }
 IL2CPP_EXTERN_C void ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshal_com_cleanup(ResourceVersionedData_tC935A106FCF6C0800974D2C98DBE14E19A19B1DC_marshaled_com& marshaled)
 {

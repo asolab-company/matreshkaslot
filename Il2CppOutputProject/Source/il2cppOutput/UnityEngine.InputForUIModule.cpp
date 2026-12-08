@@ -273,6 +273,8 @@ IL2CPP_EXTERN_C String_t* _stringLiteralFC37C3EB440353C9A5ABBB14BC63DE14B1025ABF
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisIEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_m9F671544E6C66968633D115D1AC93C2098DEAA3D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_mDFDFBFF3CE3FE622108501EC13C02D41C859E5F7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m68799818F1ED001F9669189459045B1BD0012CB8_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m712893C2C48C47CCAFAD85A865C702E8D3D2B71F_RuntimeMethod_var;
@@ -1483,7 +1485,6 @@ struct InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB  : public 
 	PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935 ____penState;
 	PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 ____lastPenData;
 	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ____touchFingerIdToFingerIndex;
-	int32_t ____touchNextFingerIndex;
 	PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935 ____touchState;
 };
 struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
@@ -1917,8 +1918,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m38A5F04A2790EED5C8CB
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m3C03EC8A43435B216E7D7871090E52438A68DD0C_gshared (Dictionary_2_t42C34D1BF8C6119ECAC3C09EE68AE4612268894D* __this, Il2CppSharedGenericObject* ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m712893C2C48C47CCAFAD85A865C702E8D3D2B71F (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Clear_m935B3F117860376DC854C9E0C80CBD99BE77EEA4_fshared (Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, int32_t* ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueTuple_2__ctor_mCBAC921D80D3923BE5208C2DE5FC97CDE4ED85EF (ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_item1, bool ___1_item2, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Nullable_1_GetValueOrDefault_m8D130DB7F2A1E694736B449176F9C26DB456597B_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703 (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, int32_t ___0_value, const RuntimeMethod* method) ;
@@ -2137,11 +2140,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckIfIMEChanged_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation_mC0DDAD7BAE1018C72947BB0B30D93ACD47560438 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_SubmitCancelNavigation_m0316CAF1C7F73BAB2CF4E430C44F613EF33C7CCC (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_NextPreviousNavigation_m8D17555565CA6EE1E644E27627B457C757B27634 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, int32_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InputManagerProvider_LowestFreeFingerIndex_m0B4EE1DCBBC7CF86E5641E76E9AF78876F965A1B (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5 (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* __this, int32_t ___0_key, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_position, int32_t* ___1_targetDisplay, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_deltaPosition_m2D51F960B74C94821ED0F6A09E44C80FD796D299_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
@@ -3000,7 +3006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event__cctor_m6107FDB5923DDD2CF006C1C873
 		TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3* L_0 = (TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3*)(TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3*)SZArrayNew(TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3_il2cpp_TypeInfo_var, (uint32_t)3);
 		TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3* L_1 = L_0;
 		Il2CppFieldRvaData L_2 = {U3CPrivateImplementationDetailsU3E_t6B29E28CA76F0BA495BF5BCF159255818D90CA55_StaticFields____B6599D21CE74F24FA42D57991D6B0D0C5770322C90AF734EEB36A37F74090137_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3)};
-		il2cpp_codegen_runtime_helpers_initialize_array((RuntimeArray*)L_1, L_2);
+		il2cpp_codegen_runtime_helpers_initialize_array(L_1, L_2);
 		((Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_StaticFields*)il2cpp_codegen_static_fields_for(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var))->___TypesWithState = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_StaticFields*)il2cpp_codegen_static_fields_for(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var))->___TypesWithState), (void*)L_1);
 		return;
@@ -7538,7 +7544,6 @@ IL_0013:
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_8 = __this->____touchFingerIdToFingerIndex;
 		NullCheck(L_8);
 		Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0(L_8, NULL);
-		__this->____touchNextFingerIndex = 0;
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_9 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(L_9, NULL);
 		return;
@@ -7701,12 +7706,50 @@ IL_00ae:
 		return;
 	}
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InputManagerProvider_LowestFreeFingerIndex_m0B4EE1DCBBC7CF86E5641E76E9AF78876F965A1B (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+		goto IL_0008;
+	}
+
+IL_0004:
+	{
+		int32_t L_0 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+	}
+
+IL_0008:
+	{
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_1 = __this->____touchFingerIdToFingerIndex;
+		int32_t L_2 = V_0;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9(L_1, L_2, Dictionary_2_ContainsValue_mFAF6C96BF35F553B575E0A2CBE74C283BF39E7D9_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		int32_t L_4 = V_0;
+		return L_4;
+	}
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckTouchEvents_m2E19A96BC0262F0724541F72B33525FFAAD9B3E3 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
@@ -7731,20 +7774,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckTouchEvents_m2
 	int32_t V_8 = 0;
 	uint32_t V_9 = 0;
 	int32_t V_10 = 0;
-	int32_t V_11 = 0;
-	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 V_12;
+	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_12;
 	memset((&V_12), 0, sizeof(V_12));
-	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_13;
-	memset((&V_13), 0, sizeof(V_13));
-	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B13_0 = NULL;
-	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B12_0 = NULL;
-	float G_B14_0 = 0.0f;
-	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B14_1 = NULL;
+	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B18_0 = NULL;
+	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B17_0 = NULL;
+	float G_B19_0 = 0.0f;
+	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B19_1 = NULL;
 	{
 		V_0 = (bool)1;
 		V_1 = (bool)0;
 		V_2 = 0;
-		goto IL_0209;
+		goto IL_0232;
 	}
 
 IL_000b:
@@ -7756,38 +7798,56 @@ IL_000b:
 		L_2 = InterfaceFuncInvoker1< Touch_t03E51455ED508492B3F278903A0114FA0E87B417, int32_t >::Invoke(7, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_0, L_1);
 		V_3 = L_2;
 		int32_t L_3;
-		L_3 = Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline((&V_3), NULL);
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		L_3 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
+		if ((((int32_t)L_3) == ((int32_t)3)))
 		{
-			goto IL_0205;
+			goto IL_002e;
 		}
 	}
 	{
 		int32_t L_4;
 		L_4 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
-		if ((((int32_t)L_4) == ((int32_t)2)))
+		if ((((int32_t)L_4) == ((int32_t)4)))
 		{
-			goto IL_0205;
+			goto IL_002e;
 		}
 	}
 	{
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_5 = __this->____touchFingerIdToFingerIndex;
+		V_0 = (bool)0;
+	}
+
+IL_002e:
+	{
+		int32_t L_5;
+		L_5 = Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline((&V_3), NULL);
+		if ((((int32_t)L_5) == ((int32_t)1)))
+		{
+			goto IL_022e;
+		}
+	}
+	{
 		int32_t L_6;
-		L_6 = Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD_inline((&V_3), NULL);
-		NullCheck(L_5);
-		bool L_7;
-		L_7 = Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9(L_5, L_6, (&V_4), Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9_RuntimeMethod_var);
-		if (L_7)
+		L_6 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
+		if ((((int32_t)L_6) == ((int32_t)2)))
 		{
-			goto IL_0072;
+			goto IL_022e;
 		}
 	}
 	{
-		int32_t L_8 = __this->____touchNextFingerIndex;
-		V_10 = L_8;
-		int32_t L_9 = V_10;
-		__this->____touchNextFingerIndex = ((int32_t)il2cpp_codegen_add(L_9, 1));
-		int32_t L_10 = V_10;
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_7 = __this->____touchFingerIdToFingerIndex;
+		int32_t L_8;
+		L_8 = Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD_inline((&V_3), NULL);
+		NullCheck(L_7);
+		bool L_9;
+		L_9 = Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9(L_7, L_8, (&V_4), Dictionary_2_TryGetValue_mAAEB730BB484D3ECA345BF704F67084E465FFBF9_RuntimeMethod_var);
+		if (L_9)
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		int32_t L_10;
+		L_10 = InputManagerProvider_LowestFreeFingerIndex_m0B4EE1DCBBC7CF86E5641E76E9AF78876F965A1B(__this, NULL);
 		V_4 = L_10;
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_11 = __this->____touchFingerIdToFingerIndex;
 		int32_t L_12;
@@ -7797,214 +7857,234 @@ IL_000b:
 		Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C(L_11, L_12, L_13, Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C_RuntimeMethod_var);
 	}
 
-IL_0072:
+IL_007a:
 	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
-		L_14 = Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline((&V_3), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
-		L_15 = InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355(L_14, (&V_6), NULL);
-		V_5 = L_15;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
-		L_16 = Touch_get_deltaPosition_m2D51F960B74C94821ED0F6A09E44C80FD796D299_inline((&V_3), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
-		L_17 = InputManagerProvider_ScreenBottomLeftToPanelDelta_m560324B7D692193DD8589C4C57B3D38A1ADDAA14(L_16, NULL);
-		V_7 = L_17;
+		int32_t L_14;
+		L_14 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
+		if ((((int32_t)L_14) == ((int32_t)3)))
+		{
+			goto IL_008e;
+		}
+	}
+	{
+		int32_t L_15;
+		L_15 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
+		if ((!(((uint32_t)L_15) == ((uint32_t)4))))
+		{
+			goto IL_00a1;
+		}
+	}
+
+IL_008e:
+	{
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_16 = __this->____touchFingerIdToFingerIndex;
+		int32_t L_17;
+		L_17 = Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD_inline((&V_3), NULL);
+		NullCheck(L_16);
+		bool L_18;
+		L_18 = Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5(L_16, L_17, Dictionary_2_Remove_m6862124076457E217895F9A6113FEA9756F8CCC5_RuntimeMethod_var);
+	}
+
+IL_00a1:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline((&V_3), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20;
+		L_20 = InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355(L_19, (&V_6), NULL);
+		V_5 = L_20;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21;
+		L_21 = Touch_get_deltaPosition_m2D51F960B74C94821ED0F6A09E44C80FD796D299_inline((&V_3), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22;
+		L_22 = InputManagerProvider_ScreenBottomLeftToPanelDelta_m560324B7D692193DD8589C4C57B3D38A1ADDAA14(L_21, NULL);
+		V_7 = L_22;
 		V_8 = 1;
 		V_9 = 0;
-		int32_t L_18;
-		L_18 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
-		V_11 = L_18;
-		int32_t L_19 = V_11;
-		switch (L_19)
+		int32_t L_23;
+		L_23 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_3), NULL);
+		V_10 = L_23;
+		int32_t L_24 = V_10;
+		switch (L_24)
 		{
 			case 0:
 			{
-				goto IL_00bc;
+				goto IL_00eb;
 			}
 			case 1:
 			{
-				goto IL_0100;
+				goto IL_012b;
 			}
 			case 2:
 			{
-				goto IL_0102;
+				goto IL_012b;
 			}
 			case 3:
 			{
-				goto IL_00d4;
+				goto IL_0101;
 			}
 			case 4:
 			{
-				goto IL_00ea;
+				goto IL_0117;
 			}
 		}
 	}
 	{
-		goto IL_0102;
+		goto IL_012b;
 	}
 
-IL_00bc:
+IL_00eb:
 	{
 		V_8 = 3;
 		V_9 = 1;
-		V_0 = (bool)0;
-		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_20 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
-		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_21 = ___0_currentTime;
-		uint32_t L_22 = V_9;
+		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_25 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
+		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_26 = ___0_currentTime;
+		uint32_t L_27 = V_9;
 		CHECKED_LOCAL_INIT(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_StaticInit,(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F(L_20, L_21, L_22, NULL);
-		goto IL_0102;
+		PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F(L_25, L_26, L_27, NULL);
+		goto IL_012b;
 	}
 
-IL_00d4:
+IL_0101:
 	{
 		V_8 = 4;
 		V_9 = 1;
-		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_23 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
-		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_24 = ___0_currentTime;
-		uint32_t L_25 = V_9;
+		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_28 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
+		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_29 = ___0_currentTime;
+		uint32_t L_30 = V_9;
 		CHECKED_LOCAL_INIT(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_StaticInit,(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_23, L_24, L_25, NULL);
-		goto IL_0102;
+		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_28, L_29, L_30, NULL);
+		goto IL_012b;
 	}
 
-IL_00ea:
+IL_0117:
 	{
 		V_8 = 6;
 		V_9 = 1;
-		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_26 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
-		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_27 = ___0_currentTime;
-		uint32_t L_28 = V_9;
+		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_31 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
+		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_32 = ___0_currentTime;
+		uint32_t L_33 = V_9;
 		CHECKED_LOCAL_INIT(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_StaticInit,(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_26, L_27, L_28, NULL);
-		goto IL_0102;
+		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_31, L_32, L_33, NULL);
 	}
 
-IL_0100:
+IL_012b:
 	{
-		V_0 = (bool)0;
-	}
-
-IL_0102:
-	{
-		il2cpp_codegen_initobj((&V_12), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
-		int32_t L_29 = V_8;
-		(&V_12)->___type = L_29;
-		int32_t L_30 = V_4;
-		(&V_12)->___pointerIndex = L_30;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31 = V_5;
-		(&V_12)->___position = L_31;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32 = V_7;
-		(&V_12)->___deltaPosition = L_32;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_33;
-		L_33 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
-		(&V_12)->___scroll = L_33;
-		int32_t L_34 = V_6;
-		(&V_12)->___displayIndex = L_34;
-		float L_35;
-		L_35 = Touch_get_altitudeAngle_m26DEF010E2CDC23F4FADE8E49A986D557C07D391_inline((&V_3), NULL);
-		float L_36;
-		L_36 = Touch_get_azimuthAngle_m2F11532183492E608922A2F9D9EC9AC31D34F490_inline((&V_3), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_37;
-		L_37 = InputManagerProvider_AzimuthAndAlitutudeToTilt_m10AE8A5FD45782FC0F56618310B1BA386C3EB279(L_35, L_36, NULL);
-		(&V_12)->___tilt = L_37;
-		(&V_12)->___twist = (0.0f);
-		float L_38;
-		L_38 = Touch_get_maximumPossiblePressure_m2D147A58465EB39B397722D8597CF9E06AC85FAE_inline((&V_3), NULL);
-		float L_39;
-		L_39 = fabsf(L_38);
-		float L_40 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
-		if ((((float)L_39) > ((float)L_40)))
-		{
-			G_B13_0 = (&V_12);
-			goto IL_0185;
-		}
-		G_B12_0 = (&V_12);
-	}
-	{
-		G_B14_0 = (1.0f);
-		G_B14_1 = G_B12_0;
-		goto IL_0194;
-	}
-
-IL_0185:
-	{
+		il2cpp_codegen_initobj((&V_11), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
+		int32_t L_34 = V_8;
+		(&V_11)->___type = L_34;
+		int32_t L_35 = V_4;
+		(&V_11)->___pointerIndex = L_35;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_36 = V_5;
+		(&V_11)->___position = L_36;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_37 = V_7;
+		(&V_11)->___deltaPosition = L_37;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_38;
+		L_38 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		(&V_11)->___scroll = L_38;
+		int32_t L_39 = V_6;
+		(&V_11)->___displayIndex = L_39;
+		float L_40;
+		L_40 = Touch_get_altitudeAngle_m26DEF010E2CDC23F4FADE8E49A986D557C07D391_inline((&V_3), NULL);
 		float L_41;
-		L_41 = Touch_get_pressure_mB8214D0E920156CA4679BAC03E86106E8E4BDA5C_inline((&V_3), NULL);
-		float L_42;
-		L_42 = Touch_get_maximumPossiblePressure_m2D147A58465EB39B397722D8597CF9E06AC85FAE_inline((&V_3), NULL);
-		G_B14_0 = ((float)(L_41/L_42));
-		G_B14_1 = G_B13_0;
+		L_41 = Touch_get_azimuthAngle_m2F11532183492E608922A2F9D9EC9AC31D34F490_inline((&V_3), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_42;
+		L_42 = InputManagerProvider_AzimuthAndAlitutudeToTilt_m10AE8A5FD45782FC0F56618310B1BA386C3EB279(L_40, L_41, NULL);
+		(&V_11)->___tilt = L_42;
+		(&V_11)->___twist = (0.0f);
+		float L_43;
+		L_43 = Touch_get_maximumPossiblePressure_m2D147A58465EB39B397722D8597CF9E06AC85FAE_inline((&V_3), NULL);
+		float L_44;
+		L_44 = fabsf(L_43);
+		float L_45 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		if ((((float)L_44) > ((float)L_45)))
+		{
+			G_B18_0 = (&V_11);
+			goto IL_01ae;
+		}
+		G_B17_0 = (&V_11);
+	}
+	{
+		G_B19_0 = (1.0f);
+		G_B19_1 = G_B17_0;
+		goto IL_01bd;
 	}
 
-IL_0194:
+IL_01ae:
 	{
-		G_B14_1->___pressure = G_B14_0;
-		(&V_12)->___isInverted = (bool)0;
-		uint32_t L_43 = V_9;
-		(&V_12)->___button = L_43;
-		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_44 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
+		float L_46;
+		L_46 = Touch_get_pressure_mB8214D0E920156CA4679BAC03E86106E8E4BDA5C_inline((&V_3), NULL);
+		float L_47;
+		L_47 = Touch_get_maximumPossiblePressure_m2D147A58465EB39B397722D8597CF9E06AC85FAE_inline((&V_3), NULL);
+		G_B19_0 = ((float)(L_46/L_47));
+		G_B19_1 = G_B18_0;
+	}
+
+IL_01bd:
+	{
+		G_B19_1->___pressure = G_B19_0;
+		(&V_11)->___isInverted = (bool)0;
+		uint32_t L_48 = V_9;
+		(&V_11)->___button = L_48;
+		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_49 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		CHECKED_LOCAL_INIT(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_StaticInit,(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_45;
-		L_45 = PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B_inline(L_44, NULL);
-		(&V_12)->___buttonsState = L_45;
-		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_46 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
-		int32_t L_47;
-		L_47 = PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA_inline(L_46, NULL);
-		(&V_12)->___clickCount = L_47;
-		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_48 = ___0_currentTime;
-		PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B486D65B5AD6_inline((&V_12), L_48, NULL);
-		PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B73CC5F59A7AD0_inline((&V_12), 5, NULL);
-		PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B1069658FEA4E2B_inline((&V_12), 0, NULL);
-		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_49;
-		L_49 = InputManagerProvider_get__eventModifiers_m6EA95203111D83D273204A989AEEA7BE57182608(__this, NULL);
-		PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A924B1DF137C168A_inline((&V_12), L_49, NULL);
-		PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 L_50 = V_12;
+		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_50;
+		L_50 = PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B_inline(L_49, NULL);
+		(&V_11)->___buttonsState = L_50;
+		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_51 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
+		int32_t L_52;
+		L_52 = PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA_inline(L_51, NULL);
+		(&V_11)->___clickCount = L_52;
+		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_53 = ___0_currentTime;
+		PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B486D65B5AD6_inline((&V_11), L_53, NULL);
+		PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B73CC5F59A7AD0_inline((&V_11), 5, NULL);
+		PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B1069658FEA4E2B_inline((&V_11), 0, NULL);
+		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_54;
+		L_54 = InputManagerProvider_get__eventModifiers_m6EA95203111D83D273204A989AEEA7BE57182608(__this, NULL);
+		PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A924B1DF137C168A_inline((&V_11), L_54, NULL);
+		PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 L_55 = V_11;
 		CHECKED_LOCAL_INIT(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_StaticInit,(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_51;
-		L_51 = Event_From_m52D110CDB4E411C0CD087B16307BDE77BC23FF6D(L_50, NULL);
-		V_13 = L_51;
+		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_56;
+		L_56 = Event_From_m52D110CDB4E411C0CD087B16307BDE77BC23FF6D(L_55, NULL);
+		V_12 = L_56;
 		CHECKED_LOCAL_INIT(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticInit,(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_13), NULL);
+		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_12), NULL);
 		V_1 = (bool)1;
 	}
 
-IL_0205:
+IL_022e:
 	{
-		int32_t L_52 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_52, 1));
+		int32_t L_57 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_57, 1));
 	}
 
-IL_0209:
+IL_0232:
 	{
-		int32_t L_53 = V_2;
-		RuntimeObject* L_54 = __this->____input;
-		NullCheck(L_54);
-		int32_t L_55;
-		L_55 = InterfaceFuncInvoker0< int32_t >::Invoke(6, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_54);
-		if ((((int32_t)L_53) < ((int32_t)L_55)))
+		int32_t L_58 = V_2;
+		RuntimeObject* L_59 = __this->____input;
+		NullCheck(L_59);
+		int32_t L_60;
+		L_60 = InterfaceFuncInvoker0< int32_t >::Invoke(6, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_59);
+		if ((((int32_t)L_58) < ((int32_t)L_60)))
 		{
 			goto IL_000b;
 		}
 	}
 	{
-		bool L_56 = V_0;
-		if (!L_56)
+		bool L_61 = V_0;
+		if (!L_61)
 		{
-			goto IL_022f;
+			goto IL_0251;
 		}
 	}
 	{
-		__this->____touchNextFingerIndex = 0;
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_57 = __this->____touchFingerIdToFingerIndex;
-		NullCheck(L_57);
-		Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0(L_57, NULL);
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_62 = __this->____touchFingerIdToFingerIndex;
+		NullCheck(L_62);
+		Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0(L_62, NULL);
 	}
 
-IL_022f:
+IL_0251:
 	{
-		bool L_58 = V_1;
-		return L_58;
+		bool L_63 = V_1;
+		return L_63;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DetectPen_mA2B3A042573149D98ECAFAA4E419CC66F5EF2A74 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
@@ -11651,17 +11731,17 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_LastPositio
 		return;
 	}
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) 
-{
-	{
-		int32_t L_0 = __this->___m_Type;
-		return L_0;
-	}
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) 
 {
 	{
 		int32_t L_0 = __this->___m_Phase;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___m_Type;
 		return L_0;
 	}
 }

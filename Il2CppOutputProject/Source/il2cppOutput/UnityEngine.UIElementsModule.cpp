@@ -2950,6 +2950,10 @@ struct TouchScrollBehavior_tDFF4DB42BA6E5CFD89F263270DEBDB5E6CF4E66E
 {
 	int32_t ___value__;
 };
+struct TouchScrollDirection_t13FDADCE4B3A8CEB21A17D609D082F4DC7935008 
+{
+	int32_t ___value__;
+};
 struct Enumerator_t8E0561747D52341E3D984CF674DF7F6C0FC176D3 
 {
 	Dictionary_2_t3B57CAC20895EF5638DA97AE91F6FD26BB3FD4A4* ____dictionary;
@@ -4347,6 +4351,7 @@ struct Panel_t2B0DCF68A7A5EBC347FAE66F046EA98B53AF1AB9  : public BaseVisualEleme
 	uint32_t ___m_LastTickedHierarchyVersion;
 	uint32_t ___m_PendingHierarchyVersionChanges;
 	uint32_t ___m_PendingRepaintVersionChanges;
+	bool ___U3CisRepaintingU3Ek__BackingField;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerPrepareRepaint;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerRender;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerValidateLayout;
@@ -4386,6 +4391,7 @@ struct ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9  : public VisualElem
 	float ___m_VerticalPageSize;
 	float ___m_MouseWheelScrollSize;
 	int32_t ___m_TouchScrollBehavior;
+	int32_t ___m_TouchScrollDirection;
 	float ___m_ScrollDecelerationRate;
 	float ___k_ScaledPixelsPerPointMultiplier;
 	float ___k_TouchScrollInertiaBaseTimeInterval;
@@ -4458,6 +4464,7 @@ struct TextElement_tD56C5044CCC5552285DC8A9950CC60448C80FEE0  : public BindableE
 	bool ___isInputField;
 	bool ___m_Multiline;
 	TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* ___m_TouchScreenKeyboard;
+	bool ___m_SkipTouchScreenKeyboardSync;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___onIsReadOnlyChanged;
 	int32_t ___m_KeyboardType;
 	bool ___m_HideSoftKeyboard;
@@ -4920,6 +4927,7 @@ struct ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9_StaticFields
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___scrollDecelerationRateProperty;
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___elasticityProperty;
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___touchScrollBehaviorProperty;
+	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___touchScrollDirectionProperty;
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___nestedInteractionKindProperty;
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___modeProperty;
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E ___elasticAnimationIntervalMsProperty;

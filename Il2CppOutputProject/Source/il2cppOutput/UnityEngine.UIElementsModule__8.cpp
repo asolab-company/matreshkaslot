@@ -5485,6 +5485,7 @@ struct Panel_t2B0DCF68A7A5EBC347FAE66F046EA98B53AF1AB9  : public BaseVisualEleme
 	uint32_t ___m_LastTickedHierarchyVersion;
 	uint32_t ___m_PendingHierarchyVersionChanges;
 	uint32_t ___m_PendingRepaintVersionChanges;
+	bool ___U3CisRepaintingU3Ek__BackingField;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerPrepareRepaint;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerRender;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerValidateLayout;

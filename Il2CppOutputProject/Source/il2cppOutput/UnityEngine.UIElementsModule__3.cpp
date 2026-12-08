@@ -4746,6 +4746,7 @@ struct Panel_t2B0DCF68A7A5EBC347FAE66F046EA98B53AF1AB9  : public BaseVisualEleme
 	uint32_t ___m_LastTickedHierarchyVersion;
 	uint32_t ___m_PendingHierarchyVersionChanges;
 	uint32_t ___m_PendingRepaintVersionChanges;
+	bool ___U3CisRepaintingU3Ek__BackingField;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerPrepareRepaint;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerRender;
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerValidateLayout;
@@ -4804,6 +4805,7 @@ struct TextElement_tD56C5044CCC5552285DC8A9950CC60448C80FEE0  : public BindableE
 	bool ___isInputField;
 	bool ___m_Multiline;
 	TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* ___m_TouchScreenKeyboard;
+	bool ___m_SkipTouchScreenKeyboardSync;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___onIsReadOnlyChanged;
 	int32_t ___m_KeyboardType;
 	bool ___m_HideSoftKeyboard;

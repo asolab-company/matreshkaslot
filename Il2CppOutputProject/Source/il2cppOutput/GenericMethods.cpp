@@ -18785,85 +18785,113 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeParallelMultiHashMap_2_Initialize_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_t896C643D92AC9B70D47A50D65CB166F74009189F NativeSlice_1_SliceConvert_TisPositionTangentVertex_t2A3AA7C428755E24BA9ECCBD89F67D0828D6555C_mC9A5768FC81FE720688CF72AB9DF287FF511DCD3 (NativeSlice_1_tCEC4B2B900638EC1820BB61FE436766204DFD8DA* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	NativeSlice_1_t896C643D92AC9B70D47A50D65CB166F74009189F V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	int64_t V_1 = 0;
+	NativeSlice_1_t896C643D92AC9B70D47A50D65CB166F74009189F V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		int32_t L_0;
 		L_0 = UnsafeUtility_SizeOf_TisPositionTangentVertex_t2A3AA7C428755E24BA9ECCBD89F67D0828D6555C_m2D05EEE3FACF18840E1F713AA271F5B7B968C4F6_inline(NULL);
 		V_0 = L_0;
-		uint8_t* L_1 = __this->___m_Buffer;
-		(&V_1)->___m_Buffer = L_1;
-		int32_t L_2 = V_0;
-		(&V_1)->___m_Stride = L_2;
-		int32_t L_3 = __this->___m_Length;
-		int32_t L_4 = __this->___m_Stride;
-		int32_t L_5 = V_0;
-		(&V_1)->___m_Length = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_3, L_4))/L_5));
-		NativeSlice_1_t896C643D92AC9B70D47A50D65CB166F74009189F L_6 = V_1;
-		return L_6;
+		int32_t L_1 = __this->___m_Length;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		int32_t L_3 = __this->___m_Stride;
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		V_1 = ((int64_t)il2cpp_codegen_multiply(L_2, L_4));
+		uint8_t* L_5 = __this->___m_Buffer;
+		(&V_2)->___m_Buffer = L_5;
+		int32_t L_6 = V_0;
+		(&V_2)->___m_Stride = L_6;
+		int64_t L_7 = V_1;
+		int32_t L_8 = V_0;
+		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7/L_9)),NULL));
+		(&V_2)->___m_Length = L_10;
+		NativeSlice_1_t896C643D92AC9B70D47A50D65CB166F74009189F L_11 = V_2;
+		return L_11;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_tC7AC7DD3A727BCA7CF8B7EBDD6DE68FB33E8D9D2 NativeSlice_1_SliceConvert_TisPositionVertex_tE2E9C13E829C47759FB1722B0548D2D8925C4D12_m3A884AB015CACD97331FCB65E68CB755D3C58880 (NativeSlice_1_tCEC4B2B900638EC1820BB61FE436766204DFD8DA* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	NativeSlice_1_tC7AC7DD3A727BCA7CF8B7EBDD6DE68FB33E8D9D2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	int64_t V_1 = 0;
+	NativeSlice_1_tC7AC7DD3A727BCA7CF8B7EBDD6DE68FB33E8D9D2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		int32_t L_0;
 		L_0 = UnsafeUtility_SizeOf_TisPositionVertex_tE2E9C13E829C47759FB1722B0548D2D8925C4D12_mFE4197E975C1006D02005551269071807CA3EF78_inline(NULL);
 		V_0 = L_0;
-		uint8_t* L_1 = __this->___m_Buffer;
-		(&V_1)->___m_Buffer = L_1;
-		int32_t L_2 = V_0;
-		(&V_1)->___m_Stride = L_2;
-		int32_t L_3 = __this->___m_Length;
-		int32_t L_4 = __this->___m_Stride;
-		int32_t L_5 = V_0;
-		(&V_1)->___m_Length = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_3, L_4))/L_5));
-		NativeSlice_1_tC7AC7DD3A727BCA7CF8B7EBDD6DE68FB33E8D9D2 L_6 = V_1;
-		return L_6;
+		int32_t L_1 = __this->___m_Length;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		int32_t L_3 = __this->___m_Stride;
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		V_1 = ((int64_t)il2cpp_codegen_multiply(L_2, L_4));
+		uint8_t* L_5 = __this->___m_Buffer;
+		(&V_2)->___m_Buffer = L_5;
+		int32_t L_6 = V_0;
+		(&V_2)->___m_Stride = L_6;
+		int64_t L_7 = V_1;
+		int32_t L_8 = V_0;
+		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7/L_9)),NULL));
+		(&V_2)->___m_Length = L_10;
+		NativeSlice_1_tC7AC7DD3A727BCA7CF8B7EBDD6DE68FB33E8D9D2 L_11 = V_2;
+		return L_11;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A NativeSlice_1_SliceConvert_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m9804F154DFA87AA48A9C7DC046597959FA459359 (NativeSlice_1_tCEC4B2B900638EC1820BB61FE436766204DFD8DA* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	int64_t V_1 = 0;
+	NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		int32_t L_0;
 		L_0 = UnsafeUtility_SizeOf_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_mEC9469DBD91362D6135B8F5A81E90486BF328075_inline(NULL);
 		V_0 = L_0;
-		uint8_t* L_1 = __this->___m_Buffer;
-		(&V_1)->___m_Buffer = L_1;
-		int32_t L_2 = V_0;
-		(&V_1)->___m_Stride = L_2;
-		int32_t L_3 = __this->___m_Length;
-		int32_t L_4 = __this->___m_Stride;
-		int32_t L_5 = V_0;
-		(&V_1)->___m_Length = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_3, L_4))/L_5));
-		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_6 = V_1;
-		return L_6;
+		int32_t L_1 = __this->___m_Length;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		int32_t L_3 = __this->___m_Stride;
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		V_1 = ((int64_t)il2cpp_codegen_multiply(L_2, L_4));
+		uint8_t* L_5 = __this->___m_Buffer;
+		(&V_2)->___m_Buffer = L_5;
+		int32_t L_6 = V_0;
+		(&V_2)->___m_Stride = L_6;
+		int64_t L_7 = V_1;
+		int32_t L_8 = V_0;
+		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7/L_9)),NULL));
+		(&V_2)->___m_Length = L_10;
+		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_11 = V_2;
+		return L_11;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 NativeSlice_1_SliceConvert_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m9B3C7B8C96A74C00108C3F615F35FE026D294BFD (NativeSlice_1_tCEC4B2B900638EC1820BB61FE436766204DFD8DA* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	int64_t V_1 = 0;
+	NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		int32_t L_0;
 		L_0 = UnsafeUtility_SizeOf_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m9B300E87B5D26CCDE3FBB8E6CBF94E4C0B9FB5C5_inline(NULL);
 		V_0 = L_0;
-		uint8_t* L_1 = __this->___m_Buffer;
-		(&V_1)->___m_Buffer = L_1;
-		int32_t L_2 = V_0;
-		(&V_1)->___m_Stride = L_2;
-		int32_t L_3 = __this->___m_Length;
-		int32_t L_4 = __this->___m_Stride;
-		int32_t L_5 = V_0;
-		(&V_1)->___m_Length = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_3, L_4))/L_5));
-		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_6 = V_1;
-		return L_6;
+		int32_t L_1 = __this->___m_Length;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		int32_t L_3 = __this->___m_Stride;
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		V_1 = ((int64_t)il2cpp_codegen_multiply(L_2, L_4));
+		uint8_t* L_5 = __this->___m_Buffer;
+		(&V_2)->___m_Buffer = L_5;
+		int32_t L_6 = V_0;
+		(&V_2)->___m_Stride = L_6;
+		int64_t L_7 = V_1;
+		int32_t L_8 = V_0;
+		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7/L_9)),NULL));
+		(&V_2)->___m_Length = L_10;
+		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_11 = V_2;
+		return L_11;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_t21ECB9145DD6D35B94BDE795F5D7687542E79823 NativeSlice_1_SliceWithStride_Tisfloat4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA_mE9C663E5FE0FA3023EF569D569B8AE26EF61523B (NativeSlice_1_t834036F9BEE3B44BA1A65E51849556E5B7AEAF0A* __this, const RuntimeMethod* method) 
@@ -18894,22 +18922,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F37
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
-	NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	int64_t V_1 = 0;
+	NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		int32_t L_0;
 		L_0 = ((  int32_t (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_0;
-		uint8_t* L_1 = __this->___m_Buffer;
-		(&V_1)->___m_Buffer = L_1;
-		int32_t L_2 = V_0;
-		(&V_1)->___m_Stride = L_2;
-		int32_t L_3 = __this->___m_Length;
-		int32_t L_4 = __this->___m_Stride;
-		int32_t L_5 = V_0;
-		(&V_1)->___m_Length = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_3, L_4))/L_5));
-		NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52 L_6 = V_1;
-		return L_6;
+		int32_t L_1 = __this->___m_Length;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		int32_t L_3 = __this->___m_Stride;
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		V_1 = ((int64_t)il2cpp_codegen_multiply(L_2, L_4));
+		uint8_t* L_5 = __this->___m_Buffer;
+		(&V_2)->___m_Buffer = L_5;
+		int32_t L_6 = V_0;
+		(&V_2)->___m_Stride = L_6;
+		int64_t L_7 = V_1;
+		int32_t L_8 = V_0;
+		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_8,NULL));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7/L_9)),NULL));
+		(&V_2)->___m_Length = L_10;
+		NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52 L_11 = V_2;
+		return L_11;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52 NativeSlice_1_SliceWithStride_TisIl2CppFullySharedGenericStruct_m3CBBB7F7C24E30E29495D156CD61D886436BB645_fshared (NativeSlice_1_tA54E5D259EBCC7CD8512AA352C6F3709EB237B52* __this, const RuntimeMethod* method) 

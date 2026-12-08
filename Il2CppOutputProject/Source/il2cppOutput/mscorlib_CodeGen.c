@@ -5934,6 +5934,7 @@ extern void GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843 (
 extern void GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8 (void);
 extern void GCHandle_SetRef_m89BDD13EED80A828682061BEF6D21F334AE45FC7 (void);
 extern void GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579 (void);
+extern void GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931 (void);
 extern void GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5 (void);
 extern void GCHandle_set_Target_m1DB05E14910747D2A74ACEB4C48028C4AEBFCF3D (void);
 extern void GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6 (void);
@@ -8468,7 +8469,7 @@ extern void CStreamWriter_Write_m9074BCE272DB3F2C8CBC3C1F99C12B0A3361ED31 (void)
 extern void CStreamWriter_WriteLine_mA01BC2C9A80D4B4A660C3480FAF8B5F16D77B940 (void);
 extern void U3CPrivateImplementationDetailsU3E_ComputeStringHash_m52370B9D7DEAF095B34C6AE27338067A3A1CF886 (void);
 extern void ThrowStub_ThrowNotSupportedException_m02C318CA8F5812C025CBEDEA07A5DE5D0FDBB25F (void);
-static Il2CppMethodPointer s_methodPointers[9752] = 
+static Il2CppMethodPointer s_methodPointers[9753] = 
 {
 	Interop_GetExceptionForIoErrno_m701F71EF26E8E84C4DB2278B54D7F89BD522C7E7,
 	Interop_GetIOException_m4AEFBBA1E1D56F9C4D69CDD0626267AB8CFC9943,
@@ -14935,6 +14936,7 @@ static Il2CppMethodPointer s_methodPointers[9752] =
 	GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8,
 	GCHandle_SetRef_m89BDD13EED80A828682061BEF6D21F334AE45FC7,
 	GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579,
+	GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931,
 	GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5,
 	GCHandle_set_Target_m1DB05E14910747D2A74ACEB4C48028C4AEBFCF3D,
 	GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6,
@@ -19104,26 +19106,26 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[444] =
 	{ 0x06000FF4, TimerComparer_Compare_mF22E31DC9EF0FF26F98617280E30833F773117AD_AdjustorThunk },
 	{ 0x06001783, StreamingContext_Equals_mBE395951D0C7AAB2B0F05216DE2EA65D09927BD1_AdjustorThunk },
 	{ 0x06001784, StreamingContext_GetHashCode_m7491240465078B9D46C0A98757E06713EDBA5E2F_AdjustorThunk },
-	{ 0x06001950, GCHandle_Equals_m27E0A4AD1CA71DA8071F816D6BFCD7556BC3E015_AdjustorThunk },
-	{ 0x06001951, GCHandle_GetHashCode_m0CC8441CFC3B1DA699B8D77F4CF69BFE88EBA442_AdjustorThunk },
-	{ 0x060019A4, TaskAwaiter_UnsafeOnCompleted_mF1081A8F37EBEA02847BAE72365A1F65DAA932D7_AdjustorThunk },
-	{ 0x06001BE9, CustomAttributeNamedArgument_Equals_mB1743B7F2494519A511010F4CB52FC26DF692151_AdjustorThunk },
-	{ 0x06001BEA, CustomAttributeNamedArgument_GetHashCode_mD8D80A854CDFD86C8B44D327EC991A61543CADDF_AdjustorThunk },
-	{ 0x06001BED, CustomAttributeNamedArgument_ToString_mA2D4205DA694C3D116D2491821B1CACFE8410E2A_AdjustorThunk },
-	{ 0x06001BF2, CustomAttributeTypedArgument_Equals_m88F54FC46D513F75E9C932B5AB529E7C3895D917_AdjustorThunk },
-	{ 0x06001BF3, CustomAttributeTypedArgument_GetHashCode_m59648CD94D01B7C688B711C3F2D83275D07991CA_AdjustorThunk },
-	{ 0x06001BF6, CustomAttributeTypedArgument_ToString_mC0705FA02D0D7678D5C8EEBF4B4606B20D6CE859_AdjustorThunk },
+	{ 0x06001951, GCHandle_Equals_m27E0A4AD1CA71DA8071F816D6BFCD7556BC3E015_AdjustorThunk },
+	{ 0x06001952, GCHandle_GetHashCode_m0CC8441CFC3B1DA699B8D77F4CF69BFE88EBA442_AdjustorThunk },
+	{ 0x060019A5, TaskAwaiter_UnsafeOnCompleted_mF1081A8F37EBEA02847BAE72365A1F65DAA932D7_AdjustorThunk },
+	{ 0x06001BEA, CustomAttributeNamedArgument_Equals_mB1743B7F2494519A511010F4CB52FC26DF692151_AdjustorThunk },
+	{ 0x06001BEB, CustomAttributeNamedArgument_GetHashCode_mD8D80A854CDFD86C8B44D327EC991A61543CADDF_AdjustorThunk },
+	{ 0x06001BEE, CustomAttributeNamedArgument_ToString_mA2D4205DA694C3D116D2491821B1CACFE8410E2A_AdjustorThunk },
+	{ 0x06001BF3, CustomAttributeTypedArgument_Equals_m88F54FC46D513F75E9C932B5AB529E7C3895D917_AdjustorThunk },
+	{ 0x06001BF4, CustomAttributeTypedArgument_GetHashCode_m59648CD94D01B7C688B711C3F2D83275D07991CA_AdjustorThunk },
+	{ 0x06001BF7, CustomAttributeTypedArgument_ToString_mC0705FA02D0D7678D5C8EEBF4B4606B20D6CE859_AdjustorThunk },
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[2] = 
 {
 	{ 0x06000F30, 49,  (void**)&OSSpecificSynchronizationContext_InvocationEntry_mF93C3CF6DBEC86E377576D840CAF517CB6E4D7E3_RuntimeMethod_var, 0 },
-	{ 0x060020C4, 10,  (void**)&CultureInfo_OnCultureInfoChangedInAppX_m407BCFC1029A4485B7B063BC2F3601968C3BE577_RuntimeMethod_var, 0 },
+	{ 0x060020C5, 10,  (void**)&CultureInfo_OnCultureInfoChangedInAppX_m407BCFC1029A4485B7B063BC2F3601968C3BE577_RuntimeMethod_var, 0 },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_mscorlib_CodeGenModule;
 const Il2CppCodeGenModule g_mscorlib_CodeGenModule = 
 {
 	"mscorlib.dll",
-	9752,
+	9753,
 	s_methodPointers,
 	444,
 	s_adjustorThunks,
