@@ -12478,7 +12478,7 @@ IL_0041:
 		String_t* L_14 = V_2;
 		NullCheck(L_13);
 		bool L_15;
-		L_15 = VirtualFuncInvoker1< bool, RuntimeObject* >::Invoke(15, L_13, L_14);
+		L_15 = VirtualFuncInvoker1< bool, RuntimeObject* >::Invoke(17, L_13, L_14);
 		if (!L_15)
 		{
 			goto IL_0065;
@@ -12489,7 +12489,7 @@ IL_0041:
 		String_t* L_17 = V_2;
 		NullCheck(L_16);
 		RuntimeObject* L_18;
-		L_18 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(17, L_16, L_17);
+		L_18 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(19, L_16, L_17);
 		V_0 = ((*(int64_t*)UnBox(L_18, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
 		V_1 = (bool)0;
 		goto IL_008d;
@@ -12509,7 +12509,7 @@ IL_0065:
 		int64_t L_25 = L_24;
 		RuntimeObject* L_26 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_25);
 		NullCheck(L_22);
-		VirtualActionInvoker2< RuntimeObject*, RuntimeObject* >::Invoke(18, L_22, L_23, L_26);
+		VirtualActionInvoker2< RuntimeObject*, RuntimeObject* >::Invoke(20, L_22, L_23, L_26);
 	}
 
 IL_008d:

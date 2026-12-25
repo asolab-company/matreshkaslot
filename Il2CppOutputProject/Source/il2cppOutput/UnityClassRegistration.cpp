@@ -3,17 +3,23 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Scripting();
 	RegisterModule_Scripting();
 
-	void RegisterModule_Mathematics();
-	RegisterModule_Mathematics();
-
 	void RegisterModule_Core();
 	RegisterModule_Core();
+
+	void RegisterModule_JSONSerialize();
+	RegisterModule_JSONSerialize();
+
+	void RegisterModule_AndroidJNI();
+	RegisterModule_AndroidJNI();
 
 	void RegisterModule_Animation();
 	RegisterModule_Animation();
 
 	void RegisterModule_Audio();
 	RegisterModule_Audio();
+
+	void RegisterModule_Burst();
+	RegisterModule_Burst();
 
 	void RegisterModule_ContentLoad();
 	RegisterModule_ContentLoad();
@@ -36,8 +42,8 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_AssetBundle();
 	RegisterModule_AssetBundle();
 
-	void RegisterModule_Burst();
-	RegisterModule_Burst();
+	void RegisterModule_Input();
+	RegisterModule_Input();
 
 	void RegisterModule_InputLegacy();
 	RegisterModule_InputLegacy();
@@ -51,11 +57,8 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_InputForUI();
 	RegisterModule_InputForUI();
 
-	void RegisterModule_JSONSerialize();
-	RegisterModule_JSONSerialize();
-
-	void RegisterModule_Input();
-	RegisterModule_Input();
+	void RegisterModule_Mathematics();
+	RegisterModule_Mathematics();
 
 	void RegisterModule_ManagedKernel();
 	RegisterModule_ManagedKernel();

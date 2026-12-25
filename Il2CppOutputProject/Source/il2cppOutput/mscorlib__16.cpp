@@ -21430,7 +21430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Hashtable_InitHash_mE575CF5A0F7C4EE3
 	{
 		RuntimeObject* L_0 = ___0_key;
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(20, __this, L_0);
+		L_1 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(22, __this, L_0);
 		V_0 = ((int32_t)(L_1&((int32_t)2147483647LL)));
 		uint32_t* L_2 = ___2_seed;
 		uint32_t L_3 = V_0;
@@ -21524,7 +21524,7 @@ IL_0042:
 		NullCheck(L_20);
 		RuntimeObject* L_22 = ((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_21)))->___val;
 		NullCheck(L_18);
-		VirtualActionInvoker2< RuntimeObject*, RuntimeObject* >::Invoke(18, L_18, L_19, L_22);
+		VirtualActionInvoker2< RuntimeObject*, RuntimeObject* >::Invoke(20, L_18, L_19, L_22);
 	}
 
 IL_006d:
@@ -21618,7 +21618,7 @@ IL_0048:
 		RuntimeObject* L_22 = L_21.___key;
 		RuntimeObject* L_23 = ___0_key;
 		bool L_24;
-		L_24 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(21, __this, L_22, L_23);
+		L_24 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(23, __this, L_22, L_23);
 		if (!L_24)
 		{
 			goto IL_006c;
@@ -21855,7 +21855,7 @@ IL_0040:
 		L_8 = il2cpp_codegen_array_get_length(L_7);
 		int32_t L_9 = ___1_arrayIndex;
 		int32_t L_10;
-		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(25, __this);
+		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(27, __this);
 		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_8, L_9))) >= ((int32_t)L_10)))
 		{
 			goto IL_005b;
@@ -22060,7 +22060,7 @@ IL_0079:
 		RuntimeObject* L_26 = L_25.___key;
 		RuntimeObject* L_27 = ___0_key;
 		bool L_28;
-		L_28 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(21, __this, L_26, L_27);
+		L_28 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(23, __this, L_26, L_27);
 		if (!L_28)
 		{
 			goto IL_00a3;
@@ -22624,7 +22624,7 @@ IL_015e:
 		RuntimeObject* L_58 = ((L_56)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_57)))->___key;
 		RuntimeObject* L_59 = ___0_key;
 		bool L_60;
-		L_60 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(21, __this, L_58, L_59);
+		L_60 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(23, __this, L_58, L_59);
 		if (!L_60)
 		{
 			goto IL_01e8;
@@ -22932,7 +22932,7 @@ IL_0035:
 		RuntimeObject* L_19 = L_18.___key;
 		RuntimeObject* L_20 = ___0_key;
 		bool L_21;
-		L_21 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(21, __this, L_19, L_20);
+		L_21 = VirtualFuncInvoker2< bool, RuntimeObject*, RuntimeObject* >::Invoke(23, __this, L_19, L_20);
 		if (!L_21)
 		{
 			goto IL_0102;
@@ -23099,7 +23099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hashtable_GetObjectData_m1BD67716932F63B
 IL_000e:
 	{
 		RuntimeObject* L_2;
-		L_2 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(24, __this);
+		L_2 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(26, __this);
 		V_0 = L_2;
 		V_1 = (bool)0;
 	}
@@ -24092,7 +24092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KeyCollection_get_SyncRoot_m6F
 		Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* L_0 = __this->____hashtable;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
-		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(24, L_0);
+		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(26, L_0);
 		return L_1;
 	}
 }
