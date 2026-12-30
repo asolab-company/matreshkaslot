@@ -4,6 +4,17 @@
 
 
 
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
 
 struct Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C;
 struct Dictionary_2_t36B17C1CDA9BE4EE8C94D25A0DC9A7F4C75D51D7;
@@ -27,23 +38,39 @@ struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
 struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
 struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
 struct TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE;
+struct TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429;
+struct TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6;
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
 struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA;
 struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
 struct Delegate_t;
+struct DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68;
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct EmbeddedAttribute_t62225631BB65062906FDEF1ED16845EF6E34BB4A;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
 struct MethodInfo_t;
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct RefSafetyRulesAttribute_tF2D10A0D686DC14FBE5BEBC465DA883AB2EE2030;
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
 struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
 struct String_t;
 struct Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667;
 struct TerrainData_t615A68EAC648066681875D47FC641496D12F2E24;
 struct TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB;
 struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D;
+struct Type_t;
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 struct HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0;
 struct TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F;
@@ -51,20 +78,37 @@ struct U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3;
 struct U3CU3Ec__DisplayClass2_0_t0E9CE80E29A8238529BFBB9FCD0C8D0AAD68A57E;
 struct U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951;
 
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass2_0_t0E9CE80E29A8238529BFBB9FCD0C8D0AAD68A57E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral35D2B32011E88B81022A77D21A28C39AA1800B52;
+IL2CPP_EXTERN_C String_t* _stringLiteralD32A5C3447455971CC7711F1D50D6DE4B44D044A;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralFAA7C04A851925650B82E9B390175EE79E020DB1;
 IL2CPP_EXTERN_C String_t* _stringLiteralFD093BF647113E1F68097589713DF034331718B2;
+IL2CPP_EXTERN_C const RuntimeMethod* BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m265E9FB46C80D234AEB47C08D701628D57DBA132_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m4E7AE6465929CEEA79B5921CFF3D4BD64E249AF9_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m384365266E590EDD82F8949169A3C502E643AC95_RuntimeMethod_var;
@@ -73,9 +117,21 @@ IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m5665AD243B285B8D26138C6
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mCA22422F902B1FF70914D8FA2EF849DA0DCDC87D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Keys_mBE9BF06497225D54AC2D2D7AEF6D0F94169B10D4_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_Unmarshal_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m1D40885C9C125E5F6C28DAECBFEC0B31A5A4255D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_Unmarshal_TisRenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_mC69C1B5825E99F1D745EF3A54FD7897B43216A67_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_Unmarshal_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m469C5EE65867CB2CF55097A859290E311F029FB8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TerrainCallbacks___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mF258C9495C61D31233B1A6A042C76B757B206CA6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TerrainData_GetHeights_m3E5C109E98E72A23E39B92F7DF48D87888B2D488_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TerrainData_GetHoles_mE81BB7B6E8764586CC5BA130AC075536D0617318_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass2_1_U3CCollectTerrainsU3Eb__0_m57E871EB2399E5FB7DF78B3C9EBFBF152116AC2C_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass3_0_U3CCreateFromPlacementU3Eb__0_m703A4D4E3D378C9896199B70A89FCDF1A07C737B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* UnityEngine__TerrainModule__SFR_tDFE6CA23B66BD901ED22CDFA11B27BC88C7E8A01_0_0_0_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
 struct Exception_t_marshaled_com;
@@ -83,6 +139,11 @@ struct Exception_t_marshaled_pinvoke;
 
 struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
 struct TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE;
+struct TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429;
+struct TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6;
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4;
 
 IL2CPP_EXTERN_C_BEGIN
 IL2CPP_EXTERN_C_END
@@ -121,11 +182,20 @@ struct Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119  : public RuntimeO
 	ValueCollection_tAD845AD3A8539F70A13D1BE6F0351D29799ADEAB* ____values;
 	RuntimeObject* ____syncRoot;
 };
+struct EmptyArray_1_t99027E8A71C50B8C15728EE8E09469FF59B92A81  : public RuntimeObject
+{
+};
 struct KeyCollection_tE33A2EB76F7F1DBF4EF03A4D82E8E0A13B74637E  : public RuntimeObject
 {
 	Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* ____dictionary;
 };
 struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA  : public RuntimeObject
+{
+};
+struct ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
 {
 };
 struct SpeedTreeWindManager_t08B294FDBA482D641F3476518E7EAC5B1FBFEBC2  : public RuntimeObject
@@ -142,6 +212,27 @@ struct TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C  : public Runt
 struct TerrainUtility_t2033CBF4E86976650C0371A424B6BDD6B051451D  : public RuntimeObject
 {
 };
+struct TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D  : public RuntimeObject
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Prefab;
+	float ___m_BendFactor;
+	int32_t ___m_NavMeshLod;
+};
+struct TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_pinvoke
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Prefab;
+	float ___m_BendFactor;
+	int32_t ___m_NavMeshLod;
+};
+struct TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_com
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Prefab;
+	float ___m_BendFactor;
+	int32_t ___m_NavMeshLod;
+};
+struct UnityEngine__TerrainModule__SFR_tDFE6CA23B66BD901ED22CDFA11B27BC88C7E8A01  : public RuntimeObject
+{
+};
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
 {
 };
@@ -149,6 +240,9 @@ struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
 {
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct __UnityModuleInitialization_t8EFFBD452CE741E9A7BA66939260EBB9F10B76EF  : public RuntimeObject
 {
 };
 struct U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3  : public RuntimeObject
@@ -163,6 +257,14 @@ struct U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951  : pub
 {
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___t;
 	U3CU3Ec__DisplayClass2_0_t0E9CE80E29A8238529BFBB9FCD0C8D0AAD68A57E* ___CSU24U3CU3E8__locals1;
+};
+struct ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448 
+{
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___array;
+};
+struct ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78 
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___array;
 };
 typedef Il2CppFullySharedGenericStruct Enumerator_tE10E03C65C00BC14DE96993EA5248F610F88C977;
 struct KeyValuePair_2_t5106DD80E20DAA18F0718F331B82E30C0F196873 
@@ -179,6 +281,77 @@ typedef Il2CppFullySharedGenericStruct KeyValuePair_2_t28EF90BF7804CE5D7F99A3642
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
 {
 	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___rgba;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___rgba_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			uint8_t ___r;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			uint8_t ___r_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___g_OffsetPadding[1];
+			uint8_t ___g;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___g_OffsetPadding_forAlignmentOnly[1];
+			uint8_t ___g_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___b_OffsetPadding[2];
+			uint8_t ___b;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___b_OffsetPadding_forAlignmentOnly[2];
+			uint8_t ___b_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___a_OffsetPadding[3];
+			uint8_t ___a;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___a_OffsetPadding_forAlignmentOnly[3];
+			uint8_t ___a_forAlignmentOnly;
+		};
+	};
+};
+struct DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68  : public ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419
+{
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ____cleanup;
+	String_t* ____ownerDescription;
 };
 struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
 {
@@ -250,6 +423,14 @@ struct TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09
 	int32_t ___tileX;
 	int32_t ___tileZ;
 };
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct UIntPtr_t 
+{
+	void* ____pointer;
+};
 struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
 {
 	float ___x;
@@ -271,6 +452,10 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
 	};
 };
+struct NativeOwnedMemory_t78EF0D467F14059891C564355B0AEFDE81175B2B 
+{
+	void* ___data;
+};
 struct U3CuintParamOffsetsU3Ee__FixedBuffer_t2E4363F4BFA3E7F576BD772F2D3538C28A9C4D52 
 {
 	union
@@ -283,6 +468,10 @@ struct U3CuintParamOffsetsU3Ee__FixedBuffer_t2E4363F4BFA3E7F576BD772F2D3538C28A9
 	};
 };
 struct ByReference_1_tA1EDA2A801CDA440B5FACA1FE234FE951748D2FF 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_tB569E7617DA2FD18B9E33985FF76188AD55372E2 
 {
 	intptr_t ____value;
 };
@@ -452,6 +641,14 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
 {
 	intptr_t ___m_CachedPtr;
 };
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct ScopeTransitionType_t90517899E2686A0715E122C66E11ABF26A02FE8B 
+{
+	int32_t ___value__;
+};
 struct SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA 
 {
 	intptr_t ___bufferPtr;
@@ -464,9 +661,28 @@ struct TerrainMapStatusCode_t5F36434C02953C1E58623F2E3A41D7B5FC8ADCA8
 {
 	int32_t ___value__;
 };
+struct TreeInstance_t382B018173ED020660D262061EA9424682614F50 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___position;
+	float ___widthScale;
+	float ___heightScale;
+	float ___rotation;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___color;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___lightmapColor;
+	int32_t ___prototypeIndex;
+	float ___temporaryDistance;
+};
+struct DataOwner_tCE1526E8508042F97CE454B8F70D36044C421CA5 
+{
+	int32_t ___value__;
+};
 struct BoundaryValueType_t2B2F2E941A2F5A0411741220B4700D421279EF67 
 {
 	int32_t ___value__;
+};
+struct RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 
+{
+	intptr_t ___m_Previous;
 };
 struct Enumerator_t4B54697825D0059AED7437C1585FDF185FF80B5B 
 {
@@ -489,12 +705,35 @@ struct ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686
 	ByReference_1_tA1EDA2A801CDA440B5FACA1FE234FE951748D2FF ____pointer;
 	int32_t ____length;
 };
+struct ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247 
+{
+	ByReference_1_tB569E7617DA2FD18B9E33985FF76188AD55372E2 ____pointer;
+	int32_t ____length;
+};
 struct ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC 
 {
 	ByReference_1_t607C1F3BC28B0E21B969461CDB0720FB01A82141 ____pointer;
 	int32_t ____length;
 };
+struct Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 
+{
+	ByReference_1_tB569E7617DA2FD18B9E33985FF76188AD55372E2 ____pointer;
+	int32_t ____length;
+};
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536 
+{
+	void* ___data;
+	int32_t ___size;
+	int32_t ___capacity;
+	int32_t ___dataOwner;
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
 struct MulticastDelegate_t  : public Delegate_t
@@ -521,16 +760,37 @@ struct TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB  : public RuntimeObj
 	int32_t ___m_errorCode;
 	Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* ___m_terrainTiles;
 };
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
 struct Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055  : public MulticastDelegate_t
 {
 };
 struct Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88  : public MulticastDelegate_t
 {
 };
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	String_t* ____paramName;
+};
 struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
 {
 };
+struct BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589 
+{
+	MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536 ___arrayWrapper;
+};
 struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27  : public Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700
 {
 };
 struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
@@ -545,6 +805,10 @@ struct TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F  : publi
 struct Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
 {
 };
+struct EmptyArray_1_t99027E8A71C50B8C15728EE8E09469FF59B92A81_StaticFields
+{
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___Value;
+};
 struct String_t_StaticFields
 {
 	String_t* ___Empty;
@@ -553,6 +817,7 @@ struct TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields
 {
 	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* ___heightmapChanged;
 	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* ___textureChanged;
+	DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
 };
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 {
@@ -571,6 +836,10 @@ struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
 struct RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_StaticFields
 {
 	RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___kZero;
+};
+struct UIntPtr_t_StaticFields
+{
+	uintptr_t ___Zero;
 };
 struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
 {
@@ -600,6 +869,11 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
 {
 	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
 };
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_StaticFields
+{
+	int32_t ___k_ColorId;
+	int32_t ___k_MainTexId;
+};
 struct TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields
 {
 	int32_t ___k_MaximumResolution;
@@ -610,6 +884,16 @@ struct TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields
 	int32_t ___k_MaximumAlphamapResolution;
 	int32_t ___k_MinimumBaseMapResolution;
 	int32_t ___k_MaximumBaseMapResolution;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
 };
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -682,11 +966,258 @@ struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771  : public Runtim
 		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
 	}
 };
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+	inline float GetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1, float value)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1, float value)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+};
+struct BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6  : public RuntimeArray
+{
+	ALIGN_FIELD (8) bool m_Items[1];
+
+	inline bool GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline bool* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, bool value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline bool GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline bool* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, bool value)
+	{
+		m_Items[index] = value;
+	}
+	inline bool GetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline bool* GetAddressAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1, bool value)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+	inline bool GetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline bool* GetAddressAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1, bool value)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+};
+struct TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429  : public RuntimeArray
+{
+	ALIGN_FIELD (8) TreeInstance_t382B018173ED020660D262061EA9424682614F50 m_Items[1];
+
+	inline TreeInstance_t382B018173ED020660D262061EA9424682614F50 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline TreeInstance_t382B018173ED020660D262061EA9424682614F50* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, TreeInstance_t382B018173ED020660D262061EA9424682614F50 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline TreeInstance_t382B018173ED020660D262061EA9424682614F50 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline TreeInstance_t382B018173ED020660D262061EA9424682614F50* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, TreeInstance_t382B018173ED020660D262061EA9424682614F50 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A  : public RuntimeArray
+{
+	ALIGN_FIELD (8) TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* m_Items[1];
+
+	inline TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
+	}
+};
 
 
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* MarshalledUnityObject_Unmarshal_TisIl2CppSharedGenericObject_mDFF812844C3A315BA334E9FD102E4EE28E2847B1_gshared_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Marshal_TisIl2CppSharedGenericObject_m35CB06885EF5600EDBB840B54EDAF3A806896DBB_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429** ___0_array, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mE9631D7F383C3F1A78E43CE3DB05A61B29162272_gshared (Dictionary_2_tAF7DE67DAD3F687B6F1B50E2540835E63CF6C642* __this, TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 ___0_key, Il2CppSharedGenericObject** ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Predicate_1__ctor_m7D1570CDB641655E3D88721AFB55C6C3AD34B7C3_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Predicate_1_Invoke_mDF332C0CEB003C0D86A1E3A194ECFA96D424E34C_gshared_inline (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
@@ -712,10 +1243,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mA23158C8E2FDA7E8123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mE51B53FE0EFD8B43D819A1D56E183957BE570204_gshared (Enumerator_t81A2148DB17455F54BFD43D8DE4377EB070272D1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* ReadOnlySpan_1_GetPinnableReference_m9D6823661F0B12D72F4403789EFBE9FB85F765B0_fshared (ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ReadOnlySpan_1_get_Length_m4430960CA0D0458B1A1106DD246CA9AB746B5DB2_fshared_inline (ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline (intptr_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_mDD9200CF59243B839A2C8C87EF6E34CD827BEA4C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448_m8ACF40E166D203A841E6FCAF0FD8D3CD2ADA00FF_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* ___0_collectionAccessor, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayByRefMarshallingAccessor_2_GetArray_m70D493520CB453BEA5D9C5165408D7DDF4624DAC_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m7E8EAC16BA27D563738E33774AB2EEE39732360A_inline (intptr_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mF13D7CAF0665F0E73E26B2ADEDFE66120210FD52_fshared (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_mA53191D2B26AAE7FD4AA51CE1E88BC6DFD6B0BD7_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, int32_t ___0_newSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mC87EDA94F5431FAB74039DE6C82DB3F216501D6C_inline (ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 ArrayByRefMarshallingAccessor_2_AsSpan_m5120F2D1DA8A887472E5BCA9CA382525F5BC9586_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnlySpan_1_CopyTo_m1478F792E4DF74EB0BCEA2DBF435AEE5FD2A796A (ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247* __this, Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 ___0_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m49C3B30764D07DEE79047B7AFF58FF72A29C760C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetNull_mF96754572BA5C2C2B2648427DFCF6AC70A7A9A0B_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline (Il2CppFullySharedGenericAny* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 Span_1_op_Implicit_mB113FB7017B9A4D597D136A4C576F82C2F82BECD (TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* Array_Empty_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_mBD2CBC84443F3863E2D1A5964E5CA40430058BBD_inline (const RuntimeMethod* method) ;
 
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2 (Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_RegisterLifecycleMethod_m97A379D63FB2FE4E15E321D46E47D3E91D06ED77 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain__ctor_m11F03EC6C1E68752DDCAE8EF2DED99CFD939FCDC (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D (void* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_typeHandle, String_t* ___1_typeName, intptr_t ___2_factoryPtr, int32_t ___3_hardcodedPersistentId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData__ctor_m1B68EB89248D5706C2528F47279812F824E27A2E (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 TypeManagerV2_BeginRegistration_m2DE8503D485F3EE30CA468EF7CEF9C7B89764149 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_anchorTypeHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RegistrationScope_Dispose_m797DE92790B341F33666EE33697FB0ABBC11B43B (RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F5plN_m5220A4D01EEA54BF645BD99D796BA644B084446E_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F7rpl_m9CBEA74105E6C1AA644F4E75C776145635509187_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_FHoGw_mF463BD1469B7120F995E8C7F4AB8D544A52DEB82_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F4SZT_mBB2C0EB117AAF50D6234E5E5B63CEFDABE652977_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_Register_m44CDCC1BE5A6D493E31C78DE5CF4D2024C06E638 (const RuntimeMethod* method) ;
 inline intptr_t MarshalledUnityObject_MarshalNotNull_TisTerrain_t7F309492F67238DBFBC4566F47385B2A665CF667_m5C752A3514E7A6A58FBD0CD606DF7BA9E9CF998F_inline (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_obj, const RuntimeMethod* method)
 {
 	return ((  intptr_t (*) (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, const RuntimeMethod*))MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline)(___0_obj, method);
@@ -728,20 +1283,63 @@ inline TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* MarshalledUnityObj
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_Injected_mA9DE75C25C170261E5DDDFB0CC7C429C83CC2E96 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
+inline Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* MarshalledUnityObject_Unmarshal_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m1D40885C9C125E5F6C28DAECBFEC0B31A5A4255D_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method)
+{
+	return ((  Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* (*) (intptr_t, const RuntimeMethod*))MarshalledUnityObject_Unmarshal_TisIl2CppSharedGenericObject_mDFF812844C3A315BA334E9FD102E4EE28E2847B1_gshared_inline)(___0_gcHandlePtr, method);
+}
 inline intptr_t MarshalledUnityObject_Marshal_TisTerrain_t7F309492F67238DBFBC4566F47385B2A665CF667_m8448607A5324D62A2D2536705E9E6970EB631CFE_inline (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_obj, const RuntimeMethod* method)
 {
 	return ((  intptr_t (*) (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, const RuntimeMethod*))MarshalledUnityObject_Marshal_TisIl2CppSharedGenericObject_m35CB06885EF5600EDBB840B54EDAF3A806896DBB_gshared_inline)(___0_obj, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87 (intptr_t ___0__unity_self, intptr_t ___1_left, intptr_t ___2_top, intptr_t ___3_right, intptr_t ___4_bottom, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour__ctor_m00422B6EFEA829BCB116D715E74F1EAD2CB6F4F8 (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* TerrainData_get_users_m0C569F1AD5853CEBF3C572723A1CAD04AC8433C4 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875_inline (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_heightRegion, bool ___2_synched, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE_inline (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, String_t* ___1_textureName, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___2_texelRegion, bool ___3_synched, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_remove_heightmapChanged_m922A2608D0BDFD0A4324592527E28DCEB633F17A (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_remove_textureChanged_m4B1C823F9DE53D68B8A69CCD7A5712DB946BCD27 (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateAutoCleanup__ctor_mB474BD27BE760BFCB12ECA971C91A5626570CCB1 (DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_cleanup, Type_t* ___1_scopeType, int32_t ___2_cleanOn, String_t* ___3_ownerDescription, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TreePrototype_Equals_m6F39B894827A28E1ADBF4403922FFCA8CF55E265 (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Object_GetHashCode_m372C5A7AB16CAC13307C11C4256D706CE57E090C (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Type_op_Inequality_m83209C7BB3C05DFBEA3B6199B0BEFE8037301172 (Type_t* ___0_left, Type_t* ___1_right, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* TreePrototype_get_prefab_mCE1630C35B09770D35B2ECA45B98D1CB6D5AC67C_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TreePrototype_get_bendFactor_mC78774070395FFBEF5588233ED4C40D253F2B087_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TreePrototype_get_navMeshLod_m68F7C292A64B7560076E09BF0B3AB6D681886C6C_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_m2149FA40CEC8D82AC20D3508AB40C0D8EFEF68E6 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_terrainData, const RuntimeMethod* method) ;
 inline intptr_t MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_obj, const RuntimeMethod* method)
 {
 	return ((  intptr_t (*) (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24*, const RuntimeMethod*))MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline)(___0_obj, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
+inline RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* MarshalledUnityObject_Unmarshal_TisRenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_mC69C1B5825E99F1D745EF3A54FD7897B43216A67_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method)
+{
+	return ((  RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* (*) (intptr_t, const RuntimeMethod*))MarshalledUnityObject_Unmarshal_TisIl2CppSharedGenericObject_mDFF812844C3A315BA334E9FD102E4EE28E2847B1_gshared_inline)(___0_gcHandlePtr, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_internalHeightmapResolution_m83C6A32499AAAAFDD57DF73BA460CBCF02F98118 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124 (intptr_t ___0__unity_self, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_ret, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_heightmapResolution_m39FE9A5C31A80B28021F8E2484EF5F2664798836 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_get_size_Injected_m1C82C60B85758AF5A59AF1B717FCA64D4593D00B (intptr_t ___0__unity_self, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_ret, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHeights_mF649075059547FBDF556A1769A043F4A49B83C48 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* ___4_heights, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* __this, void* ___0_begin, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18 (intptr_t ___0__unity_self, int32_t ___1_xBase, int32_t ___2_yBase, int32_t ___3_width, int32_t ___4_height, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___5_heights, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_holesResolution_m9DE109FB3A0874F7F4706543D0903AFA12D1BC53 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHoles_m72888FE42F8FFA87F3ECBEE7EE91343CC1FC8D54 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* ___4_holes, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980 (intptr_t ___0__unity_self, int32_t ___1_xBase, int32_t ___2_yBase, int32_t ___3_width, int32_t ___4_height, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___5_holes, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* TerrainData_Internal_GetTreeInstances_m0DCDC4D93E2CEC457C5BD8D0FE898B5A632E8347 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429** ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD (intptr_t ___0__unity_self, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* ___1_ret, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionInternal_Injected_m0AF40441EE82CBFBAC88B685252DA41404DA510C (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* TerrainData_get_users_Injected_m611BB0CB4A97F4E083D4A4855EDF05B6375E6535 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E (int32_t ___0_type, const RuntimeMethod* method) ;
@@ -752,7 +1350,6 @@ inline bool Dictionary_2_TryGetValue_mA4944115ADCBA991881F907C9E48413EB1EFE42A (
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_0__ctor_mAFD4AEF760F5CC7CE66BAD750DAD3697397E8945 (U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701 (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* Terrain_get_terrainData_m3B6C1D89471A4E1C60FC19C168DB37A011B924FD (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_mE52E78018126A5D00F837081287BE076E7709C24 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
@@ -776,7 +1373,6 @@ inline int32_t Dictionary_2_get_Count_m876E3F2E32CD5DE6F869A52E21B755854D74C024 
 {
 	return ((  int32_t (*) (Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119*, const RuntimeMethod*))Dictionary_2_get_Count_mBB454C6743410D3E06D44D494D4D6FF4CBBBDB1E_fshared)(__this, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 inline void Dictionary_2__ctor_mCA22422F902B1FF70914D8FA2EF849DA0DCDC87D (Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* __this, const RuntimeMethod* method)
 {
 	((  void (*) (Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119*, const RuntimeMethod*))Dictionary_2__ctor_m3B8DAE05D4CE9B620583B92E15ECCE562DE70172_gshared)(__this, method);
@@ -885,7 +1481,6 @@ inline int32_t ReadOnlySpan_1_get_Length_mF61164B41A8152ACB6105B33F27B6177577036
 {
 	return ((  int32_t (*) (ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686*, const RuntimeMethod*))ReadOnlySpan_1_get_Length_m4430960CA0D0458B1A1106DD246CA9AB746B5DB2_fshared_inline)(__this, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* __this, void* ___0_begin, int32_t ___1_length, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_Injected_m89DD93AC1F8941B2FA0C8CF2586F887F029D021E (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_renderersID, SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA* ___1_windParams, bool ___2_history, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
@@ -895,17 +1490,44 @@ inline intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObjec
 {
 	return ((  intptr_t (*) (Il2CppSharedGenericObject*, const RuntimeMethod*))MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline)(___0_obj, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline (intptr_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_mDD9200CF59243B839A2C8C87EF6E34CD827BEA4C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448_m8ACF40E166D203A841E6FCAF0FD8D3CD2ADA00FF_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* ___0_collectionAccessor, const RuntimeMethod* method) ;
+inline TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ArrayByRefMarshallingAccessor_2_GetArray_mC4182239060D1731AB8112143EF759A05FCFEC11_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method)
+{
+	return ((  TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* (*) (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448*, const RuntimeMethod*))ArrayByRefMarshallingAccessor_2_GetArray_m70D493520CB453BEA5D9C5165408D7DDF4624DAC_fshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m7E8EAC16BA27D563738E33774AB2EEE39732360A_inline (intptr_t* ___0_from, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetTarget_mE0AF851834410E2AEA6285B2497751570236C794 (intptr_t ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BindingsAllocator_Free_m3D757414A787767EE8BB9119071408A830E21835 (void* ___0_ptr, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BindingsAllocator_FreeNativeOwnedMemory_m2D5B34DB9B5653DEF78C118221D29AF5DD483ED9 (void* ___0_ptr, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538 (int32_t ___0_dataOwner, const RuntimeMethod* method) ;
+inline void CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m25F094159F429CB0516BE93DBBDEA5CF2AC15BB0 (const RuntimeMethod* method)
+{
+	((  void (*) (const RuntimeMethod*))CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mF13D7CAF0665F0E73E26B2ADEDFE66120210FD52_fshared)(method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_mA53191D2B26AAE7FD4AA51CE1E88BC6DFD6B0BD7_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, int32_t ___0_newSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mC87EDA94F5431FAB74039DE6C82DB3F216501D6C_inline (ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 ArrayByRefMarshallingAccessor_2_AsSpan_m5120F2D1DA8A887472E5BCA9CA382525F5BC9586_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnlySpan_1_CopyTo_m1478F792E4DF74EB0BCEA2DBF435AEE5FD2A796A (ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247* __this, Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 ___0_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline (void* ___0_ptr, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m49C3B30764D07DEE79047B7AFF58FF72A29C760C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) ;
+inline void ArrayByRefMarshallingAccessor_2_SetNull_m1856B0B7CFBC8BF2E51765FB809F488F8A30B5A6_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method)
+{
+	((  void (*) (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448*, const RuntimeMethod*))ArrayByRefMarshallingAccessor_2_SetNull_mF96754572BA5C2C2B2648427DFCF6AC70A7A9A0B_fshared_inline)(__this, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF (intptr_t ___0_value, const RuntimeMethod* method) ;
 inline GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtilityInternal_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD43127D5F7AA6EB4B52E5C30BA53F29843E9E9A2_inline (intptr_t* ___0_from, const RuntimeMethod* method)
 {
 	return ((  GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* (*) (intptr_t*, const RuntimeMethod*))UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline)(___0_from, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 Span_1_op_Implicit_mB113FB7017B9A4D597D136A4C576F82C2F82BECD (TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* Array_Empty_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_mBD2CBC84443F3863E2D1A5964E5CA40430058BBD_inline (const RuntimeMethod* method) ;
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -919,10 +1541,12 @@ inline GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtilityInternal
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mBB01735E786E7770A1B2ECAA65D1219B6D039DA5 (EmbeddedAttribute_t62225631BB65062906FDEF1ED16845EF6E34BB4A* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		return;
 	}
 }
@@ -934,10 +1558,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mBB01735E786E777
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mDE3C6508311180AE4C38C21D763A5040F722BBD5 (RefSafetyRulesAttribute_tF2D10A0D686DC14FBE5BEBC465DA883AB2EE2030* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		int32_t L_0 = ___0_p;
 		__this->___Version = L_0;
 		return;
@@ -951,6 +1577,210 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mDE3C65083
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93732
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __UnityModuleInitialization_Initialize_m5250E335C2EC3A48770CB1807B33BFE49EB529CC (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:8>
+		UnityEngine__TerrainModule__SFR_RegisterLifecycleMethod_m97A379D63FB2FE4E15E321D46E47D3E91D06ED77(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:9>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 93733
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:8>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_0 = (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)il2cpp_codegen_object_new(Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_il2cpp_TypeInfo_var);
+		Terrain__ctor_m11F03EC6C1E68752DDCAE8EF2DED99CFD939FCDC(L_0, NULL);
+		return (RuntimeObject*)L_0;
+	}
+}
+// Method Definition Index: 93734
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F5plN_m5220A4D01EEA54BF645BD99D796BA644B084446E (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:12>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)218), NULL);
+		return;
+	}
+}
+// Method Definition Index: 93735
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:15>
+		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_0 = (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24*)il2cpp_codegen_object_new(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		TerrainData__ctor_m1B68EB89248D5706C2528F47279812F824E27A2E(L_0, NULL);
+		return (RuntimeObject*)L_0;
+	}
+}
+// Method Definition Index: 93736
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F7rpl_m9CBEA74105E6C1AA644F4E75C776145635509187 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:19>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)156), NULL);
+		return;
+	}
+}
+// Method Definition Index: 93737
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__TerrainModule__SFR_FKNOm_mE745BFF86A007BBA8AB835C124FFD961F44897A8 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return NULL;
+	}
+}
+// Method Definition Index: 93738
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_FHoGw_mF463BD1469B7120F995E8C7F4AB8D544A52DEB82 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 93739
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__TerrainModule__SFR_FFjgW_mB91C058F4293C6CBBF614291DC3EB8274216E117 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return NULL;
+	}
+}
+// Method Definition Index: 93740
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F4SZT_mBB2C0EB117AAF50D6234E5E5B63CEFDABE652977 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 93741
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_Register_m44CDCC1BE5A6D493E31C78DE5CF4D2024C06E638 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:39>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (UnityEngine__TerrainModule__SFR_tDFE6CA23B66BD901ED22CDFA11B27BC88C7E8A01_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 L_1;
+		L_1 = TypeManagerV2_BeginRegistration_m2DE8503D485F3EE30CA468EF7CEF9C7B89764149(L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_002b:
+			{
+				RegistrationScope_Dispose_m797DE92790B341F33666EE33697FB0ABBC11B43B((&V_0), NULL);
+				return;
+			}
+		});
+		try
+		{
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:40>
+			UnityEngine__TerrainModule__SFR_F5plN_m5220A4D01EEA54BF645BD99D796BA644B084446E_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:41>
+			UnityEngine__TerrainModule__SFR_F7rpl_m9CBEA74105E6C1AA644F4E75C776145635509187_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:42>
+			UnityEngine__TerrainModule__SFR_FHoGw_mF463BD1469B7120F995E8C7F4AB8D544A52DEB82_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:43>
+			UnityEngine__TerrainModule__SFR_F4SZT_mBB2C0EB117AAF50D6234E5E5B63CEFDABE652977_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:44>
+			goto IL_0039;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0039:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 93742
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_RegisterLifecycleMethod_m97A379D63FB2FE4E15E321D46E47D3E91D06ED77 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:49>
+		UnityEngine__TerrainModule__SFR_Register_m44CDCC1BE5A6D493E31C78DE5CF4D2024C06E638(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:50>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 93743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* Terrain_get_terrainData_m3B6C1D89471A4E1C60FC19C168DB37A011B924FD (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -959,6 +1789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainData_t615A68EAC648066681875D47FC641496
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_Unmarshal_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m469C5EE65867CB2CF55097A859290E311F029FB8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -975,7 +1806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainData_t615A68EAC648066681875D47FC641496
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -988,8 +1819,10 @@ IL_000f:
 		return L_3;
 	}
 }
+// Method Definition Index: 93744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Terrain_get_allowAutoConnect_m4E9CB87D130BB118517C5504C8FB4A5CC3AA91D7 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -1006,7 +1839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Terrain_get_allowAutoConnect_m4E9CB87D13
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1017,8 +1850,10 @@ IL_000f:
 		return L_2;
 	}
 }
+// Method Definition Index: 93745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_mE52E78018126A5D00F837081287BE076E7709C24 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -1035,7 +1870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_mE52E78018126A
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1046,8 +1881,16 @@ IL_000f:
 		return L_2;
 	}
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_m2FFA89D199120125D264EF7EE0BC749A35514C1E (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_left, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___1_top, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___2_right, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___3_bottom, const RuntimeMethod* method) 
+// Method Definition Index: 93746
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* Terrain_get_splatBaseMaterial_m0B7123C798AFC7F87D5B055CEA30EC6E88A7FF1D (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_Unmarshal_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m1D40885C9C125E5F6C28DAECBFEC0B31A5A4255D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -1064,7 +1907,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_m2FFA89D199120125D2
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		intptr_t L_2;
+		L_2 = Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599(G_B2_0, NULL);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_3;
+		L_3 = MarshalledUnityObject_Unmarshal_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m1D40885C9C125E5F6C28DAECBFEC0B31A5A4255D_inline(L_2, MarshalledUnityObject_Unmarshal_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m1D40885C9C125E5F6C28DAECBFEC0B31A5A4255D_RuntimeMethod_var);
+		return L_3;
+	}
+}
+// Method Definition Index: 93747
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_m2FFA89D199120125D264EF7EE0BC749A35514C1E (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_left, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___1_top, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___2_right, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___3_bottom, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrain_t7F309492F67238DBFBC4566F47385B2A665CF667_m5C752A3514E7A6A58FBD0CD606DF7BA9E9CF998F_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1086,8 +1962,10 @@ IL_000f:
 		return;
 	}
 }
+// Method Definition Index: 93748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701 (const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* (*Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701_ftn) ();
 	static Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1095,15 +1973,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD
 	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
+// Method Definition Index: 93749
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Terrain_get_renderingLayerMask_m8A0C2E21E7DC988D9DF2E058DA231D0AA13ECC31 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrain_t7F309492F67238DBFBC4566F47385B2A665CF667_m5C752A3514E7A6A58FBD0CD606DF7BA9E9CF998F_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		uint32_t L_2;
+		L_2 = Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C(G_B2_0, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 93750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain__ctor_m11F03EC6C1E68752DDCAE8EF2DED99CFD939FCDC (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Behaviour__ctor_m00422B6EFEA829BCB116D715E74F1EAD2CB6F4F8(__this, NULL);
+		Behaviour__ctor_m00422B6EFEA829BCB116D715E74F1EAD2CB6F4F8((Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 93751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Terrain_get_terrainData_Injected_m3FC31FFCC4C519951263DF3FA656AC9F74172893 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef intptr_t (*Terrain_get_terrainData_Injected_m3FC31FFCC4C519951263DF3FA656AC9F74172893_ftn) (intptr_t);
 	static Terrain_get_terrainData_Injected_m3FC31FFCC4C519951263DF3FA656AC9F74172893_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1111,8 +2024,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Terrain_get_terrainData_Injected_m3F
 	intptr_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
 }
+// Method Definition Index: 93752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051_ftn) (intptr_t);
 	static Terrain_get_allowAutoConnect_Injected_m74E9E8819248B352E4ED1137195ACE399A555051_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1120,8 +2035,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Terrain_get_allowAutoConnect_Injected_m7
 	bool icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
 }
+// Method Definition Index: 93753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_Injected_mA9DE75C25C170261E5DDDFB0CC7C429C83CC2E96 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef int32_t (*Terrain_get_groupingID_Injected_mA9DE75C25C170261E5DDDFB0CC7C429C83CC2E96_ftn) (intptr_t);
 	static Terrain_get_groupingID_Injected_mA9DE75C25C170261E5DDDFB0CC7C429C83CC2E96_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1129,13 +2046,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_groupingID_Injected_mA9DE
 	int32_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
 }
+// Method Definition Index: 93754
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef intptr_t (*Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599_ftn) (intptr_t);
+	static Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (Terrain_get_splatBaseMaterial_Injected_m201C93AC55068EB5FCCBE133A385AAADF0BE8599_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Terrain::get_splatBaseMaterial_Injected(System.IntPtr)");
+	intptr_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
+	return icallRetVal;
+}
+// Method Definition Index: 93755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87 (intptr_t ___0__unity_self, intptr_t ___1_left, intptr_t ___2_top, intptr_t ___3_right, intptr_t ___4_bottom, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87_ftn) (intptr_t, intptr_t, intptr_t, intptr_t, intptr_t);
 	static Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (Terrain_SetNeighbors_Injected_m1F6944296C8F749845DD36AFC524E75B5C4EEE87_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Terrain::SetNeighbors_Injected(System.IntPtr,System.IntPtr,System.IntPtr,System.IntPtr,System.IntPtr)");
 	_il2cpp_icall_func(___0__unity_self, ___1_left, ___2_top, ___3_right, ___4_bottom);
+}
+// Method Definition Index: 93756
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C (intptr_t ___0__unity_self, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint32_t (*Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C_ftn) (intptr_t);
+	static Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (Terrain_get_renderingLayerMask_Injected_mF0D90A072685F8A9F9CB4F546F074D2E4014D77C_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Terrain::get_renderingLayerMask_Injected(System.IntPtr)");
+	uint32_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
+	return icallRetVal;
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -1145,6 +2086,195 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetNeighbors_Injected_m1F6944296
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93757
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_add_heightmapChanged_m903E49435A5284E734F0A1F049183A9389672427 (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
+	//<source_info:<no-source>:1>
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_0 = NULL;
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_1 = NULL;
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_2 = NULL;
+	{
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_1 = V_0;
+		V_1 = L_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_2 = V_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
+		V_2 = ((HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)CastclassSealed((RuntimeObject*)L_4, HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var));
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_5 = V_2;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_6 = V_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_7;
+		L_7 = il2cpp_intrinsic_interlocked_compare_exchange((&((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged), L_5, L_6);
+		V_0 = L_7;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_8 = V_0;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_9 = V_1;
+		if ((!(((RuntimeObject*)(HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)L_8) == ((RuntimeObject*)(HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 93758
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_remove_heightmapChanged_m922A2608D0BDFD0A4324592527E28DCEB633F17A (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
+	//<source_info:<no-source>:1>
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_0 = NULL;
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_1 = NULL;
+	HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* V_2 = NULL;
+	{
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_1 = V_0;
+		V_1 = L_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_2 = V_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
+		V_2 = ((HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)CastclassSealed((RuntimeObject*)L_4, HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var));
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_5 = V_2;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_6 = V_1;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_7;
+		L_7 = il2cpp_intrinsic_interlocked_compare_exchange((&((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged), L_5, L_6);
+		V_0 = L_7;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_8 = V_0;
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_9 = V_1;
+		if ((!(((RuntimeObject*)(HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)L_8) == ((RuntimeObject*)(HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 93759
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_add_textureChanged_m511506C76D652D13E82174C8EA732497826350C7 (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
+	//<source_info:<no-source>:1>
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_0 = NULL;
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_1 = NULL;
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_2 = NULL;
+	{
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_1 = V_0;
+		V_1 = L_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_2 = V_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
+		V_2 = ((TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)CastclassSealed((RuntimeObject*)L_4, TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var));
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_5 = V_2;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_6 = V_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_7;
+		L_7 = il2cpp_intrinsic_interlocked_compare_exchange((&((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged), L_5, L_6);
+		V_0 = L_7;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_8 = V_0;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_9 = V_1;
+		if ((!(((RuntimeObject*)(TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)L_8) == ((RuntimeObject*)(TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 93760
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_remove_textureChanged_m4B1C823F9DE53D68B8A69CCD7A5712DB946BCD27 (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
+	//<source_info:<no-source>:1>
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_0 = NULL;
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_1 = NULL;
+	TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* V_2 = NULL;
+	{
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_1 = V_0;
+		V_1 = L_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_2 = V_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
+		V_2 = ((TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)CastclassSealed((RuntimeObject*)L_4, TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var));
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_5 = V_2;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_6 = V_1;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_7;
+		L_7 = il2cpp_intrinsic_interlocked_compare_exchange((&((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged), L_5, L_6);
+		V_0 = L_7;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_8 = V_0;
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_9 = V_1;
+		if ((!(((RuntimeObject*)(TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)L_8) == ((RuntimeObject*)(TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 93761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeHeightmapChangedCallback_m731ED939CBD563CCCE503062602DF5908205AD04 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_terrainData, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_heightRegion, bool ___2_synched, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1153,10 +2283,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeHeightmapChangedC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
 	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* V_0 = NULL;
 	int32_t V_1 = 0;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:37>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
 		if (!L_0)
 		{
@@ -1164,6 +2297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeHeightmapChangedC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:39>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_1 = ___0_terrainData;
 		NullCheck(L_1);
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_2;
@@ -1175,12 +2309,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeHeightmapChangedC
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:39>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:40>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_7 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_8 = V_2;
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_9 = ___1_heightRegion;
@@ -1193,6 +2330,7 @@ IL_0012:
 
 IL_0027:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:39>
 		int32_t L_12 = V_1;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_13 = V_0;
 		NullCheck(L_13);
@@ -1205,9 +2343,11 @@ IL_0027:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:42>
 		return;
 	}
 }
+// Method Definition Index: 93762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeTextureChangedCallback_mB508E8B7A884854AA01AE5B88AB33E1AE40F4318 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_terrainData, String_t* ___1_textureName, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___2_texelRegion, bool ___3_synched, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1216,10 +2356,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeTextureChangedCal
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
 	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* V_0 = NULL;
 	int32_t V_1 = 0;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:47>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
 		if (!L_0)
 		{
@@ -1227,6 +2370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeTextureChangedCal
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:49>
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_1 = ___0_terrainData;
 		NullCheck(L_1);
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_2;
@@ -1238,12 +2382,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks_InvokeTextureChangedCal
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:49>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:50>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_7 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_8 = V_2;
 		String_t* L_9 = ___1_textureName;
@@ -1257,6 +2404,7 @@ IL_0012:
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:49>
 		int32_t L_13 = V_1;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_14 = V_0;
 		NullCheck(L_14);
@@ -1269,6 +2417,155 @@ IL_0028:
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainCallbacks.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 93763
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mF258C9495C61D31233B1A6A042C76B757B206CA6 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit);
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:15>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_0 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
+		if (!L_0)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:17>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* L_1 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___heightmapChanged;
+		NullCheck((Delegate_t*)L_1);
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_2;
+		L_2 = VirtualFuncInvoker0< DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* >::Invoke(9, (Delegate_t*)L_1);
+		V_0 = L_2;
+		V_1 = 0;
+		goto IL_0027;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:17>
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_3 = V_0;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		Delegate_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:19>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainCallbacks_remove_heightmapChanged_m922A2608D0BDFD0A4324592527E28DCEB633F17A(((HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0*)CastclassSealed((RuntimeObject*)L_6, HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0_il2cpp_TypeInfo_var)), NULL);
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:17>
+		int32_t L_8 = V_1;
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_9 = V_0;
+		NullCheck(L_9);
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_002d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:22>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_11 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
+		if (!L_11)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:24>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* L_12 = ((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->___textureChanged;
+		NullCheck((Delegate_t*)L_12);
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_13;
+		L_13 = VirtualFuncInvoker0< DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* >::Invoke(9, (Delegate_t*)L_12);
+		V_0 = L_13;
+		V_1 = 0;
+		goto IL_0054;
+	}
+
+IL_0043:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:24>
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_14 = V_0;
+		int32_t L_15 = V_1;
+		NullCheck(L_14);
+		int32_t L_16 = L_15;
+		Delegate_t* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:26>
+		CHECKED_LOCAL_INIT(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticInit,(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainCallbacks_remove_textureChanged_m4B1C823F9DE53D68B8A69CCD7A5712DB946BCD27(((TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F*)CastclassSealed((RuntimeObject*)L_17, TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F_il2cpp_TypeInfo_var)), NULL);
+		int32_t L_18 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+	}
+
+IL_0054:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:24>
+		int32_t L_19 = V_1;
+		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_20 = V_0;
+		NullCheck(L_20);
+		int32_t L_21 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_20)->max_length),NULL));
+		if ((((int32_t)L_19) < ((int32_t)L_21)))
+		{
+			goto IL_0043;
+		}
+	}
+
+IL_005a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 93764
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainCallbacks__cctor_m51BE30EDF35BAB5C629F1133D47FF53DE321ADEA (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mF258C9495C61D31233B1A6A042C76B757B206CA6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD32A5C3447455971CC7711F1D50D6DE4B44D044A);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Type_t_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.TerrainCallbacks.autocleanup.generated.cs:31>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, NULL, (intptr_t)((void*)TerrainCallbacks___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mF258C9495C61D31233B1A6A042C76B757B206CA6_RuntimeMethod_var), NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* L_3 = (DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68*)il2cpp_codegen_object_new(DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var);
+		DelegateAutoCleanup__ctor_mB474BD27BE760BFCB12ECA971C91A5626570CCB1(L_3, L_0, L_2, 2, _stringLiteralD32A5C3447455971CC7711F1D50D6DE4B44D044A, NULL);
+		((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->_____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&((TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_StaticFields*)il2cpp_codegen_static_fields_for(TerrainCallbacks_tE504E6C7F9609FDE7009DFEA9E405218E5212B5C_il2cpp_TypeInfo_var))->_____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting), (void*)L_3);
 		return;
 	}
 }
@@ -1302,8 +2599,10 @@ void HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875_O
 	typedef void (*FunctionPointerType) (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_terrain, ___1_heightRegion, ___2_synched, method);
 }
+// Method Definition Index: 93765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HeightmapChangedCallback__ctor_m6A7E4189E0A7A1B70EE73818B93B0FC9F613648C (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -1343,8 +2642,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HeightmapChangedCallback__ctor_m6A7E4189
 	}
 	__this->___extra_arg = (intptr_t)HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875_Multicast;
 }
+// Method Definition Index: 93766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875 (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_heightRegion, bool ___2_synched, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_heightRegion, ___2_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
@@ -1378,8 +2679,10 @@ void TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE_Ope
 	typedef void (*FunctionPointerType) (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, String_t*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_terrain, ___1_textureName, ___2_texelRegion, ___3_synched, method);
 }
+// Method Definition Index: 93767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureChangedCallback__ctor_m64076D799FEB79E3D6BE2C4EB33CD081A398F0EF (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -1419,8 +2722,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureChangedCallback__ctor_m64076D799F
 	}
 	__this->___extra_arg = (intptr_t)TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE_Multicast;
 }
+// Method Definition Index: 93768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, String_t* ___1_textureName, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___2_texelRegion, bool ___3_synched, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, String_t*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_textureName, ___2_texelRegion, ___3_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
@@ -1432,8 +2737,247 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureChangedCallback_Invoke_m1194A4410
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_pinvoke(const TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D& unmarshaled, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_PrefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_PrefabException, NULL);
+}
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_pinvoke_back(const TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_pinvoke& marshaled, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_PrefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_PrefabException, NULL);
+}
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_pinvoke_cleanup(TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_com(const TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D& unmarshaled, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_PrefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_PrefabException, NULL);
+}
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_com_back(const TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_com& marshaled, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_PrefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D____m_Prefab_FieldInfo_var, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_PrefabException, NULL);
+}
+IL2CPP_EXTERN_C void TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshal_com_cleanup(TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_marshaled_com& marshaled)
+{
+}
+// Method Definition Index: 93769
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* TreePrototype_get_prefab_mCE1630C35B09770D35B2ECA45B98D1CB6D5AC67C (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:24>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_Prefab;
+		return L_0;
+	}
+}
+// Method Definition Index: 93770
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TreePrototype_get_bendFactor_mC78774070395FFBEF5588233ED4C40D253F2B087 (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:27>
+		float L_0 = __this->___m_BendFactor;
+		return L_0;
+	}
+}
+// Method Definition Index: 93771
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TreePrototype_get_navMeshLod_m68F7C292A64B7560076E09BF0B3AB6D681886C6C (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:30>
+		int32_t L_0 = __this->___m_NavMeshLod;
+		return L_0;
+	}
+}
+// Method Definition Index: 93772
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TreePrototype__ctor_m319858B89E2F9AF0FD4009A015E2A34776F6CAC5 (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:32>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 93773
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TreePrototype_Equals_m50E85BD703A2633D4ECA590DB0F1B803EE192F9A (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:43>
+		RuntimeObject* L_0 = ___0_obj;
+		bool L_1;
+		L_1 = TreePrototype_Equals_m6F39B894827A28E1ADBF4403922FFCA8CF55E265(__this, ((TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D*)IsInstSealed((RuntimeObject*)L_0, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D_il2cpp_TypeInfo_var)), NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 93774
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TreePrototype_GetHashCode_m3E71334805650043E1C12F1FD6228D6281560E91 (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:48>
+		NullCheck((RuntimeObject*)__this);
+		int32_t L_0;
+		L_0 = Object_GetHashCode_m372C5A7AB16CAC13307C11C4256D706CE57E090C((RuntimeObject*)__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 93775
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TreePrototype_Equals_m6F39B894827A28E1ADBF4403922FFCA8CF55E265 (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Type_t_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:53>
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_0 = ___0_other;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:54>
+		return (bool)0;
+	}
+
+IL_0005:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:56>
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_1 = ___0_other;
+		if ((!(((RuntimeObject*)(TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D*)L_1) == ((RuntimeObject*)(TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D*)__this))))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:57>
+		return (bool)1;
+	}
+
+IL_000b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:59>
+		NullCheck((RuntimeObject*)__this);
+		Type_t* L_2;
+		L_2 = il2cpp_codegen_object_get_type((RuntimeObject*)__this);
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_3 = ___0_other;
+		NullCheck((RuntimeObject*)L_3);
+		Type_t* L_4;
+		L_4 = il2cpp_codegen_object_get_type((RuntimeObject*)L_3);
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Type_op_Inequality_m83209C7BB3C05DFBEA3B6199B0BEFE8037301172(L_2, L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:60>
+		return (bool)0;
+	}
+
+IL_0020:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:62>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = TreePrototype_get_prefab_mCE1630C35B09770D35B2ECA45B98D1CB6D5AC67C_inline(__this, NULL);
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_7 = ___0_other;
+		NullCheck(L_7);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
+		L_8 = TreePrototype_get_prefab_mCE1630C35B09770D35B2ECA45B98D1CB6D5AC67C_inline(L_7, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_9;
+		L_9 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_8, NULL);
+		if (!L_9)
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		float L_10;
+		L_10 = TreePrototype_get_bendFactor_mC78774070395FFBEF5588233ED4C40D253F2B087_inline(__this, NULL);
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_11 = ___0_other;
+		NullCheck(L_11);
+		float L_12;
+		L_12 = TreePrototype_get_bendFactor_mC78774070395FFBEF5588233ED4C40D253F2B087_inline(L_11, NULL);
+		if ((!(((float)L_10) == ((float)L_12))))
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		int32_t L_13;
+		L_13 = TreePrototype_get_navMeshLod_m68F7C292A64B7560076E09BF0B3AB6D681886C6C_inline(__this, NULL);
+		TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* L_14 = ___0_other;
+		NullCheck(L_14);
+		int32_t L_15;
+		L_15 = TreePrototype_get_navMeshLod_m68F7C292A64B7560076E09BF0B3AB6D681886C6C_inline(L_14, NULL);
+		return (bool)((((int32_t)L_13) == ((int32_t)L_15))? 1 : 0);
+	}
+
+IL_0050:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:66>
+		return (bool)0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 93776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E (int32_t ___0_type, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef int32_t (*TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E_ftn) (int32_t);
 	static TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1441,7 +2985,93 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_GetBoundaryValue_mA9217CC
 	int32_t icallRetVal = _il2cpp_icall_func(___0_type);
 	return icallRetVal;
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+// Method Definition Index: 93777
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData__ctor_m1B68EB89248D5706C2528F47279812F824E27A2E (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:534>
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object__ctor_m2149FA40CEC8D82AC20D3508AB40C0D8EFEF68E6((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:536>
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:537>
+		return;
+	}
+}
+// Method Definition Index: 93778
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* ___0_terrainData, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1_ftn) (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24*);
+	static TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_Internal_Create_m79BF764CFF5F49D17E2BFC8B20F60B4CF70BE4E1_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::Internal_Create(UnityEngine.TerrainData)");
+	_il2cpp_icall_func(___0_terrainData);
+}
+// Method Definition Index: 93779
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* TerrainData_get_heightmapTexture_m26CB863455F0048CEA74741C71BF3021576FF8CE (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_Unmarshal_TisRenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_mC69C1B5825E99F1D745EF3A54FD7897B43216A67_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		intptr_t L_2;
+		L_2 = TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724(G_B2_0, NULL);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_3;
+		L_3 = MarshalledUnityObject_Unmarshal_TisRenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_mC69C1B5825E99F1D745EF3A54FD7897B43216A67_inline(L_2, MarshalledUnityObject_Unmarshal_TisRenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_mC69C1B5825E99F1D745EF3A54FD7897B43216A67_RuntimeMethod_var);
+		return L_3;
+	}
+}
+// Method Definition Index: 93780
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_heightmapResolution_m39FE9A5C31A80B28021F8E2484EF5F2664798836 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:578>
+		int32_t L_0;
+		L_0 = TerrainData_get_internalHeightmapResolution_m83C6A32499AAAAFDD57DF73BA460CBCF02F98118(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 93781
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_internalHeightmapResolution_m83C6A32499AAAAFDD57DF73BA460CBCF02F98118 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -1450,6 +3080,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_2;
+		L_2 = TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF(G_B2_0, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 93782
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 TerrainData_get_heightmapScale_m4B6AB6495384109BA54955CA52B883A118015188 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t G_B2_0;
@@ -1468,7 +3138,58 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124(G_B2_0, (&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 93783
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_holesResolution_m9DE109FB3A0874F7F4706543D0903AFA12D1BC53 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:654>
+		int32_t L_0;
+		L_0 = TerrainData_get_heightmapResolution_m39FE9A5C31A80B28021F8E2484EF5F2664798836(__this, NULL);
+		return ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+	}
+}
+// Method Definition Index: 93784
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1480,7 +3201,98 @@ IL_000f:
 		return L_2;
 	}
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionInternal_m5C312434763B8F0BD8DE760ACF439DFEFAC2F3E5 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+// Method Definition Index: 93785
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* TerrainData_GetHeights_m3E5C109E98E72A23E39B92F7DF48D87888B2D488 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* V_0 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:750>
+		int32_t L_0 = ___0_xBase;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_1 = ___1_yBase;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_2 = ___0_xBase;
+		int32_t L_3 = ___2_width;
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_2, L_3))) < ((int32_t)0)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_4 = ___1_yBase;
+		int32_t L_5 = ___3_height;
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_4, L_5))) < ((int32_t)0)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_6 = ___0_xBase;
+		int32_t L_7 = ___2_width;
+		int32_t L_8;
+		L_8 = TerrainData_get_heightmapResolution_m39FE9A5C31A80B28021F8E2484EF5F2664798836(__this, NULL);
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_6, L_7))) > ((int32_t)L_8)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_9 = ___1_yBase;
+		int32_t L_10 = ___3_height;
+		int32_t L_11;
+		L_11 = TerrainData_get_heightmapResolution_m39FE9A5C31A80B28021F8E2484EF5F2664798836(__this, NULL);
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_9, L_10))) <= ((int32_t)L_11)))
+		{
+			goto IL_0037;
+		}
+	}
+
+IL_002c:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:752>
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_12 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_12, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral35D2B32011E88B81022A77D21A28C39AA1800B52)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TerrainData_GetHeights_m3E5C109E98E72A23E39B92F7DF48D87888B2D488_RuntimeMethod_var)));
+	}
+
+IL_0037:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:755>
+		int32_t L_13 = ___3_height;
+		int32_t L_14 = ___2_width;
+		il2cpp_array_size_t L_16[] = { (il2cpp_array_size_t)L_13, (il2cpp_array_size_t)L_14 };
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_15 = (SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4*)GenArrayNew(SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var, L_16);
+		V_0 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:756>
+		int32_t L_17 = ___0_xBase;
+		int32_t L_18 = ___1_yBase;
+		int32_t L_19 = ___2_width;
+		int32_t L_20 = ___3_height;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_21 = V_0;
+		TerrainData_Internal_GetHeights_mF649075059547FBDF556A1769A043F4A49B83C48(__this, L_17, L_18, L_19, L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:757>
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_22 = V_0;
+		return L_22;
+	}
+}
+// Method Definition Index: 93786
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHeights_mF649075059547FBDF556A1769A043F4A49B83C48 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* ___4_heights, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -1489,6 +3301,488 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionIntern
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* V_0 = NULL;
+	int32_t V_1 = 0;
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B4_0 = NULL;
+	int32_t G_B4_1 = 0;
+	int32_t G_B4_2 = 0;
+	int32_t G_B4_3 = 0;
+	int32_t G_B4_4 = 0;
+	intptr_t G_B4_5;
+	memset((&G_B4_5), 0, sizeof(G_B4_5));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B3_0 = NULL;
+	int32_t G_B3_1 = 0;
+	int32_t G_B3_2 = 0;
+	int32_t G_B3_3 = 0;
+	int32_t G_B3_4 = 0;
+	intptr_t G_B3_5;
+	memset((&G_B3_5), 0, sizeof(G_B3_5));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B5_0 = NULL;
+	int32_t G_B5_1 = 0;
+	int32_t G_B5_2 = 0;
+	int32_t G_B5_3 = 0;
+	int32_t G_B5_4 = 0;
+	intptr_t G_B5_5;
+	memset((&G_B5_5), 0, sizeof(G_B5_5));
+	uintptr_t G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B6_1 = NULL;
+	int32_t G_B6_2 = 0;
+	int32_t G_B6_3 = 0;
+	int32_t G_B6_4 = 0;
+	int32_t G_B6_5 = 0;
+	intptr_t G_B6_6;
+	memset((&G_B6_6), 0, sizeof(G_B6_6));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		int32_t L_2 = ___0_xBase;
+		int32_t L_3 = ___1_yBase;
+		int32_t L_4 = ___2_width;
+		int32_t L_5 = ___3_height;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_6 = ___4_heights;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_7 = L_6;
+		V_0 = L_7;
+		if (!L_7)
+		{
+			G_B4_0 = (&V_2);
+			G_B4_1 = L_5;
+			G_B4_2 = L_4;
+			G_B4_3 = L_3;
+			G_B4_4 = L_2;
+			G_B4_5 = G_B2_0;
+			goto IL_0027;
+		}
+		G_B3_0 = (&V_2);
+		G_B3_1 = L_5;
+		G_B3_2 = L_4;
+		G_B3_3 = L_3;
+		G_B3_4 = L_2;
+		G_B3_5 = G_B2_0;
+	}
+	{
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_8 = V_0;
+		NullCheck((RuntimeArray*)L_8);
+		int32_t L_9;
+		L_9 = il2cpp_codegen_array_get_length((RuntimeArray*)L_8);
+		int32_t L_10 = L_9;
+		V_1 = L_10;
+		if (L_10)
+		{
+			G_B5_0 = G_B3_0;
+			G_B5_1 = G_B3_1;
+			G_B5_2 = G_B3_2;
+			G_B5_3 = G_B3_3;
+			G_B5_4 = G_B3_4;
+			G_B5_5 = G_B3_5;
+			goto IL_002e;
+		}
+		G_B4_0 = G_B3_0;
+		G_B4_1 = G_B3_1;
+		G_B4_2 = G_B3_2;
+		G_B4_3 = G_B3_3;
+		G_B4_4 = G_B3_4;
+		G_B4_5 = G_B3_5;
+	}
+
+IL_0027:
+	{
+		V_1 = 0;
+		uintptr_t L_11 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		G_B6_0 = L_11;
+		G_B6_1 = G_B4_0;
+		G_B6_2 = G_B4_1;
+		G_B6_3 = G_B4_2;
+		G_B6_4 = G_B4_3;
+		G_B6_5 = G_B4_4;
+		G_B6_6 = G_B4_5;
+		goto IL_0038;
+	}
+
+IL_002e:
+	{
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_12 = V_0;
+		NullCheck(L_12);
+		float* L_13;
+		L_13 = (L_12)->GetAddressAt(0, 0);
+		uintptr_t L_14 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>(L_13,NULL));
+		G_B6_0 = L_14;
+		G_B6_1 = G_B5_0;
+		G_B6_2 = G_B5_1;
+		G_B6_3 = G_B5_2;
+		G_B6_4 = G_B5_3;
+		G_B6_5 = G_B5_4;
+		G_B6_6 = G_B5_5;
+	}
+
+IL_0038:
+	{
+		int32_t L_15 = V_1;
+		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF(G_B6_1, (void*)G_B6_0, L_15, NULL);
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18(G_B6_6, G_B6_5, G_B6_4, G_B6_3, G_B6_2, (&V_2), NULL);
+		return;
+	}
+}
+// Method Definition Index: 93787
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* TerrainData_GetHoles_mE81BB7B6E8764586CC5BA130AC075536D0617318 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* V_0 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:852>
+		int32_t L_0 = ___0_xBase;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_1 = ___1_yBase;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_2 = ___2_width;
+		if ((((int32_t)L_2) <= ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_3 = ___3_height;
+		if ((((int32_t)L_3) <= ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_4 = ___0_xBase;
+		int32_t L_5 = ___2_width;
+		int32_t L_6;
+		L_6 = TerrainData_get_holesResolution_m9DE109FB3A0874F7F4706543D0903AFA12D1BC53(__this, NULL);
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_4, L_5))) > ((int32_t)L_6)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_7 = ___1_yBase;
+		int32_t L_8 = ___3_height;
+		int32_t L_9;
+		L_9 = TerrainData_get_holesResolution_m9DE109FB3A0874F7F4706543D0903AFA12D1BC53(__this, NULL);
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_7, L_8))) <= ((int32_t)L_9)))
+		{
+			goto IL_0033;
+		}
+	}
+
+IL_0028:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:854>
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_10 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFAA7C04A851925650B82E9B390175EE79E020DB1)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TerrainData_GetHoles_mE81BB7B6E8764586CC5BA130AC075536D0617318_RuntimeMethod_var)));
+	}
+
+IL_0033:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:857>
+		int32_t L_11 = ___3_height;
+		int32_t L_12 = ___2_width;
+		il2cpp_array_size_t L_14[] = { (il2cpp_array_size_t)L_11, (il2cpp_array_size_t)L_12 };
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_13 = (BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6*)GenArrayNew(BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6_il2cpp_TypeInfo_var, L_14);
+		V_0 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:858>
+		int32_t L_15 = ___0_xBase;
+		int32_t L_16 = ___1_yBase;
+		int32_t L_17 = ___2_width;
+		int32_t L_18 = ___3_height;
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_19 = V_0;
+		TerrainData_Internal_GetHoles_m72888FE42F8FFA87F3ECBEE7EE91343CC1FC8D54(__this, L_15, L_16, L_17, L_18, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:859>
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_20 = V_0;
+		return L_20;
+	}
+}
+// Method Definition Index: 93788
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHoles_m72888FE42F8FFA87F3ECBEE7EE91343CC1FC8D54 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, int32_t ___0_xBase, int32_t ___1_yBase, int32_t ___2_width, int32_t ___3_height, BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* ___4_holes, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* V_0 = NULL;
+	int32_t V_1 = 0;
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B4_0 = NULL;
+	int32_t G_B4_1 = 0;
+	int32_t G_B4_2 = 0;
+	int32_t G_B4_3 = 0;
+	int32_t G_B4_4 = 0;
+	intptr_t G_B4_5;
+	memset((&G_B4_5), 0, sizeof(G_B4_5));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B3_0 = NULL;
+	int32_t G_B3_1 = 0;
+	int32_t G_B3_2 = 0;
+	int32_t G_B3_3 = 0;
+	int32_t G_B3_4 = 0;
+	intptr_t G_B3_5;
+	memset((&G_B3_5), 0, sizeof(G_B3_5));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B5_0 = NULL;
+	int32_t G_B5_1 = 0;
+	int32_t G_B5_2 = 0;
+	int32_t G_B5_3 = 0;
+	int32_t G_B5_4 = 0;
+	intptr_t G_B5_5;
+	memset((&G_B5_5), 0, sizeof(G_B5_5));
+	uintptr_t G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* G_B6_1 = NULL;
+	int32_t G_B6_2 = 0;
+	int32_t G_B6_3 = 0;
+	int32_t G_B6_4 = 0;
+	int32_t G_B6_5 = 0;
+	intptr_t G_B6_6;
+	memset((&G_B6_6), 0, sizeof(G_B6_6));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		int32_t L_2 = ___0_xBase;
+		int32_t L_3 = ___1_yBase;
+		int32_t L_4 = ___2_width;
+		int32_t L_5 = ___3_height;
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_6 = ___4_holes;
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_7 = L_6;
+		V_0 = L_7;
+		if (!L_7)
+		{
+			G_B4_0 = (&V_2);
+			G_B4_1 = L_5;
+			G_B4_2 = L_4;
+			G_B4_3 = L_3;
+			G_B4_4 = L_2;
+			G_B4_5 = G_B2_0;
+			goto IL_0027;
+		}
+		G_B3_0 = (&V_2);
+		G_B3_1 = L_5;
+		G_B3_2 = L_4;
+		G_B3_3 = L_3;
+		G_B3_4 = L_2;
+		G_B3_5 = G_B2_0;
+	}
+	{
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_8 = V_0;
+		NullCheck((RuntimeArray*)L_8);
+		int32_t L_9;
+		L_9 = il2cpp_codegen_array_get_length((RuntimeArray*)L_8);
+		int32_t L_10 = L_9;
+		V_1 = L_10;
+		if (L_10)
+		{
+			G_B5_0 = G_B3_0;
+			G_B5_1 = G_B3_1;
+			G_B5_2 = G_B3_2;
+			G_B5_3 = G_B3_3;
+			G_B5_4 = G_B3_4;
+			G_B5_5 = G_B3_5;
+			goto IL_002e;
+		}
+		G_B4_0 = G_B3_0;
+		G_B4_1 = G_B3_1;
+		G_B4_2 = G_B3_2;
+		G_B4_3 = G_B3_3;
+		G_B4_4 = G_B3_4;
+		G_B4_5 = G_B3_5;
+	}
+
+IL_0027:
+	{
+		V_1 = 0;
+		uintptr_t L_11 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		G_B6_0 = L_11;
+		G_B6_1 = G_B4_0;
+		G_B6_2 = G_B4_1;
+		G_B6_3 = G_B4_2;
+		G_B6_4 = G_B4_3;
+		G_B6_5 = G_B4_4;
+		G_B6_6 = G_B4_5;
+		goto IL_0038;
+	}
+
+IL_002e:
+	{
+		BooleanU5BU2CU5D_t0A96EF7DC71D7FB5C1757A719712D1DFB2D571B6* L_12 = V_0;
+		NullCheck(L_12);
+		bool* L_13;
+		L_13 = (L_12)->GetAddressAt(0, 0);
+		uintptr_t L_14 = (il2cpp_codegen_conv<uintptr_t,bool*,intptr_t,false,false>(L_13,NULL));
+		G_B6_0 = L_14;
+		G_B6_1 = G_B5_0;
+		G_B6_2 = G_B5_1;
+		G_B6_3 = G_B5_2;
+		G_B6_4 = G_B5_3;
+		G_B6_5 = G_B5_4;
+		G_B6_6 = G_B5_5;
+	}
+
+IL_0038:
+	{
+		int32_t L_15 = V_1;
+		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF(G_B6_1, (void*)G_B6_0, L_15, NULL);
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980(G_B6_6, G_B6_5, G_B6_4, G_B6_3, G_B6_2, (&V_2), NULL);
+		return;
+	}
+}
+// Method Definition Index: 93789
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* TerrainData_get_treeInstances_mDAB68FD1F3677BD5CB122EA943493D5FC94B2147 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:1287>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0;
+		L_0 = TerrainData_Internal_GetTreeInstances_m0DCDC4D93E2CEC457C5BD8D0FE898B5A632E8347(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 93790
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* TerrainData_Internal_GetTreeInstances_m0DCDC4D93E2CEC457C5BD8D0FE898B5A632E8347 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* V_1 = NULL;
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* V_2 = NULL;
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0019:
+			{
+				BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_inline((&V_0), (&V_1), BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_RuntimeMethod_var);
+				TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0 = V_1;
+				V_2 = L_0;
+				return;
+			}
+		});
+		try
+		{
+			{
+				intptr_t L_1;
+				L_1 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+				intptr_t L_2 = L_1;
+				if (L_2)
+				{
+					G_B2_0 = L_2;
+					goto IL_000f_1;
+				}
+				G_B1_0 = L_2;
+			}
+			{
+				ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+				G_B2_0 = G_B1_0;
+			}
+
+IL_000f_1:
+			{
+				CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD(G_B2_0, (&V_0), NULL);
+				goto IL_0025;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0025:
+	{
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_3 = V_2;
+		return L_3;
+	}
+}
+// Method Definition Index: 93791
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* TerrainData_get_treePrototypes_m0A43789B50E554DACB5DF88C86DA23B89DB33EEB (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -1505,7 +3799,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionIntern
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		CHECKED_LOCAL_INIT(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit,(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* L_2;
+		L_2 = TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865(G_B2_0, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 93792
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionInternal_m5C312434763B8F0BD8DE760ACF439DFEFAC2F3E5 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisTerrainData_t615A68EAC648066681875D47FC641496D12F2E24_m96238994999828BFF785C3D39D29744BCD542416_inline(__this, NULL);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1517,6 +3850,7 @@ IL_000f:
 		return L_2;
 	}
 }
+// Method Definition Index: 93793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* TerrainData_get_users_m0C569F1AD5853CEBF3C572723A1CAD04AC8433C4 (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1526,6 +3860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticInit);
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -1542,7 +3877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -1554,6 +3889,7 @@ IL_000f:
 		return L_2;
 	}
 }
+// Method Definition Index: 93794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData__cctor_m525F8AF6DEDDACF640BD2D24767502121ED6D9B0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1563,43 +3899,128 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData__cctor_m525F8AF6DEDDACF640BD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:524>
 		int32_t L_0;
 		L_0 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(0, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MaximumResolution = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:525>
 		int32_t L_1;
 		L_1 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(1, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MinimumDetailResolutionPerPatch = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:526>
 		int32_t L_2;
 		L_2 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(2, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MaximumDetailResolutionPerPatch = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:527>
 		int32_t L_3;
 		L_3 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(3, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MaximumDetailPatchCount = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:528>
 		int32_t L_4;
 		L_4 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(5, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MinimumAlphamapResolution = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:529>
 		int32_t L_5;
 		L_5 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(6, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MaximumAlphamapResolution = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:530>
 		int32_t L_6;
 		L_6 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(7, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MinimumBaseMapResolution = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:531>
 		int32_t L_7;
 		L_7 = TerrainData_GetBoundaryValue_mA9217CC15BBC958C9F7071B96CE74769EFDC322E(8, NULL);
 		((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_StaticFields*)il2cpp_codegen_static_fields_for(TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var))->___k_MaximumBaseMapResolution = L_7;
 		return;
 	}
 }
+// Method Definition Index: 93795
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef intptr_t (*TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724_ftn) (intptr_t);
+	static TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_get_heightmapTexture_Injected_m17A2DFA5BA141D992B9D51E00F7F9F6FA5394724_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::get_heightmapTexture_Injected(System.IntPtr)");
+	intptr_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
+	return icallRetVal;
+}
+// Method Definition Index: 93796
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF (intptr_t ___0__unity_self, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (*TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF_ftn) (intptr_t);
+	static TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_get_internalHeightmapResolution_Injected_m01BDB29E6009C6494632E3056F313A6B025CB5DF_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::get_internalHeightmapResolution_Injected(System.IntPtr)");
+	int32_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
+	return icallRetVal;
+}
+// Method Definition Index: 93797
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124 (intptr_t ___0__unity_self, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_ret, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124_ftn) (intptr_t, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*);
+	static TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_get_heightmapScale_Injected_m372D0D2A81B575955E4F6FAC5BCB7D5F7F948124_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::get_heightmapScale_Injected(System.IntPtr,UnityEngine.Vector3&)");
+	_il2cpp_icall_func(___0__unity_self, ___1_ret);
+}
+// Method Definition Index: 93798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_get_size_Injected_m1C82C60B85758AF5A59AF1B717FCA64D4593D00B (intptr_t ___0__unity_self, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_ret, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*TerrainData_get_size_Injected_m1C82C60B85758AF5A59AF1B717FCA64D4593D00B_ftn) (intptr_t, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*);
 	static TerrainData_get_size_Injected_m1C82C60B85758AF5A59AF1B717FCA64D4593D00B_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (TerrainData_get_size_Injected_m1C82C60B85758AF5A59AF1B717FCA64D4593D00B_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::get_size_Injected(System.IntPtr,UnityEngine.Vector3&)");
 	_il2cpp_icall_func(___0__unity_self, ___1_ret);
 }
+// Method Definition Index: 93799
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18 (intptr_t ___0__unity_self, int32_t ___1_xBase, int32_t ___2_yBase, int32_t ___3_width, int32_t ___4_height, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___5_heights, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18_ftn) (intptr_t, int32_t, int32_t, int32_t, int32_t, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*);
+	static TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_Internal_GetHeights_Injected_m287D052668A68BD4E8BA31053E96E4C06B94CF18_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::Internal_GetHeights_Injected(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)");
+	_il2cpp_icall_func(___0__unity_self, ___1_xBase, ___2_yBase, ___3_width, ___4_height, ___5_heights);
+}
+// Method Definition Index: 93800
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980 (intptr_t ___0__unity_self, int32_t ___1_xBase, int32_t ___2_yBase, int32_t ___3_width, int32_t ___4_height, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___5_holes, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980_ftn) (intptr_t, int32_t, int32_t, int32_t, int32_t, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*);
+	static TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_Internal_GetHoles_Injected_m1D1675E792CA61776AA199D3EF60DDDFD0BB2980_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::Internal_GetHoles_Injected(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)");
+	_il2cpp_icall_func(___0__unity_self, ___1_xBase, ___2_yBase, ___3_width, ___4_height, ___5_holes);
+}
+// Method Definition Index: 93801
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD (intptr_t ___0__unity_self, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* ___1_ret, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD_ftn) (intptr_t, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589*);
+	static TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_Internal_GetTreeInstances_Injected_m0B355514BA7B36EBB968AA4B84E8BCB57D572EAD_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::Internal_GetTreeInstances_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)");
+	_il2cpp_icall_func(___0__unity_self, ___1_ret);
+}
+// Method Definition Index: 93802
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* (*TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865_ftn) (intptr_t);
+	static TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (TerrainData_get_treePrototypes_Injected_mA27F28E8B9317919537A3C963E3F88E6F0942865_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.TerrainData::get_treePrototypes_Injected(System.IntPtr)");
+	TreePrototypeU5BU5D_tB0255CA167F991C2C9BA3BA55DF7417168D93B7A* icallRetVal = _il2cpp_icall_func(___0__unity_self);
+	return icallRetVal;
+}
+// Method Definition Index: 93803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionInternal_Injected_m0AF40441EE82CBFBAC88B685252DA41404DA510C (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef float (*TerrainData_GetAlphamapResolutionInternal_Injected_m0AF40441EE82CBFBAC88B685252DA41404DA510C_ftn) (intptr_t);
 	static TerrainData_GetAlphamapResolutionInternal_Injected_m0AF40441EE82CBFBAC88B685252DA41404DA510C_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1607,8 +4028,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TerrainData_GetAlphamapResolutionIntern
 	float icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
 }
+// Method Definition Index: 93804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* TerrainData_get_users_Injected_m611BB0CB4A97F4E083D4A4855EDF05B6375E6535 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* (*TerrainData_get_users_Injected_m611BB0CB4A97F4E083D4A4855EDF05B6375E6535_ftn) (intptr_t);
 	static TerrainData_get_users_Injected_m611BB0CB4A97F4E083D4A4855EDF05B6375E6535_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1640,13 +4063,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainTileCoord__ctor_m6B6744655B9C3BA9B1A92076F07002B4B4EB899A (TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09* __this, int32_t ___0_tileX, int32_t ___1_tileZ, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:30>
 		int32_t L_0 = ___0_tileX;
 		__this->___tileX = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:31>
 		int32_t L_1 = ___1_tileZ;
 		__this->___tileZ = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:32>
 		return;
 	}
 }
@@ -1658,6 +4085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainTileCoord__ctor_m6B6744655B9C3BA9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, int32_t ___0_tileX, int32_t ___1_tileZ, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1668,7 +4096,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Terrain_t7F309492F67238DBFBC4566F47385B2A665C
 	}
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:44>
 		V_0 = (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:45>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = __this->___m_terrainTiles;
 		int32_t L_1 = ___0_tileX;
 		int32_t L_2 = ___1_tileZ;
@@ -1678,10 +4108,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Terrain_t7F309492F67238DBFBC4566F47385B2A665C
 		NullCheck(L_0);
 		bool L_4;
 		L_4 = Dictionary_2_TryGetValue_mA4944115ADCBA991881F907C9E48413EB1EFE42A(L_0, L_3, (&V_0), Dictionary_2_TryGetValue_mA4944115ADCBA991881F907C9E48413EB1EFE42A_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:46>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_5 = V_0;
 		return L_5;
 	}
 }
+// Method Definition Index: 93807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* TerrainMap_CreateFromPlacement_mC7822A5F4FC2A2CB119259A48F19D364ACEC5AE7 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_originTerrain, Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* ___1_filter, bool ___2_fullValidation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1704,6 +4136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428A
 		U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* L_0 = (U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass3_0__ctor_mAFD4AEF760F5CC7CE66BAD750DAD3697397E8945(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:122>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_1;
 		L_1 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		if (!L_1)
@@ -1724,7 +4157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428A
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_3 = ___0_originTerrain;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
-		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_4)
 		{
 			goto IL_0020;
@@ -1733,29 +4166,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428A
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:123>
 		return (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB*)NULL;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:125>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_5 = ___0_originTerrain;
 		NullCheck(L_5);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_6;
 		L_6 = Terrain_get_terrainData_m3B6C1D89471A4E1C60FC19C168DB37A011B924FD(L_5, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_7;
-		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_7)
 		{
 			goto IL_0030;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:126>
 		return (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB*)NULL;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:128>
 		U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* L_8 = V_0;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_9 = ___0_originTerrain;
 		NullCheck(L_9);
@@ -1763,23 +4200,26 @@ IL_0030:
 		L_10 = Terrain_get_groupingID_mE52E78018126A5D00F837081287BE076E7709C24(L_9, NULL);
 		NullCheck(L_8);
 		L_8->___groupID = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:129>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_11 = ___0_originTerrain;
-		NullCheck(L_11);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_11);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
-		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_11, NULL);
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_11, NULL);
 		NullCheck(L_12);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
 		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
 		float L_14 = L_13.___x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:130>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_15 = ___0_originTerrain;
-		NullCheck(L_15);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_15);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
-		L_16 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_15, NULL);
+		L_16 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_15, NULL);
 		NullCheck(L_16);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
 		L_17 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_16, NULL);
 		float L_18 = L_17.___z;
 		V_1 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:131>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_19 = ___0_originTerrain;
 		NullCheck(L_19);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_20;
@@ -1789,6 +4229,7 @@ IL_0030:
 		L_21 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_20, NULL);
 		float L_22 = L_21.___x;
 		V_2 = L_22;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:132>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_23 = ___0_originTerrain;
 		NullCheck(L_23);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_24;
@@ -1798,6 +4239,7 @@ IL_0030:
 		L_25 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_24, NULL);
 		float L_26 = L_25.___z;
 		V_3 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:134>
 		Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* L_27 = ___1_filter;
 		if (L_27)
 		{
@@ -1807,15 +4249,17 @@ IL_0030:
 		G_B7_0 = L_14;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:135>
 		U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* L_28 = V_0;
 		Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* L_29 = (Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055*)il2cpp_codegen_object_new(Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_m80A5EFAAAC439A069D5782C725DF325FDD5D891C(L_29, L_28, (intptr_t)((void*)U3CU3Ec__DisplayClass3_0_U3CCreateFromPlacementU3Eb__0_m703A4D4E3D378C9896199B70A89FCDF1A07C737B_RuntimeMethod_var), NULL);
+		Predicate_1__ctor_m80A5EFAAAC439A069D5782C725DF325FDD5D891C(L_29, (RuntimeObject*)L_28, (intptr_t)((void*)U3CU3Ec__DisplayClass3_0_U3CCreateFromPlacementU3Eb__0_m703A4D4E3D378C9896199B70A89FCDF1A07C737B_RuntimeMethod_var), NULL);
 		___1_filter = L_29;
 		G_B8_0 = G_B7_0;
 	}
 
 IL_0090:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:137>
 		float L_30 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31;
 		memset((&L_31), 0, sizeof(L_31));
@@ -1832,6 +4276,7 @@ IL_0090:
 		return L_37;
 	}
 }
+// Method Definition Index: 93808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* TerrainMap_CreateFromPlacement_m64B90ADBC1D3A1AE18CEC7D0B452377E10B2BCB5 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_gridOrigin, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_gridSize, Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* ___2_filter, bool ___3_fullValidation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1851,6 +4296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428A
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:151>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_0;
 		L_0 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		if (!L_0)
@@ -1870,20 +4316,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TerrainMap_t6E07590E3151F47FFC6D5536635AC428A
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:152>
 		return (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB*)NULL;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:154>
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_2 = (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB*)il2cpp_codegen_object_new(TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB_il2cpp_TypeInfo_var);
 		TerrainMap__ctor_mCDB47BA50D9D54E65754028F9CF8F91828FE616F(L_2, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:156>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___1_gridSize;
 		float L_4 = L_3.___x;
 		V_1 = ((float)((1.0f)/L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:157>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5 = ___1_gridSize;
 		float L_6 = L_5.___y;
 		V_2 = ((float)((1.0f)/L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:160>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_7;
 		L_7 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		V_3 = L_7;
@@ -1893,25 +4344,28 @@ IL_0011:
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:160>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_8 = V_3;
 		int32_t L_9 = V_4;
 		NullCheck(L_8);
 		int32_t L_10 = L_9;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
 		V_5 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:163>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_12 = V_5;
 		NullCheck(L_12);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_13;
 		L_13 = Terrain_get_terrainData_m3B6C1D89471A4E1C60FC19C168DB37A011B924FD(L_12, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_14;
-		L_14 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_14 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_14)
 		{
 			goto IL_00a2;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:166>
 		Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* L_15 = ___2_filter;
 		if (!L_15)
 		{
@@ -1932,13 +4386,15 @@ IL_003c:
 
 IL_005e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:169>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_19 = V_5;
-		NullCheck(L_19);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_19);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
-		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_19, NULL);
+		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_19, NULL);
 		NullCheck(L_20);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
 		L_21 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_20, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:170>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = L_21;
 		float L_23 = L_22.___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = ___0_gridOrigin;
@@ -1947,6 +4403,7 @@ IL_005e:
 		int32_t L_27;
 		L_27 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_23, L_25)), L_26)), NULL);
 		V_6 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:171>
 		float L_28 = L_22.___z;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29 = ___0_gridOrigin;
 		float L_30 = L_29.___y;
@@ -1954,6 +4411,7 @@ IL_005e:
 		int32_t L_32;
 		L_32 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_28, L_30)), L_31)), NULL);
 		V_7 = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:173>
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_33 = V_0;
 		int32_t L_34 = V_6;
 		int32_t L_35 = V_7;
@@ -1971,6 +4429,7 @@ IL_00a2:
 
 IL_00a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:160>
 		int32_t L_39 = V_4;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_40 = V_3;
 		NullCheck(L_40);
@@ -1981,6 +4440,7 @@ IL_00a8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:178>
 		bool L_42 = ___3_fullValidation;
 		if (!L_42)
 		{
@@ -1988,6 +4448,7 @@ IL_00a8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:179>
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_43 = V_0;
 		NullCheck(L_43);
 		int32_t L_44;
@@ -1996,6 +4457,7 @@ IL_00a8:
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:181>
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_45 = V_0;
 		NullCheck(L_45);
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_46 = L_45->___m_terrainTiles;
@@ -2017,13 +4479,16 @@ IL_00c9:
 		return L_48;
 	}
 }
+// Method Definition Index: 93809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* TerrainMap_get_terrainTiles_m9EAA8FCB972C834E2093DDD49B26DBBA2E74A2AB (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:190>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = __this->___m_terrainTiles;
 		return L_0;
 	}
 }
+// Method Definition Index: 93810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap__ctor_mCDB47BA50D9D54E65754028F9CF8F91828FE616F (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2034,15 +4499,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap__ctor_mCDB47BA50D9D54E6575402
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:193>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:195>
 		__this->___m_errorCode = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:196>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = (Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119*)il2cpp_codegen_object_new(Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mCA22422F902B1FF70914D8FA2EF849DA0DCDC87D(L_0, Dictionary_2__ctor_mCA22422F902B1FF70914D8FA2EF849DA0DCDC87D_RuntimeMethod_var);
 		__this->___m_terrainTiles = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_terrainTiles), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:197>
 		return;
 	}
 }
+// Method Definition Index: 93811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_AddTerrainInternal_m507CE3A3F880B33CA2330F69464E3511D5B9BD71 (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, int32_t ___0_x, int32_t ___1_z, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___2_terrain, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2052,6 +4522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_AddTerrainInternal_m507CE3A3F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:201>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = __this->___m_terrainTiles;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -2062,6 +4533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_AddTerrainInternal_m507CE3A3F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:202>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_2 = ___2_terrain;
 		NullCheck(L_2);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_3;
@@ -2075,6 +4547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_AddTerrainInternal_m507CE3A3F
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:206>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_5 = ___2_terrain;
 		NullCheck(L_5);
 		TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_6;
@@ -2091,12 +4564,14 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:209>
 		int32_t L_10 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_10|4));
 	}
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:212>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_11 = __this->___m_terrainTiles;
 		int32_t L_12 = ___0_x;
 		int32_t L_13 = ___1_z;
@@ -2106,9 +4581,11 @@ IL_0046:
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_15 = ___2_terrain;
 		NullCheck(L_11);
 		Dictionary_2_Add_m265E9FB46C80D234AEB47C08D701628D57DBA132(L_11, L_14, L_15, Dictionary_2_Add_m265E9FB46C80D234AEB47C08D701628D57DBA132_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:213>
 		return;
 	}
 }
+// Method Definition Index: 93812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TerrainMap_TryToAddTerrain_m03A05C883F317FD2E6956ADD6625409E8A90BE15 (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, int32_t ___0_tileX, int32_t ___1_tileZ, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___2_terrain, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2121,43 +4598,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TerrainMap_TryToAddTerrain_m03A05C883F31
 	bool V_0 = false;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:218>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:219>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_0 = ___2_terrain;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
-		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
 			goto IL_0041;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:221>
 		int32_t L_2 = ___0_tileX;
 		int32_t L_3 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_4;
 		L_4 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, L_2, L_3, NULL);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:222>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_5 = V_1;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
-		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_6)
 		{
 			goto IL_0036;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:225>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_7 = V_1;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_8 = ___2_terrain;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
-		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, L_8, NULL);
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_8, NULL);
 		if (!L_9)
 		{
 			goto IL_0041;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:228>
 		int32_t L_10 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_10|1));
 		goto IL_0041;
@@ -2165,19 +4648,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TerrainMap_TryToAddTerrain_m03A05C883F31
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:234>
 		int32_t L_11 = ___0_tileX;
 		int32_t L_12 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_13 = ___2_terrain;
 		TerrainMap_AddTerrainInternal_m507CE3A3F880B33CA2330F69464E3511D5B9BD71(__this, L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:235>
 		V_0 = (bool)1;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:238>
 		bool L_14 = V_0;
 		return L_14;
 	}
 }
+// Method Definition Index: 93813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_ValidateTerrain_m8D9B035B3851E0ED8BB5877BD11F63BA85029653 (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, int32_t ___0_tileX, int32_t ___1_tileZ, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2193,63 +4680,71 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_ValidateTerrain_m8D9B035B3851
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_3 = NULL;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_4 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:243>
 		int32_t L_0 = ___0_tileX;
 		int32_t L_1 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_2;
 		L_2 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:244>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_3 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_4)
 		{
 			goto IL_021a;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:247>
 		int32_t L_5 = ___0_tileX;
 		int32_t L_6 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_7;
 		L_7 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, ((int32_t)il2cpp_codegen_subtract(L_5, 1)), L_6, NULL);
 		V_1 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:248>
 		int32_t L_8 = ___0_tileX;
 		int32_t L_9 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_10;
 		L_10 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, ((int32_t)il2cpp_codegen_add(L_8, 1)), L_9, NULL);
 		V_2 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:249>
 		int32_t L_11 = ___0_tileX;
 		int32_t L_12 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_13;
 		L_13 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, L_11, ((int32_t)il2cpp_codegen_add(L_12, 1)), NULL);
 		V_3 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:250>
 		int32_t L_14 = ___0_tileX;
 		int32_t L_15 = ___1_tileZ;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_16;
 		L_16 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(__this, L_14, ((int32_t)il2cpp_codegen_subtract(L_15, 1)), NULL);
 		V_4 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:254>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_17 = V_1;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_18;
-		L_18 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_17, NULL);
+		L_18 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_17, NULL);
 		if (!L_18)
 		{
 			goto IL_00b7;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:256>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_19 = V_0;
-		NullCheck(L_19);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_19);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
-		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_19, NULL);
+		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_19, NULL);
 		NullCheck(L_20);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
 		L_21 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_20, NULL);
 		float L_22 = L_21.___x;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_23 = V_1;
-		NullCheck(L_23);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_23);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24;
-		L_24 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_23, NULL);
+		L_24 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_23, NULL);
 		NullCheck(L_24);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
 		L_25 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_24, NULL);
@@ -2271,17 +4766,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_ValidateTerrain_m8D9B035B3851
 	}
 	{
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_32 = V_0;
-		NullCheck(L_32);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_32);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_33;
-		L_33 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_32, NULL);
+		L_33 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_32, NULL);
 		NullCheck(L_33);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
 		L_34 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_33, NULL);
 		float L_35 = L_34.___z;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_36 = V_1;
-		NullCheck(L_36);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_36);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_37;
-		L_37 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_36, NULL);
+		L_37 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_36, NULL);
 		NullCheck(L_37);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38;
 		L_38 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_37, NULL);
@@ -2296,26 +4791,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainMap_ValidateTerrain_m8D9B035B3851
 
 IL_00a9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:260>
 		int32_t L_41 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_41|8));
 	}
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:263>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_42 = V_2;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_43;
-		L_43 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_42, NULL);
+		L_43 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_42, NULL);
 		if (!L_43)
 		{
 			goto IL_012c;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:265>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_44 = V_0;
-		NullCheck(L_44);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_44);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_45;
-		L_45 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_44, NULL);
+		L_45 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_44, NULL);
 		NullCheck(L_45);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46;
 		L_46 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_45, NULL);
@@ -2329,9 +4827,9 @@ IL_00b7:
 		L_50 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_49, NULL);
 		float L_51 = L_50.___x;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_52 = V_2;
-		NullCheck(L_52);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_52);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_53;
-		L_53 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_52, NULL);
+		L_53 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_52, NULL);
 		NullCheck(L_53);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54;
 		L_54 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_53, NULL);
@@ -2345,17 +4843,17 @@ IL_00b7:
 	}
 	{
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_57 = V_0;
-		NullCheck(L_57);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_57);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_58;
-		L_58 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_57, NULL);
+		L_58 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_57, NULL);
 		NullCheck(L_58);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59;
 		L_59 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_58, NULL);
 		float L_60 = L_59.___z;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_61 = V_2;
-		NullCheck(L_61);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_61);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
-		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_61, NULL);
+		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_61, NULL);
 		NullCheck(L_62);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
 		L_63 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_62, NULL);
@@ -2370,34 +4868,37 @@ IL_00b7:
 
 IL_011e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:269>
 		int32_t L_66 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_66|8));
 	}
 
 IL_012c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:272>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_67 = V_3;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_68;
-		L_68 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_67, NULL);
+		L_68 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_67, NULL);
 		if (!L_68)
 		{
 			goto IL_01a1;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:274>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_69 = V_0;
-		NullCheck(L_69);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_69);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_70;
-		L_70 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_69, NULL);
+		L_70 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_69, NULL);
 		NullCheck(L_70);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_71;
 		L_71 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_70, NULL);
 		float L_72 = L_71.___x;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_73 = V_3;
-		NullCheck(L_73);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_73);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_74;
-		L_74 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_73, NULL);
+		L_74 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_73, NULL);
 		NullCheck(L_74);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75;
 		L_75 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_74, NULL);
@@ -2411,9 +4912,9 @@ IL_012c:
 	}
 	{
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_78 = V_0;
-		NullCheck(L_78);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_78);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_79;
-		L_79 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_78, NULL);
+		L_79 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_78, NULL);
 		NullCheck(L_79);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_80;
 		L_80 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_79, NULL);
@@ -2427,9 +4928,9 @@ IL_012c:
 		L_84 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_83, NULL);
 		float L_85 = L_84.___z;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_86 = V_3;
-		NullCheck(L_86);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_86);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_87;
-		L_87 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_86, NULL);
+		L_87 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_86, NULL);
 		NullCheck(L_87);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_88;
 		L_88 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_87, NULL);
@@ -2444,34 +4945,37 @@ IL_012c:
 
 IL_0193:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:278>
 		int32_t L_91 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_91|8));
 	}
 
 IL_01a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:281>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_92 = V_4;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_93;
-		L_93 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_92, NULL);
+		L_93 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_92, NULL);
 		if (!L_93)
 		{
 			goto IL_021a;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:283>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_94 = V_0;
-		NullCheck(L_94);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_94);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_95;
-		L_95 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_94, NULL);
+		L_95 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_94, NULL);
 		NullCheck(L_95);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_96;
 		L_96 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_95, NULL);
 		float L_97 = L_96.___x;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_98 = V_4;
-		NullCheck(L_98);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_98);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_99;
-		L_99 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_98, NULL);
+		L_99 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_98, NULL);
 		NullCheck(L_99);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_100;
 		L_100 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_99, NULL);
@@ -2485,17 +4989,17 @@ IL_01a1:
 	}
 	{
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_103 = V_0;
-		NullCheck(L_103);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_103);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_104;
-		L_104 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_103, NULL);
+		L_104 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_103, NULL);
 		NullCheck(L_104);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_105;
 		L_105 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_104, NULL);
 		float L_106 = L_105.___z;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_107 = V_4;
-		NullCheck(L_107);
+		NullCheck((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_107);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_108;
-		L_108 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_107, NULL);
+		L_108 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)L_107, NULL);
 		NullCheck(L_108);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_109;
 		L_109 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_108, NULL);
@@ -2518,15 +5022,18 @@ IL_01a1:
 
 IL_020c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:287>
 		int32_t L_116 = __this->___m_errorCode;
 		__this->___m_errorCode = ((int32_t)((int32_t)L_116|8));
 	}
 
 IL_021a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:292>
 		return;
 	}
 }
+// Method Definition Index: 93814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainMap_Validate_mAFBB4A2D0290E25D59902A1BD5DA1EBC2ACD1326 (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2540,6 +5047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TerrainMap_Validate_mAFBB4A2D0290E25D
 	TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:298>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = __this->___m_terrainTiles;
 		NullCheck(L_0);
 		KeyCollection_tE33A2EB76F7F1DBF4EF03A4D82E8E0A13B74637E* L_1;
@@ -2567,9 +5075,11 @@ FINALLY_0038:
 
 IL_0013_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:298>
 				TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_3;
 				L_3 = Enumerator_get_Current_m88A7ECB72C871AEFAD87667D8512A109C33E7080_inline((&V_0), NULL);
 				V_1 = L_3;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:300>
 				TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_4 = V_1;
 				int32_t L_5 = L_4.___tileX;
 				TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_6 = V_1;
@@ -2579,6 +5089,7 @@ IL_0013_1:
 
 IL_002d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:298>
 				bool L_8;
 				L_8 = Enumerator_MoveNext_m6430F89661ED2AEDEAD6FD241BBDA21BF02135DC((&V_0), NULL);
 				if (L_8)
@@ -2602,6 +5113,7 @@ IL_002d_1:
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:302>
 		int32_t L_9 = __this->___m_errorCode;
 		return L_9;
 	}
@@ -2614,16 +5126,20 @@ IL_0046:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_0__ctor_mAFD4AEF760F5CC7CE66BAD750DAD3697397E8945 (U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 93816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass3_0_U3CCreateFromPlacementU3Eb__0_m703A4D4E3D378C9896199B70A89FCDF1A07C737B (U3CU3Ec__DisplayClass3_0_t5A3BA129A3DFF96B5C0658B95E1ED4A678218CC3* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_x, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:135>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_0 = ___0_x;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -2640,9 +5156,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass3_0_U3CCreateFromPl
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TerrainUtility_ValidTerrainsExist_m0DD08E4CEC739929A9AEBCEA849EDFE79985A207 (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:310>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_0;
 		L_0 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		if (!L_0)
@@ -2662,12 +5180,14 @@ IL_0011:
 		return (bool)0;
 	}
 }
+// Method Definition Index: 93818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainUtility_ClearConnectivity_m7448E42CD3F2941EF02C10DE358778EEAF9B0AA9 (const RuntimeMethod* method) 
 {
 	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* V_0 = NULL;
 	int32_t V_1 = 0;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:314>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_0;
 		L_0 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		V_0 = L_0;
@@ -2677,12 +5197,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainUtility_ClearConnectivity_m7448E4
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:314>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:319>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_5 = V_2;
 		NullCheck(L_5);
 		bool L_6;
@@ -2693,6 +5215,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:320>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_7 = V_2;
 		NullCheck(L_7);
 		Terrain_SetNeighbors_m2FFA89D199120125D264EF7EE0BC749A35514C1E(L_7, (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)NULL, (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)NULL, (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)NULL, (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*)NULL, NULL);
@@ -2706,6 +5229,7 @@ IL_0020:
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:314>
 		int32_t L_9 = V_1;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_10 = V_0;
 		NullCheck(L_10);
@@ -2716,9 +5240,11 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:322>
 		return;
 	}
 }
+// Method Definition Index: 93819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* TerrainUtility_CollectTerrains_mDFCA0AFA00FFD16CEC8B4EFA9C55E3B7B6803EC4 (bool ___0_onlyAutoConnectedTerrains, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2748,6 +5274,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t2A7962936E35A63A01CBCE08C2732E0
 		bool L_2 = ___0_onlyAutoConnectedTerrains;
 		NullCheck(L_1);
 		L_1->___onlyAutoConnectedTerrains = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:326>
 		bool L_3;
 		L_3 = TerrainUtility_ValidTerrainsExist_m0DD08E4CEC739929A9AEBCEA849EDFE79985A207(NULL);
 		if (L_3)
@@ -2756,14 +5283,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t2A7962936E35A63A01CBCE08C2732E0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:327>
 		return (Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C*)NULL;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:330>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_4 = (Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C*)il2cpp_codegen_object_new(Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m5665AD243B285B8D26138C699D544F4124AC7D78(L_4, Dictionary_2__ctor_m5665AD243B285B8D26138C699D544F4124AC7D78_RuntimeMethod_var);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:331>
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_5;
 		L_5 = Terrain_get_activeTerrains_mB90A9BC89764F626D13F3EF1420EA8D3E186B701(NULL);
 		V_2 = L_5;
@@ -2781,6 +5311,7 @@ IL_0029:
 		NullCheck(L_7);
 		L_7->___CSU24U3CU3E8__locals1 = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&L_7->___CSU24U3CU3E8__locals1), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:331>
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_9 = V_4;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_10 = V_2;
 		int32_t L_11 = V_3;
@@ -2790,6 +5321,7 @@ IL_0029:
 		NullCheck(L_9);
 		L_9->___t = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&L_9->___t), (void*)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:333>
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_14 = V_4;
 		NullCheck(L_14);
 		U3CU3Ec__DisplayClass2_0_t0E9CE80E29A8238529BFBB9FCD0C8D0AAD68A57E* L_15 = L_14->___CSU24U3CU3E8__locals1;
@@ -2815,6 +5347,7 @@ IL_0029:
 
 IL_005e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:336>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_20 = V_1;
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_21 = V_4;
 		NullCheck(L_21);
@@ -2831,15 +5364,17 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:338>
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_25 = V_4;
 		NullCheck(L_25);
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_26 = L_25->___t;
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_27 = V_4;
 		Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055* L_28 = (Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055*)il2cpp_codegen_object_new(Predicate_1_tF9C1F3093AD3E74A0F6BE3895143021CAFB64055_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_m80A5EFAAAC439A069D5782C725DF325FDD5D891C(L_28, L_27, (intptr_t)((void*)U3CU3Ec__DisplayClass2_1_U3CCollectTerrainsU3Eb__0_m57E871EB2399E5FB7DF78B3C9EBFBF152116AC2C_RuntimeMethod_var), NULL);
+		Predicate_1__ctor_m80A5EFAAAC439A069D5782C725DF325FDD5D891C(L_28, (RuntimeObject*)L_27, (intptr_t)((void*)U3CU3Ec__DisplayClass2_1_U3CCollectTerrainsU3Eb__0_m57E871EB2399E5FB7DF78B3C9EBFBF152116AC2C_RuntimeMethod_var), NULL);
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_29;
 		L_29 = TerrainMap_CreateFromPlacement_mC7822A5F4FC2A2CB119259A48F19D364ACEC5AE7(L_26, L_28, (bool)1, NULL);
 		V_5 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:339>
 		TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_30 = V_5;
 		if (!L_30)
 		{
@@ -2847,6 +5382,7 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:340>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_31 = V_1;
 		U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* L_32 = V_4;
 		NullCheck(L_32);
@@ -2867,6 +5403,7 @@ IL_00a6:
 
 IL_00aa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:331>
 		int32_t L_37 = V_3;
 		TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* L_38 = V_2;
 		NullCheck(L_38);
@@ -2877,6 +5414,7 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:343>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_40 = V_1;
 		NullCheck(L_40);
 		int32_t L_41;
@@ -2896,6 +5434,7 @@ IL_00bd:
 		return L_42;
 	}
 }
+// Method Definition Index: 93820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainUtility_AutoConnect_m3E435D139BE402DC495248EDD1FF2C1E9377A897 (const RuntimeMethod* method) 
 {
 	Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* V_0 = NULL;
@@ -2916,6 +5455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainUtility_AutoConnect_m3E435D139BE4
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_10 = NULL;
 	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_11 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:352>
 		bool L_0;
 		L_0 = TerrainUtility_ValidTerrainsExist_m0DD08E4CEC739929A9AEBCEA849EDFE79985A207(NULL);
 		if (L_0)
@@ -2924,15 +5464,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TerrainUtility_AutoConnect_m3E435D139BE4
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:353>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:355>
 		TerrainUtility_ClearConnectivity_m7448E42CD3F2941EF02C10DE358778EEAF9B0AA9(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:357>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_1;
 		L_1 = TerrainUtility_CollectTerrains_mDFCA0AFA00FFD16CEC8B4EFA9C55E3B7B6803EC4((bool)1, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:358>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_2 = V_0;
 		if (L_2)
 		{
@@ -2940,11 +5484,13 @@ IL_0008:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:359>
 		return;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:361>
 		Dictionary_2_t2A7962936E35A63A01CBCE08C2732E037C7FCF4C* L_3 = V_0;
 		NullCheck(L_3);
 		Enumerator_tB3EC2B6C57FCD9C7E78B708686BCBF5852E2AA3F L_4;
@@ -2969,12 +5515,15 @@ FINALLY_0107:
 
 IL_0024_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:361>
 				KeyValuePair_2_t5106DD80E20DAA18F0718F331B82E30C0F196873 L_5;
 				L_5 = Enumerator_get_Current_m1F085EA2ABB67CCEB29CC4A10D6FBC0F2B963349_inline((&V_1), NULL);
 				V_2 = L_5;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:363>
 				TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_6;
 				L_6 = KeyValuePair_2_get_Value_m32D4949D8D2F580E35346D41EBB14C7933B93482_inline((&V_2), NULL);
 				V_3 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:365>
 				TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_7 = V_3;
 				NullCheck(L_7);
 				Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_8;
@@ -3002,12 +5551,15 @@ FINALLY_00eb_1:
 
 IL_0046_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:365>
 						KeyValuePair_2_t69A51C36FF679E64375AD7C88BC0B6EC664E71E3 L_10;
 						L_10 = Enumerator_get_Current_mCD48A37B44C4A6E441AF6806E0821A24A22A51F3_inline((&V_4), NULL);
 						V_5 = L_10;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:367>
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_11;
 						L_11 = KeyValuePair_2_get_Key_mFE7731B1C41692F16EB45AC2D63092AC73156A8A_inline((&V_5), NULL);
 						V_6 = L_11;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:369>
 						TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_12 = V_3;
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_13 = V_6;
 						int32_t L_14 = L_13.___tileX;
@@ -3017,6 +5569,7 @@ IL_0046_2:
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_17;
 						L_17 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(L_12, L_14, L_16, NULL);
 						V_7 = L_17;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:371>
 						TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_18 = V_3;
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_19 = V_6;
 						int32_t L_20 = L_19.___tileX;
@@ -3026,6 +5579,7 @@ IL_0046_2:
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_23;
 						L_23 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(L_18, ((int32_t)il2cpp_codegen_subtract(L_20, 1)), L_22, NULL);
 						V_8 = L_23;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:372>
 						TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_24 = V_3;
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_25 = V_6;
 						int32_t L_26 = L_25.___tileX;
@@ -3035,6 +5589,7 @@ IL_0046_2:
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_29;
 						L_29 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(L_24, ((int32_t)il2cpp_codegen_add(L_26, 1)), L_28, NULL);
 						V_9 = L_29;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:373>
 						TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_30 = V_3;
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_31 = V_6;
 						int32_t L_32 = L_31.___tileX;
@@ -3044,6 +5599,7 @@ IL_0046_2:
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_35;
 						L_35 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(L_30, L_32, ((int32_t)il2cpp_codegen_add(L_34, 1)), NULL);
 						V_10 = L_35;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:374>
 						TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* L_36 = V_3;
 						TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_37 = V_6;
 						int32_t L_38 = L_37.___tileX;
@@ -3053,6 +5609,7 @@ IL_0046_2:
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_41;
 						L_41 = TerrainMap_GetTerrain_mFF9C935F05859DF70E95994E727565BD67CDD6FC(L_36, L_38, ((int32_t)il2cpp_codegen_subtract(L_40, 1)), NULL);
 						V_11 = L_41;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:376>
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_42 = V_7;
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_43 = V_8;
 						Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_44 = V_10;
@@ -3064,6 +5621,7 @@ IL_0046_2:
 
 IL_00dd_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:365>
 						bool L_47;
 						L_47 = Enumerator_MoveNext_m1BA7CBA94F8FC389211722A43E22BB110102ABB4((&V_4), NULL);
 						if (L_47)
@@ -3087,6 +5645,7 @@ IL_00dd_2:
 
 IL_00f9_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:361>
 				bool L_48;
 				L_48 = Enumerator_MoveNext_m1CEA4A6A000E5344DB72DFF5E4FF563FF67F3558((&V_1), NULL);
 				if (L_48)
@@ -3110,6 +5669,7 @@ IL_00f9_1:
 
 IL_0115:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:379>
 		return;
 	}
 }
@@ -3121,10 +5681,12 @@ IL_0115:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0__ctor_m4C022C4675BA4CFC7E7AAA5692979CDE6CD8E611 (U3CU3Ec__DisplayClass2_0_t0E9CE80E29A8238529BFBB9FCD0C8D0AAD68A57E* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
@@ -3136,16 +5698,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0__ctor_m4C022C46
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_1__ctor_mA329ED5B221AE8787EAEA1124A2A95675FDD1695 (U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 93823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass2_1_U3CCollectTerrainsU3Eb__0_m57E871EB2399E5FB7DF78B3C9EBFBF152116AC2C (U3CU3Ec__DisplayClass2_1_t550F5BA64A779BA6B1FDFAC1457F462892D2A951* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_x, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:338>
 		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_0 = ___0_x;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -3194,8 +5760,10 @@ IL_0029:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_m797D216456C652B207A2A09B87B885C5731ACD82 (ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686 ___0_renderersID, SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA ___1_windParams, bool ___2_history, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* V_1 = NULL;
@@ -3219,8 +5787,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindManager_UpdateWindAndWriteB
 		return;
 	}
 }
+// Method Definition Index: 93825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_Injected_m89DD93AC1F8941B2FA0C8CF2586F887F029D021E (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_renderersID, SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA* ___1_windParams, bool ___2_history, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_Injected_m89DD93AC1F8941B2FA0C8CF2586F887F029D021E_ftn) (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*, SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA*, bool);
 	static SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_Injected_m89DD93AC1F8941B2FA0C8CF2586F887F029D021E_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -3246,26 +5816,122 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindManager_UpdateWindAndWriteB
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875_inline (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_heightRegion, bool ___2_synched, const RuntimeMethod* method) 
+// Method Definition Index: 93734
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F5plN_m5220A4D01EEA54BF645BD99D796BA644B084446E_inline (const RuntimeMethod* method) 
 {
-	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_heightRegion, ___2_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE_inline (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, String_t* ___1_textureName, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___2_texelRegion, bool ___3_synched, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, String_t*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_textureName, ___2_texelRegion, ___3_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
-{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
 	{
-		float L_0 = ___0_x;
-		__this->___x = L_0;
-		float L_1 = ___1_y;
-		__this->___y = L_1;
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:12>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__TerrainModule__SFR_FHcfj_m7F4CA5F2805133C1E33429E81685B2D535D7DC9D_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)218), NULL);
 		return;
 	}
 }
+// Method Definition Index: 93736
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F7rpl_m9CBEA74105E6C1AA644F4E75C776145635509187_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__TerrainModule__SFR.generated.cs:19>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__TerrainModule__SFR_F9Yv3_m446A4A9DB42687243085631878F99362B33F14D6_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)156), NULL);
+		return;
+	}
+}
+// Method Definition Index: 93738
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_FHoGw_mF463BD1469B7120F995E8C7F4AB8D544A52DEB82_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 93740
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__TerrainModule__SFR_F4SZT_mBB2C0EB117AAF50D6234E5E5B63CEFDABE652977_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 93766
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HeightmapChangedCallback_Invoke_m63C1C93709641DBE02DCE9F71B7895C5793AF875_inline (HeightmapChangedCallback_tDF97623B4D5F5E1F3F7F75CC922345B098036EC0* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_heightRegion, bool ___2_synched, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_heightRegion, ___2_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 93768
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureChangedCallback_Invoke_m1194A44102843272B51A70C302EBDBC8214647DE_inline (TextureChangedCallback_tA2D79601BF5AFEC6C8674AA03DAD28844CE69D2F* __this, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* ___0_terrain, String_t* ___1_textureName, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___2_texelRegion, bool ___3_synched, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667*, String_t*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8, bool, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_terrain, ___1_textureName, ___2_texelRegion, ___3_synched, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 93769
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* TreePrototype_get_prefab_mCE1630C35B09770D35B2ECA45B98D1CB6D5AC67C_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:24>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_Prefab;
+		return L_0;
+	}
+}
+// Method Definition Index: 93770
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TreePrototype_get_bendFactor_mC78774070395FFBEF5588233ED4C40D253F2B087_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:27>
+		float L_0 = __this->___m_BendFactor;
+		return L_0;
+	}
+}
+// Method Definition Index: 93771
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TreePrototype_get_navMeshLod_m68F7C292A64B7560076E09BF0B3AB6D681886C6C_inline (TreePrototype_tA221EF2DEEEF8152E67DC6C07B55EACFDF2AF07D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainData.bindings.cs:30>
+		int32_t L_0 = __this->___m_NavMeshLod;
+		return L_0;
+	}
+}
+// Method Definition Index: 50634
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 50611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3276,6 +5942,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:261>
 		float L_0 = ___0_f;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3285,36 +5952,44 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66
 		return L_3;
 	}
 }
+// Method Definition Index: 50537
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:812>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
 		float L_3 = L_2.___x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:813>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_lhs;
 		float L_5 = L_4.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_rhs;
 		float L_7 = L_6.___y;
 		V_0 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:814>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_lhs;
 		float L_9 = L_8.___z;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
 		float L_11 = L_10.___z;
 		V_1 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:815>
 		float L_12 = ((float)il2cpp_codegen_subtract(L_1, L_3));
 		float L_13 = V_0;
 		float L_14 = V_0;
 		float L_15 = V_1;
 		float L_16 = V_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:816>
 		return (bool)((((int32_t)((((float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_12)), ((float)il2cpp_codegen_multiply(L_13, L_14)))), ((float)il2cpp_codegen_multiply(L_15, L_16))))) < ((float)(9.99999944E-11f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 50619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:399>
 		float L_0 = ___1_b;
 		float L_1 = ___0_a;
 		float L_2;
@@ -3333,22 +6008,27 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD01
 		return (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
 	}
 }
+// Method Definition Index: 93809
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* TerrainMap_get_terrainTiles_m9EAA8FCB972C834E2093DDD49B26DBBA2E74A2AB_inline (TerrainMap_t6E07590E3151F47FFC6D5536635AC428ABDA79EB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Terrain/Public/TerrainUtility.cs:190>
 		Dictionary_2_t5C5FBA59FA0804C53874B619629A7AF7EA74A119* L_0 = __this->___m_terrainTiles;
 		return L_0;
 	}
 }
+// Method Definition Index: 51539
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1121>
 		Il2CppSharedGenericObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = ((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0)->___m_CachedPtr;
 		return L_1;
 	}
 }
+// Method Definition Index: 51541
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* MarshalledUnityObject_Unmarshal_TisIl2CppSharedGenericObject_mDFF812844C3A315BA334E9FD102E4EE28E2847B1_gshared_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -3356,6 +6036,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Marsha
 	memset((&V_0), 0, sizeof(V_0));
 	Il2CppSharedGenericObject* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1220>
 		intptr_t L_0 = ___0_gcHandlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -3365,6 +6046,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Marsha
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1221>
 		il2cpp_codegen_initobj((&V_1), sizeof(Il2CppSharedGenericObject*));
 		Il2CppSharedGenericObject* L_2 = V_1;
 		return L_2;
@@ -3372,18 +6054,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Marsha
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1223>
 		intptr_t L_3 = ___0_gcHandlePtr;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_4;
 		L_4 = MarshalledUnityObject_FromIntPtrUnsafe_m1C5AE0FB7CD1978A8387B0081DB909BAAC2324C3_inline(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1224>
 		RuntimeObject* L_5;
 		L_5 = GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_inline((&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1234>
 		return ((Il2CppSharedGenericObject*)Castclass((RuntimeObject*)L_5, il2cpp_rgctx_data(method->rgctx_data, 0)));
 	}
 }
+// Method Definition Index: 51538
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Marshal_TisIl2CppSharedGenericObject_m35CB06885EF5600EDBB840B54EDAF3A806896DBB_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1107>
 		Il2CppSharedGenericObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -3391,67 +6078,112 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Ma
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1108>
 		return 0;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1109>
 		Il2CppSharedGenericObject* L_1 = ___0_obj;
 		intptr_t L_2;
 		L_2 = MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_inline(L_1, NULL);
 		return L_2;
 	}
 }
+// Method Definition Index: 92495
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m1951DC2540BA104B7F4406E56CB99A2FE4558C2E_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429** ___0_array, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:21>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429** L_0 = ___0_array;
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_1 = *(L_0);
+		ArrayByRefMarshallingAccessor_2__ctor_mDD9200CF59243B839A2C8C87EF6E34CD827BEA4C_inline((&V_0), L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:22>
+		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_2 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
+		MarshalledArray_UnmarshalBlittable_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448_m8ACF40E166D203A841E6FCAF0FD8D3CD2ADA00FF_inline(L_2, (&V_0), il2cpp_rgctx_method(method->rgctx_data, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:23>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429** L_3 = ___0_array;
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_4;
+		L_4 = ArrayByRefMarshallingAccessor_2_GetArray_mC4182239060D1731AB8112143EF759A05FCFEC11_inline((&V_0), NULL);
+		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_4);
+		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:24>
+		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_5 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
+		MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline(L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Predicate_1_Invoke_mDF332C0CEB003C0D86A1E3A194ECFA96D424E34C_gshared_inline (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 11244
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 Enumerator_get_Current_m1B28C5495D65BF9D14DB9B2F97E33129EABC4E55_gshared_inline (Enumerator_tFA0DB2EE176EA02843D842010E41F8EA0B9C05FC* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_0 = __this->____currentKey;
 		return L_0;
 	}
 }
+// Method Definition Index: 11220
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_t4454A395593798308537E86AEE2BC94179CFFF55 Enumerator_get_Current_m4E39D2F53366E3BD14CAD86C60F9B2EF58C27A1C_gshared_inline (Enumerator_t81A2148DB17455F54BFD43D8DE4377EB070272D1* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		KeyValuePair_2_t4454A395593798308537E86AEE2BC94179CFFF55 L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11305
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Value_m03EB6ADF69217A5128CE44A71DAAA98C5D33B9FB_gshared_inline (KeyValuePair_2_t4454A395593798308537E86AEE2BC94179CFFF55* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Il2CppSharedGenericObject* L_0 = __this->___value;
 		return L_0;
 	}
 }
+// Method Definition Index: 11220
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_t93C7C04D75120E76660BD014A3A5202866E7C748 Enumerator_get_Current_mDEFB12B09230C1D540FC83AC7C3EAD03230C4CC6_gshared_inline (Enumerator_tA3C55FDBFDC6EC27BCA195F36D226E83DF314FC4* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		KeyValuePair_2_t93C7C04D75120E76660BD014A3A5202866E7C748 L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11304
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 KeyValuePair_2_get_Key_mE88F18876EA5A3CB14A1712ED3839C365DE745F5_gshared_inline (KeyValuePair_2_t93C7C04D75120E76660BD014A3A5202866E7C748* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		TerrainTileCoord_t2181DDF40A8A428A84817957CB7FB19A314F4F09 L_0 = __this->___key;
 		return L_0;
 	}
 }
+// Method Definition Index: 2375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ReadOnlySpan_1_get_Length_m4430960CA0D0458B1A1106DD246CA9AB746B5DB2_fshared_inline (ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____length;
 		return L_0;
 	}
 }
+// Method Definition Index: 50598
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:155>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -3470,25 +6202,31 @@ IL_0006:
 		return L_3;
 	}
 }
+// Method Definition Index: 3908
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = ___0_value1;
 		intptr_t L_1 = ___1_value2;
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
+// Method Definition Index: 51542
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC MarshalledUnityObject_FromIntPtrUnsafe_m1C5AE0FB7CD1978A8387B0081DB909BAAC2324C3_inline (intptr_t ___0_gcHandle, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1250>
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_0;
-		L_0 = UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline((&___0_gcHandle), NULL);
+		L_0 = UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m7E8EAC16BA27D563738E33774AB2EEE39732360A_inline((&___0_gcHandle), NULL);
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1 = (*(GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)L_0);
 		return L_1;
 	}
 }
+// Method Definition Index: 8149
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = __this->___handle;
 		GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline(L_0, NULL);
@@ -3515,8 +6253,260 @@ IL_0024:
 		return L_6;
 	}
 }
+// Method Definition Index: 92486
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:318>
+		int32_t L_0 = __this->___dataOwner;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_005a;
+			}
+			case 1:
+			{
+				goto IL_0037;
+			}
+			case 2:
+			{
+				goto IL_0037;
+			}
+			case 3:
+			{
+				goto IL_005a;
+			}
+			case 4:
+			{
+				goto IL_0043;
+			}
+			case 5:
+			{
+				goto IL_005a;
+			}
+			case 6:
+			{
+				goto IL_005a;
+			}
+			case 7:
+			{
+				goto IL_005a;
+			}
+			case 8:
+			{
+				goto IL_005a;
+			}
+			case 9:
+			{
+				goto IL_005a;
+			}
+		}
+	}
+	{
+		goto IL_004f;
+	}
+
+IL_0037:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:331>
+		void* L_2 = __this->___data;
+		BindingsAllocator_Free_m3D757414A787767EE8BB9119071408A830E21835(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:332>
+		return;
+	}
+
+IL_0043:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:336>
+		void* L_3 = __this->___data;
+		BindingsAllocator_FreeNativeOwnedMemory_m2D5B34DB9B5653DEF78C118221D29AF5DD483ED9(L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:337>
+		return;
+	}
+
+IL_004f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:339>
+		int32_t L_4 = __this->___dataOwner;
+		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_4, NULL);
+	}
+
+IL_005a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:342>
+		return;
+	}
+}
+// Method Definition Index: 92498
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_mDD9200CF59243B839A2C8C87EF6E34CD827BEA4C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:99>
+		CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_m25F094159F429CB0516BE93DBBDEA5CF2AC15BB0(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:100>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0 = ___0_array;
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_1;
+		L_1 = il2cpp_unsafe_as<TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*>((RuntimeObject*)L_0);
+		__this->___array = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:101>
+		return;
+	}
+}
+// Method Definition Index: 92485
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_TisArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448_m8ACF40E166D203A841E6FCAF0FD8D3CD2ADA00FF_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* ___0_collectionAccessor, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:250>
+		int32_t L_0 = __this->___dataOwner;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_003a;
+			}
+			case 1:
+			{
+				goto IL_00d4;
+			}
+			case 2:
+			{
+				goto IL_00c9;
+			}
+			case 3:
+			{
+				goto IL_003a;
+			}
+			case 4:
+			{
+				goto IL_0072;
+			}
+			case 5:
+			{
+				goto IL_00af;
+			}
+			case 6:
+			{
+				goto IL_00bc;
+			}
+			case 7:
+			{
+				goto IL_00d4;
+			}
+			case 8:
+			{
+				goto IL_00d4;
+			}
+			case 9:
+			{
+				goto IL_00d4;
+			}
+		}
+	}
+	{
+		goto IL_00c9;
+	}
+
+IL_003a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:256>
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_2 = ___0_collectionAccessor;
+		int32_t L_3 = __this->___size;
+		ArrayByRefMarshallingAccessor_2_CollectionChanged_mA53191D2B26AAE7FD4AA51CE1E88BC6DFD6B0BD7_inline(L_2, L_3, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:257>
+		void* L_4 = __this->___data;
+		int32_t L_5 = __this->___size;
+		ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		ReadOnlySpan_1__ctor_mC87EDA94F5431FAB74039DE6C82DB3F216501D6C_inline((&L_6), L_4, L_5, NULL);
+		V_1 = L_6;
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_7 = ___0_collectionAccessor;
+		Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 L_8;
+		L_8 = ArrayByRefMarshallingAccessor_2_AsSpan_m5120F2D1DA8A887472E5BCA9CA382525F5BC9586_inline(L_7, NULL);
+		ReadOnlySpan_1_CopyTo_m1478F792E4DF74EB0BCEA2DBF435AEE5FD2A796A((&V_1), L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:258>
+		return;
+	}
+
+IL_0072:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:260>
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_9 = ___0_collectionAccessor;
+		int32_t L_10 = __this->___size;
+		ArrayByRefMarshallingAccessor_2_CollectionChanged_mA53191D2B26AAE7FD4AA51CE1E88BC6DFD6B0BD7_inline(L_9, L_10, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:261>
+		void* L_11 = __this->___data;
+		void* L_12;
+		L_12 = BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline(L_11, NULL);
+		int32_t L_13 = __this->___size;
+		ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		ReadOnlySpan_1__ctor_mC87EDA94F5431FAB74039DE6C82DB3F216501D6C_inline((&L_14), L_12, L_13, NULL);
+		V_1 = L_14;
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_15 = ___0_collectionAccessor;
+		Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 L_16;
+		L_16 = ArrayByRefMarshallingAccessor_2_AsSpan_m5120F2D1DA8A887472E5BCA9CA382525F5BC9586_inline(L_15, NULL);
+		ReadOnlySpan_1_CopyTo_m1478F792E4DF74EB0BCEA2DBF435AEE5FD2A796A((&V_1), L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:262>
+		return;
+	}
+
+IL_00af:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:264>
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_17 = ___0_collectionAccessor;
+		ArrayByRefMarshallingAccessor_2_SetEmpty_m49C3B30764D07DEE79047B7AFF58FF72A29C760C_inline(L_17, il2cpp_rgctx_method(method->rgctx_data, 6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:265>
+		return;
+	}
+
+IL_00bc:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:267>
+		ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* L_18 = ___0_collectionAccessor;
+		ArrayByRefMarshallingAccessor_2_SetNull_m1856B0B7CFBC8BF2E51765FB809F488F8A30B5A6_inline(L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:268>
+		return;
+	}
+
+IL_00c9:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:275>
+		int32_t L_19 = __this->___dataOwner;
+		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_19, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:278>
+		return;
+	}
+}
+// Method Definition Index: 92503
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayByRefMarshallingAccessor_2_GetArray_m70D493520CB453BEA5D9C5165408D7DDF4624DAC_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:127>
+		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = __this->___array;
+		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1;
+		L_1 = il2cpp_unsafe_as<__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*>((RuntimeObject*)L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 8148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline (intptr_t ___0_handle, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = ___0_handle;
 		bool L_1;
@@ -3537,8 +6527,10 @@ IL_0018:
 		return;
 	}
 }
+// Method Definition Index: 8147
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579_inline (intptr_t ___0_handle, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = ___0_handle;
 		intptr_t L_1 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(1,NULL));
@@ -3546,8 +6538,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_CanDereferenceHandl
 		return (bool)((((intptr_t)((intptr_t)(L_0&L_1))) == ((intptr_t)L_2))? 1 : 0);
 	}
 }
+// Method Definition Index: 8145
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8_inline (intptr_t ___0_handle, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = ___0_handle;
 		void* L_1;
@@ -3558,19 +6552,147 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetRef_mA
 		return L_3;
 	}
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline (intptr_t* ___0_from, const RuntimeMethod* method) 
+// Method Definition Index: 92491
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline (void* ___0_ptr, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BindingsHelpers.bindings.cs:83>
+		void* L_0 = ___0_ptr;
+		NullCheck(L_0);
+		void* L_1 = ((NativeOwnedMemory_t78EF0D467F14059891C564355B0AEFDE81175B2B*)L_0)->___data;
+		return L_1;
+	}
+}
+// Method Definition Index: 82196
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m7E8EAC16BA27D563738E33774AB2EEE39732360A_inline (intptr_t* ___0_from, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:272>
 		intptr_t* L_0 = ___0_from;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_1;
 		L_1 = UnsafeUtilityInternal_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD43127D5F7AA6EB4B52E5C30BA53F29843E9E9A2_inline(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 92500
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_mA53191D2B26AAE7FD4AA51CE1E88BC6DFD6B0BD7_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, int32_t ___0_newSize, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:121>
+		int32_t L_0 = ___0_newSize;
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_1 = (TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*)(TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*)SZArrayNew(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 2), (uint32_t)L_0);
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_2;
+		L_2 = il2cpp_unsafe_as<TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*>((RuntimeObject*)L_1);
+		__this->___array = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_2);
+		return;
+	}
+}
+// Method Definition Index: 2364
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mC87EDA94F5431FAB74039DE6C82DB3F216501D6C_inline (ReadOnlySpan_1_t873380B4F7AC42E83DD8835437704157B4A14247* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		TreeInstance_t382B018173ED020660D262061EA9424682614F50* L_2;
+		L_2 = il2cpp_unsafe_as_ref<TreeInstance_t382B018173ED020660D262061EA9424682614F50>((uint8_t*)L_1);
+		ByReference_1_tB569E7617DA2FD18B9E33985FF76188AD55372E2 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 92499
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 ArrayByRefMarshallingAccessor_2_AsSpan_m5120F2D1DA8A887472E5BCA9CA382525F5BC9586_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) 
+{
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* G_B2_0 = NULL;
+	TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* G_B1_0 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:107>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0 = __this->___array;
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		G_B2_0 = ((TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*)(NULL));
+	}
+
+IL_000b:
+	{
+		Span_1_t4BC751992A0669F84D4821B880BCFC22694B7169 L_2;
+		L_2 = Span_1_op_Implicit_mB113FB7017B9A4D597D136A4C576F82C2F82BECD(G_B2_0, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 92502
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m49C3B30764D07DEE79047B7AFF58FF72A29C760C_inline (ArrayByRefMarshallingAccessor_2_t7CD5218D850EB6214D41EEDED8CCB1BCC47F4448* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:125>
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0;
+		L_0 = Array_Empty_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_mBD2CBC84443F3863E2D1A5964E5CA40430058BBD_inline(il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 3));
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_1;
+		L_1 = il2cpp_unsafe_as<TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429*>((RuntimeObject*)L_0);
+		__this->___array = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_1);
+		return;
+	}
+}
+// Method Definition Index: 92501
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetNull_mF96754572BA5C2C2B2648427DFCF6AC70A7A9A0B_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:123>
+		__this->___array = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL);
+		return;
+	}
+}
+// Method Definition Index: 92395
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline (Il2CppFullySharedGenericAny* ___0_from, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:112>
 		Il2CppFullySharedGenericAny* L_0 = ___0_from;
 		return (Il2CppFullySharedGenericAny*)(L_0);
+	}
+}
+// Method Definition Index: 3281
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* Array_Empty_TisTreeInstance_t382B018173ED020660D262061EA9424682614F50_mBD2CBC84443F3863E2D1A5964E5CA40430058BBD_inline (const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(EmptyArray_1_t6C301AAECD8237FCD6328D15A5BC0071D53D11A1_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		CHECKED_LOCAL_INIT(EmptyArray_1_t6C301AAECD8237FCD6328D15A5BC0071D53D11A1_StaticInit,(il2cpp_rgctx_data(method->rgctx_data, 0)),il2cpp_codegen_runtime_class_init_inline);
+		TreeInstanceU5BU5D_tA728320FD1360BBC648153584A156DB0B90C2429* L_0 = ((EmptyArray_1_t99027E8A71C50B8C15728EE8E09469FF59B92A81_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->rgctx_data, 0)))->___Value;
+		return L_0;
 	}
 }

@@ -97,6 +97,7 @@ enum UnityBuiltinProfilerCategory_
     kUnityProfilerCategoryU2D = 39,
     kUnityProfilerCategoryUIToolkit = 40,
     kUnityProfilerCategoryAssetPipeline = 41,
+    kUnityProfilerCategoryPhysicsCore2D = 42,
 };
 typedef uint16_t UnityProfilerCategoryId;
 

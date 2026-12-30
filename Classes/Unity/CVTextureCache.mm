@@ -1,10 +1,8 @@
 #include "CVTextureCache.h"
 #import "UnityTrampolineInterface.h"
 
-#if UNITY_XCODE_PROJECT_TYPE_SWIFT
 #import <UnityRuntime/UnityInternalInterface.h>
-#import <UnityAPI/UnityCoreInterface.h>
-#endif
+#import <UnityRuntime/UnityInternalGraphicsInterface.h>
 
 #include <CoreVideo/CVMetalTextureCache.h>
 

@@ -1,6 +1,7 @@
 #include "ClassInlines.h"
 #include "vm/Class.h"
 #include "vm/Exception.h"
+#include "vm/IDynamicInterfaceCastable.h"
 #include "vm/Method.h"
 #include "vm/RCW.h"
 #include "vm/Runtime.h"
@@ -31,7 +32,9 @@ namespace vm
         else
         {
             IL2CPP_ASSERT(method->klass->generic_class);
-            Class::Init(method->klass);
+            // Class initialization sets up the class rgctx this method shares. If it failed, the rgctx
+            // may never be set, so raise the initialization error rather than return NULL.
+            ClassInlines::InitFromCodegenSlow(method->klass);
         }
 
         if (exc)
@@ -95,13 +98,14 @@ namespace vm
 
     const VirtualInvokeData& ClassInlines::GetInterfaceInvokeDataFromVTableSlowPath(Il2CppObject* obj, const Il2CppClass* itf, Il2CppMethodSlot slot)
     {
-        const Il2CppClass* klass = obj->klass;
+        Il2CppClass* klass = obj->klass;
         const VirtualInvokeData* data;
 
         data = GetInterfaceInvokeDataFromVTableSlowPathMaybeNull(klass, itf, slot);
         if (data)
             return *data;
 
+#if IL2CPP_SUPPORTS_COM_INTEROP
         if (klass->is_import_or_windows_runtime)
         {
             Il2CppComObject* rcw = static_cast<Il2CppComObject*>(obj);
@@ -118,6 +122,12 @@ namespace vm
                 }
             }
         }
+#endif
+
+#if MONO_NET_BCL
+        if (IDynamicInterfaceCastable::IsDynamicallyCastable(klass))
+            return IDynamicInterfaceCastable::GetInvokeData(obj, itf, slot);
+#endif
 
         RaiseExceptionForNotFoundInterface(klass, itf, slot);
         IL2CPP_UNREACHABLE;

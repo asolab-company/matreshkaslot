@@ -174,8 +174,6 @@ void PresentMTL(UnityDisplaySurfaceMTL* surface, MTLCommandBufferRef cb);
 // Acquires CAMetalDrawable resource for the surface and returns the drawable texture
 MTLTextureRef AcquireSwapchainDrawable(UnityViewSwapchain* swapchain);
 
-unsigned UnityHDRSurfaceDepth(void);
-
 // starting with ios11 apple insists on having just one presentDrawable per command buffer
 // hence we keep normal processing for main screen, but when airplay is used we will create extra command buffers
 void PreparePresentNonMainScreenMTL(UnityDisplaySurfaceMTL* surface);

@@ -5,16 +5,15 @@
 #import "KeyboardViews+tvOS+visionOS.h"
 #import "UnityTrampolineInterface.h"
 
-#if UNITY_XCODE_PROJECT_TYPE_SWIFT
-#import <UnityAPI/UnityCoreInterface.h>
-#else
-#include "DisplayManager.h"
+#import <UnityRuntime/UnityInternalGraphicsInterface.h>
+
+#if !UNITY_XCODE_PROJECT_TYPE_SWIFT
 #include "UnityAppController.h"
 #endif
 #import <GameController/GameController.h>
 
 #ifndef FILTER_EMOJIS_IOS_KEYBOARD
-#define FILTER_EMOJIS_IOS_KEYBOARD 0
+#define FILTER_EMOJIS_IOS_KEYBOARD 1
 #endif
 
 
@@ -1028,7 +1027,7 @@ extern "C" bool UnityKeyboard_IsInputHidden()
     return _shouldHideInput;
 }
 
-extern "C" void UnityKeyboard_GetRect(float& x, float& y, float& w, float& h)
+extern "C" void UnityKeyboard_GetRect(float* x, float* y, float* w, float* h)
 {
     CGRect area = _keyboard ? _keyboard.area : CGRectMake(0, 0, 0, 0);
 
@@ -1039,10 +1038,10 @@ extern "C" void UnityKeyboard_GetRect(float& x, float& y, float& w, float& h)
     float   multX   = (float)renderingWidth / UnityGetRenderingView().bounds.size.width;
     float   multY   = (float)renderingHeight / UnityGetRenderingView().bounds.size.height;
 
-    x = 0;
-    y = area.origin.y * multY;
-    w = area.size.width * multX;
-    h = area.size.height * multY;
+    *x = 0;
+    *y = area.origin.y * multY;
+    *w = area.size.width * multX;
+    *h = area.size.height * multY;
 }
 
 extern "C" void UnityKeyboard_SetCharacterLimit(unsigned characterLimit)
@@ -1114,13 +1113,14 @@ static bool StringContainsEmoji(NSString *string)
                 // Supplemental Symbols and Pictographs: [U+1F900, U+1F9FF]
                 // Emoticons: [U+1F600, U+1F64F]
                 // Transport and Map Symbols: [U+1F680, U+1F6FF]
-                if (IS_IN(uc, 0x1D000, 0x1F9FF))
+                // Symbols and Pictographs Extended-A: [U+1FA70, U+1FAFF]
+                if (IS_IN(uc, 0x1D000, 0x1FAFF))
                     returnValue = YES;
             }
         }
-        else if (substring.length > 1 && ls == 0x20E3)
+        else if (substring.length > 1 && [substring characterAtIndex: substring.length - 1] == 0x20E3)
         {
-            // emojis for numbers: number + modifier ls = U+20E3
+            // emojis for numbers: number [+ variation selector] + enclosing keycap U+20E3 (always last)
             returnValue = YES;
         }
         else

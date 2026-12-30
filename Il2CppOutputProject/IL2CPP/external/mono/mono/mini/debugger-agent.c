@@ -11507,6 +11507,12 @@ debugger_thread (void *arg)
 	if (attach_func)
 		attach_func (FALSE);
 
+#ifdef RUNTIME_IL2CPP
+	// Detach before signalling exit. stop_debugger_thread() cannot wait on the thread handle in IL2CPP, so once signalled the runtime
+	// may shut down and free the state that mono_thread_detach() uses (UUM-155863).
+	mono_thread_detach (thread);
+#endif // RUNTIME_IL2CPP
+
 	mono_coop_mutex_lock (&debugger_thread_exited_mutex);
 	debugger_thread_exited = TRUE;
 	mono_coop_cond_signal (&debugger_thread_exited_cond);
@@ -11520,10 +11526,6 @@ debugger_thread (void *arg)
 		start_debugger_thread (error);
 		mono_error_cleanup (error);
 	}
-
-#ifdef RUNTIME_IL2CPP
-	mono_thread_detach (thread);
-#endif // RUNTIME_IL2CPP
 
 	return 0;
 }

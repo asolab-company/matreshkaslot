@@ -63,6 +63,11 @@
 }
 
 - (void)scene:(UIScene *)scene willConnectToSession:(UISceneSession *)session options:(UISceneConnectionOptions *)connectionOptions {
+#if PLATFORM_IOS
+    if ([scene isKindOfClass: [UIWindowScene class]])
+        [self applyMinimumWindowSize: (UIWindowScene *)scene];
+#endif
+
     _pendingURLContext = [self firstValidContextFromContexts: connectionOptions.URLContexts];
     _pendingUserActivity = [self firstBrowsingActivityFromActivities: connectionOptions.userActivities];
 
@@ -124,4 +129,49 @@
 
     AppController_SendNotificationWithArg(kUnityOnOpenURL, notifData);
 }
+
+#if PLATFORM_IOS
+- (void)applyMinimumWindowSize:(UIWindowScene *)scene {
+    if (![scene.session.role isEqualToString: UIWindowSceneSessionRoleApplication])
+        return;
+
+    if (UIDevice.currentDevice.userInterfaceIdiom != UIUserInterfaceIdiomPad)
+        return;
+
+    NSDictionary *info = [[NSBundle mainBundle] infoDictionary];
+    NSInteger width = MAX([info[@"Unity_MinimumWindowWidth"] integerValue], 0);
+    NSInteger height = MAX([info[@"Unity_MinimumWindowHeight"] integerValue], 0);
+    if (width == 0 && height == 0)
+        return;
+
+    UISceneSizeRestrictions *restrictions = scene.sizeRestrictions;
+    if (restrictions == nil)
+        return;
+
+    CGSize current = restrictions.minimumSize;
+    CGSize minimum = CGSizeMake(width > 0 ? width : current.width, height > 0 ? height : current.height);
+    if (!CGSizeEqualToSize(minimum, current))
+        restrictions.minimumSize = minimum;
+}
+#endif
+
+#if !PLATFORM_TVOS
+- (void)windowScene:(UIWindowScene *)windowScene didUpdateCoordinateSpace:(id<UICoordinateSpace>)previousCoordinateSpace interfaceOrientation:(UIInterfaceOrientation)previousInterfaceOrientation traitCollection:(UITraitCollection *)previousTraitCollection {
+#if PLATFORM_IOS
+#if UNITY_HAS_IOSSDK_26_0
+    if (@available(iOS 26.0, *))
+        return;
+#endif
+    [self applyMinimumWindowSize: windowScene];
+#endif
+}
+#endif
+
+#if UNITY_HAS_IOSSDK_26_0
+- (void)windowScene:(UIWindowScene *)windowScene didUpdateEffectiveGeometry:(UIWindowSceneGeometry *)previousEffectiveGeometry API_AVAILABLE(ios(26.0), tvos(26.0), visionos(26.0)) {
+#if PLATFORM_IOS
+    [self applyMinimumWindowSize: windowScene];
+#endif
+}
+#endif
 @end

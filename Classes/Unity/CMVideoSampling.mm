@@ -3,9 +3,7 @@
 #include "CVTextureCache.h"
 #include <AVFoundation/AVFoundation.h>
 
-#if UNITY_XCODE_PROJECT_TYPE_SWIFT
-#import <UnityAPI/UnityCoreInterface.h>
-#endif
+#import <UnityRuntime/UnityInternalGraphicsInterface.h>
 
 void CMVideoSampling_Initialize(CMVideoSampling* sampling)
 {

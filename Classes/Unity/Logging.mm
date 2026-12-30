@@ -3,6 +3,15 @@
 #include "Logging.h"
 #include <UnityRuntime/UnityInternalInterface.h>
 
+extern "C" void trampolineLog(UnityTrampolineLogType type, const char* message)
+{
+#if UNITY_DEVELOPER_BUILD
+    UnityTrampolineLog((int)type, message);
+#else
+    NSLog(@"%s", message);
+#endif
+}
+
 #if !TARGET_OS_SIMULATOR
 
 // From https://stackoverflow.com/questions/4744826/detecting-if-ios-app-is-run-in-debugger

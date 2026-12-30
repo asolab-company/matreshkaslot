@@ -662,13 +662,31 @@ namespace baselib
                 };
 
                 template<class Allocator>
-                static uint32_t block_stats(const Allocator& allocator, block_stat block_stat[])
+                static uint32_t block_stats(const Allocator& allocator, block_stat block_stat[], bool include_empty_blocks = false)
                 {
                     uint32_t blocks = 0;
                     for (uint32_t i = 0; i < static_cast<uint32_t>(allocator.m_BlockCount); ++i)
                     {
                         if (!allocator.IsBlockUsed(i))
+                        {
+                            // A reserved-but-unused block has committed (resident) pages but no live allocations.
+                            // When include_empty_blocks is set, report it with its full capacity and zero used size so
+                            // callers can account for resident memory held above the live high-water mark. Blocks that
+                            // were never allocated (!IsBlockReserved) are not resident and are excluded.
+                            if (!include_empty_blocks || !allocator.IsBlockReserved(i))
+                                continue;
+
+                            if (void* p = allocator.memory_address_of(i, 0))
+                                block_stat[blocks].m_Memory = p;
+                            else
+                                continue;
+                            block_stat[blocks].m_Size = 0;
+                            block_stat[blocks].m_Capacity = static_cast<size_t>(allocator.BlockSize(i));
+                            block_stat[blocks].m_Index = i;
+                            block_stat[blocks].m_GenerationId = allocator.m_BlockGenerationIdArray[i];
+                            ++blocks;
                             continue;
+                        }
 
                         if (void *p = allocator.memory_address_of(i, 0))
                             block_stat[blocks].m_Memory = p;

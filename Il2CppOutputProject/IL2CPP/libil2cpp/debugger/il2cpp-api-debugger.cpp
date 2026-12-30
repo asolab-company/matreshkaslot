@@ -117,13 +117,14 @@ extern "C" {
         if (rightMethod == NULL || leftMethod == NULL)
             return 0;
 
-        // An inflated method matches its generic method definition
-        if (leftMethod->is_inflated && rightMethod->is_generic)
+        // An inflated method matches its method definition, whether it is a generic method or a non-generic
+        // method on a generic type. Sequence points belong to the definition.
+        if (leftMethod->is_inflated)
         {
             if (leftMethod->genericMethod->methodDefinition == rightMethod)
                 return 1;
         }
-        else if (rightMethod->is_inflated && leftMethod->is_generic)
+        else if (rightMethod->is_inflated)
         {
             if (rightMethod->genericMethod->methodDefinition == leftMethod)
                 return 1;

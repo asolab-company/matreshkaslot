@@ -25,8 +25,9 @@ struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA;
 struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
 struct Delegate_t;
-struct DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0;
+struct DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68;
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct EmbeddedAttribute_t7C8E6BF2A9A8971620CB656B836C1F118BE1A2BB;
 struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
@@ -35,19 +36,32 @@ struct MethodInfo_t;
 struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
 struct ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4;
 struct RefSafetyRulesAttribute_tF7472D2886B69C3059066E39F5997078CFB5AC7B;
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF;
 struct String_t;
 struct Type_t;
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 
 IL2CPP_EXTERN_C RuntimeClass* Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral71B91A72A6DC7E5A0B7BE52A3827177AAB0D7D0B;
 IL2CPP_EXTERN_C String_t* _stringLiteral78740424AA4FE40696B416F3EE321D6E79C3EAEE;
+IL2CPP_EXTERN_C String_t* _stringLiteral846335FE528DF7861808C74B06DABBB27998FD31;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 IL2CPP_EXTERN_C String_t* _stringLiteralEC5621377AD9B4098EC3FB34AF35BAA9E6C07B64;
 IL2CPP_EXTERN_C const RuntimeMethod* ParticleSystem___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mABB866DFC7CB7A904B161D9B45F472B645CFF9AC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeType* CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* MinMaxCurveBlittable_tF89B91FEF1792FA68E86E6B029D083A449A61755_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* MinMaxGradientBlittable_tC20D336579526EF9AF2B98BEAF091563621E898F_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* UnityEngine__ParticleSystemModule__SFR_tD86E416CD70A82167E8FF69EFA080C25C2717E0C_0_0_0_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
 
@@ -79,6 +93,9 @@ struct String_t  : public RuntimeObject
 	int32_t ____stringLength;
 	Il2CppChar ____firstChar;
 };
+struct UnityEngine__ParticleSystemModule__SFR_tD86E416CD70A82167E8FF69EFA080C25C2717E0C  : public RuntimeObject
+{
+};
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
 {
 };
@@ -86,6 +103,9 @@ struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
 {
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct __UnityModuleInitialization_tC0A0444FFCDBD5BBBA24193793B46CA3D884A3EF  : public RuntimeObject
 {
 };
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
@@ -161,7 +181,7 @@ struct Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B
 		};
 	};
 };
-struct DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0  : public ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419
+struct DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68  : public ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ____cleanup;
 	String_t* ____ownerDescription;
@@ -302,6 +322,10 @@ struct Particle_tF16C89682A98AB276CCBE4DA0A6E82F98500F79D
 	float ___m_EmitAccumulator1;
 	uint32_t ___m_Flags;
 };
+struct RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 
+{
+	intptr_t ___m_Previous;
+};
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
@@ -434,7 +458,7 @@ struct Type_t_StaticFields
 struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields
 {
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* ___onEmit;
-	DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
+	DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
 };
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -513,6 +537,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m777D49552CA
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
 
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2 (Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_RegisterLifecycleMethod_m02547DB394BCECF27D72D7DE086F3FFB5BEF8390 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem__ctor_mABC4A409D6EC077A89AD3AEF259CE48D32EC47EF (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D (void* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_typeHandle, String_t* ___1_typeName, intptr_t ___2_factoryPtr, int32_t ___3_hardcodedPersistentId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeManagerV2_RegisterType_mD8FA5B941A87D801C30D66C459E6E353197D3A90 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_typeHandle, String_t* ___1_typeName, int32_t ___2_hardcodedPersistentId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemRenderer__ctor_m84AFB052ED69FD7045CC1732C3232C22D9AC6170 (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 TypeManagerV2_BeginRegistration_m2DE8503D485F3EE30CA468EF7CEF9C7B89764149 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_anchorTypeHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RegistrationScope_Dispose_m797DE92790B341F33666EE33697FB0ABBC11B43B (RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCRO3_m0DC5AC88297785D3711A3897139A0F1B97D07404_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FBXLB_m149B526F2052E5A6DC7147FBDD35642064CE4712_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F934g_mF612715E02E5186896789B867D5C67F5E0908A42_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FLcC2_mA161A8FCFD4D43E30BC52495B390F8ED6B40808D_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F8Pqq_mE1BF6163844A3D71C233F0F212F75CE0489E9F8D_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FDyGR_mC1C9563CFA9EDB464CDB72333D64C1DA68AE4EF6_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCghD_mF8C307040CB89AF6B1071F577EA2CE5E7907A106_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_Register_mC53C6AC7B9BCA65BB834D5DEBA1DC55B40108455 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_m54D6D9A78E8634846C9DB6445C0E0A0885E8A20E (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, int32_t ___0_count, const RuntimeMethod* method) ;
@@ -527,15 +567,17 @@ inline intptr_t MarshalledUnityObject_MarshalNotNull_TisParticleSystem_tB19986EE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF (RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_Injected_m2FDA9094E323EDFE3C1F5F2CE8DA7830E728556D (intptr_t ___0__unity_self, int32_t ___1_count, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_remove_onEmit_mB229FA9BA0C38B05F7E242A79006687286495BA5 (Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Component__ctor_m4319162A6E6B02301078C1233F6E7F4A3E735486 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateAutoCleanup__ctor_mE4B45A8781C4FB94628512840346ADF0CEE55ABA (DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_cleanup, Type_t* ___1_scopeType, int32_t ___2_cleanOn, String_t* ___3_ownerDescription, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateAutoCleanup__ctor_mB474BD27BE760BFCB12ECA971C91A5626570CCB1 (DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_cleanup, Type_t* ___1_scopeType, int32_t ___2_cleanOn, String_t* ___3_ownerDescription, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleThrowHelper_ThrowArgumentNullException_m7F2DC9C17105429BA3367C6956EA28B7DB7A4D58 (RuntimeObject* ___0_obj, String_t* ___1_parameterName, const RuntimeMethod* method) ;
 inline intptr_t MarshalledUnityObject_MarshalNotNull_TisParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_mBF0A0CC5803B25DB62C394082A5813F4D14910FC_inline (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4* ___0_obj, const RuntimeMethod* method)
 {
 	return ((  intptr_t (*) (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4*, const RuntimeMethod*))MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline)(___0_obj, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_Injected_m6DADBA008313172FAE4E6150C67ADA770858C483 (intptr_t ___0__unity_self, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___1_meshes, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Renderer__ctor_m8B4EE9696B155A1B0A2CF13EBFC363CE175B9271 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, const RuntimeMethod* method) ;
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -549,10 +591,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_Inje
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 94295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m7FF5B4E3620EF8A22C32F8DF43762DCC61F7E1A9 (EmbeddedAttribute_t7C8E6BF2A9A8971620CB656B836C1F118BE1A2BB* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		return;
 	}
 }
@@ -564,10 +608,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m7FF5B4E3620EF8A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 94296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m78F1D9F933EB9DA67BD8C2EB8F4D924BBF2974A5 (RefSafetyRulesAttribute_tF7472D2886B69C3059066E39F5997078CFB5AC7B* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		int32_t L_0 = ___0_p;
 		__this->___Version = L_0;
 		return;
@@ -581,6 +627,254 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m78F1D9F93
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 94297
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __UnityModuleInitialization_Initialize_mA11633A1A3CE9145D04FD14AA5F0E3A98E67570D (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:8>
+		UnityEngine__ParticleSystemModule__SFR_RegisterLifecycleMethod_m02547DB394BCECF27D72D7DE086F3FFB5BEF8390(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:9>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 94298
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:8>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1*)il2cpp_codegen_object_new(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var);
+		ParticleSystem__ctor_mABC4A409D6EC077A89AD3AEF259CE48D32EC47EF(L_0, NULL);
+		return (RuntimeObject*)L_0;
+	}
+}
+// Method Definition Index: 94299
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCRO3_m0DC5AC88297785D3711A3897139A0F1B97D07404 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:12>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)198), NULL);
+		return;
+	}
+}
+// Method Definition Index: 94300
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FBXLB_m149B526F2052E5A6DC7147FBDD35642064CE4712 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94301
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F934g_mF612715E02E5186896789B867D5C67F5E0908A42 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral846335FE528DF7861808C74B06DABBB27998FD31);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:20>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (MinMaxCurveBlittable_tF89B91FEF1792FA68E86E6B029D083A449A61755_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterType_mD8FA5B941A87D801C30D66C459E6E353197D3A90(L_0, _stringLiteral846335FE528DF7861808C74B06DABBB27998FD31, 0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94302
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FLcC2_mA161A8FCFD4D43E30BC52495B390F8ED6B40808D (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94303
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F8Pqq_mE1BF6163844A3D71C233F0F212F75CE0489E9F8D (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral71B91A72A6DC7E5A0B7BE52A3827177AAB0D7D0B);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:28>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (MinMaxGradientBlittable_tC20D336579526EF9AF2B98BEAF091563621E898F_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterType_mD8FA5B941A87D801C30D66C459E6E353197D3A90(L_0, _stringLiteral71B91A72A6DC7E5A0B7BE52A3827177AAB0D7D0B, 0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94304
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__ParticleSystemModule__SFR_FDMQf_mF38350243B318581B8194842E92DD0358EC5597D (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return NULL;
+	}
+}
+// Method Definition Index: 94305
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FDyGR_mC1C9563CFA9EDB464CDB72333D64C1DA68AE4EF6 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94306
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:38>
+		ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4* L_0 = (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4*)il2cpp_codegen_object_new(ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_il2cpp_TypeInfo_var);
+		ParticleSystemRenderer__ctor_m84AFB052ED69FD7045CC1732C3232C22D9AC6170(L_0, NULL);
+		return (RuntimeObject*)L_0;
+	}
+}
+// Method Definition Index: 94307
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCghD_mF8C307040CB89AF6B1071F577EA2CE5E7907A106 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:42>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)199), NULL);
+		return;
+	}
+}
+// Method Definition Index: 94308
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_Register_mC53C6AC7B9BCA65BB834D5DEBA1DC55B40108455 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:48>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (UnityEngine__ParticleSystemModule__SFR_tD86E416CD70A82167E8FF69EFA080C25C2717E0C_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RegistrationScope_t981D8C543D9D76DD3BF225CBB87F14EE2BDBDC95 L_1;
+		L_1 = TypeManagerV2_BeginRegistration_m2DE8503D485F3EE30CA468EF7CEF9C7B89764149(L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_003a:
+			{
+				RegistrationScope_Dispose_m797DE92790B341F33666EE33697FB0ABBC11B43B((&V_0), NULL);
+				return;
+			}
+		});
+		try
+		{
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:49>
+			UnityEngine__ParticleSystemModule__SFR_FCRO3_m0DC5AC88297785D3711A3897139A0F1B97D07404_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:50>
+			UnityEngine__ParticleSystemModule__SFR_FBXLB_m149B526F2052E5A6DC7147FBDD35642064CE4712_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:51>
+			UnityEngine__ParticleSystemModule__SFR_F934g_mF612715E02E5186896789B867D5C67F5E0908A42_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:52>
+			UnityEngine__ParticleSystemModule__SFR_FLcC2_mA161A8FCFD4D43E30BC52495B390F8ED6B40808D_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:53>
+			UnityEngine__ParticleSystemModule__SFR_F8Pqq_mE1BF6163844A3D71C233F0F212F75CE0489E9F8D_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:54>
+			UnityEngine__ParticleSystemModule__SFR_FDyGR_mC1C9563CFA9EDB464CDB72333D64C1DA68AE4EF6_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:55>
+			UnityEngine__ParticleSystemModule__SFR_FCghD_mF8C307040CB89AF6B1071F577EA2CE5E7907A106_inline(NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:56>
+			goto IL_0048;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0048:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:56>
+		return;
+	}
+}
+// Method Definition Index: 94309
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_RegisterLifecycleMethod_m02547DB394BCECF27D72D7DE086F3FFB5BEF8390 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:61>
+		UnityEngine__ParticleSystemModule__SFR_Register_mC53C6AC7B9BCA65BB834D5DEBA1DC55B40108455(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:62>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 94310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_add_onEmit_mCCF090A84D1D58018DB2F01ACA70DB724BBD321A (Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -591,6 +885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_add_onEmit_mCCF090A84D1D5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit);
+	//<source_info:<no-source>:1>
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_0 = NULL;
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_1 = NULL;
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_2 = NULL;
@@ -607,7 +902,7 @@ IL_0006:
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_2 = V_1;
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_3 = ___0_value;
 		Delegate_t* L_4;
-		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
 		V_2 = ((Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF*)Castclass((RuntimeObject*)L_4, Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF_il2cpp_TypeInfo_var));
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_5 = V_2;
@@ -626,6 +921,7 @@ IL_0006:
 		return;
 	}
 }
+// Method Definition Index: 94311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_remove_onEmit_mB229FA9BA0C38B05F7E242A79006687286495BA5 (Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -636,6 +932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_remove_onEmit_mB229FA9BA0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit);
+	//<source_info:<no-source>:1>
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_0 = NULL;
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_1 = NULL;
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* V_2 = NULL;
@@ -652,7 +949,7 @@ IL_0006:
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_2 = V_1;
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_3 = ___0_value;
 		Delegate_t* L_4;
-		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3((Delegate_t*)L_2, (Delegate_t*)L_3, NULL);
 		V_2 = ((Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF*)Castclass((RuntimeObject*)L_4, Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF_il2cpp_TypeInfo_var));
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_5 = V_2;
@@ -671,6 +968,7 @@ IL_0006:
 		return;
 	}
 }
+// Method Definition Index: 94312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_m3E9E6359087607E84E0D4D35844D80D9452AD72D (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -685,8 +983,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_m3E9E6359087607E84E0
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* G_B2_0 = NULL;
 	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ParticleSystem/ScriptBindings/ParticleSystem.bindings.cs:1428>
 		int32_t L_0 = ___0_count;
 		ParticleSystem_Emit_Internal_m54D6D9A78E8634846C9DB6445C0E0A0885E8A20E(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ParticleSystem/ScriptBindings/ParticleSystem.bindings.cs:1429>
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_1 = ((ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields*)il2cpp_codegen_static_fields_for(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var))->___onEmit;
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_2 = L_1;
@@ -708,9 +1008,11 @@ IL_0011:
 		int32_t L_4 = ___0_count;
 		NullCheck(G_B2_0);
 		Action_4_Invoke_mD731E4C7CA8DBAD232FEB09239B9D875A0070D67_inline(G_B2_0, __this, L_3, L_4, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ParticleSystem/ScriptBindings/ParticleSystem.bindings.cs:1430>
 		return;
 	}
 }
+// Method Definition Index: 94313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_m54D6D9A78E8634846C9DB6445C0E0A0885E8A20E (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -720,6 +1022,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_m54D6D9A78E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit);
+	//<source_info:<no-source>:1>
 	intptr_t G_B2_0;
 	memset((&G_B2_0), 0, sizeof(G_B2_0));
 	intptr_t G_B1_0;
@@ -736,7 +1039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_m54D6D9A78E
 		G_B1_0 = L_1;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B2_0 = G_B1_0;
 	}
 
@@ -748,6 +1051,7 @@ IL_000f:
 		return;
 	}
 }
+// Method Definition Index: 94314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mABB866DFC7CB7A904B161D9B45F472B645CFF9AC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -761,6 +1065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem___AutoStaticsCleanup_Unit
 	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:39>
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_0 = ((ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields*)il2cpp_codegen_static_fields_for(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var))->___onEmit;
 		if (!L_0)
@@ -769,11 +1074,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem___AutoStaticsCleanup_Unit
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:41>
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* L_1 = ((ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields*)il2cpp_codegen_static_fields_for(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var))->___onEmit;
-		NullCheck(L_1);
+		NullCheck((Delegate_t*)L_1);
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_2;
-		L_2 = VirtualFuncInvoker0< DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* >::Invoke(10, L_1);
+		L_2 = VirtualFuncInvoker0< DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* >::Invoke(9, (Delegate_t*)L_1);
 		V_0 = L_2;
 		V_1 = 0;
 		goto IL_0027;
@@ -781,11 +1087,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem___AutoStaticsCleanup_Unit
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:41>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Delegate_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:43>
 		CHECKED_LOCAL_INIT(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticInit,(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ParticleSystem_remove_onEmit_mB229FA9BA0C38B05F7E242A79006687286495BA5(((Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF*)Castclass((RuntimeObject*)L_6, Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_7 = V_1;
@@ -794,6 +1102,7 @@ IL_0016:
 
 IL_0027:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:41>
 		int32_t L_8 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_9 = V_0;
 		NullCheck(L_9);
@@ -806,16 +1115,27 @@ IL_0027:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:46>
 		return;
 	}
 }
+// Method Definition Index: 94315
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem__ctor_mABC4A409D6EC077A89AD3AEF259CE48D32EC47EF (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Component__ctor_m4319162A6E6B02301078C1233F6E7F4A3E735486((Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*)__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem__cctor_m621446C630A0558BA2F9D4992C9E306BFEC92A85 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticleSystem___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mABB866DFC7CB7A904B161D9B45F472B645CFF9AC_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral78740424AA4FE40696B416F3EE321D6E79C3EAEE);
@@ -823,21 +1143,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem__cctor_m621446C630A0558BA
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.ParticleSystem.autocleanup.generated.cs:48>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, NULL, (intptr_t)((void*)ParticleSystem___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mABB866DFC7CB7A904B161D9B45F472B645CFF9AC_RuntimeMethod_var), NULL);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_2;
 		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
-		DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0* L_3 = (DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0*)il2cpp_codegen_object_new(DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0_il2cpp_TypeInfo_var);
-		DelegateAutoCleanup__ctor_mE4B45A8781C4FB94628512840346ADF0CEE55ABA(L_3, L_0, L_2, 2, _stringLiteral78740424AA4FE40696B416F3EE321D6E79C3EAEE, NULL);
+		DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* L_3 = (DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68*)il2cpp_codegen_object_new(DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68_il2cpp_TypeInfo_var);
+		DelegateAutoCleanup__ctor_mB474BD27BE760BFCB12ECA971C91A5626570CCB1(L_3, L_0, L_2, 2, _stringLiteral78740424AA4FE40696B416F3EE321D6E79C3EAEE, NULL);
 		((ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields*)il2cpp_codegen_static_fields_for(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var))->_____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields*)il2cpp_codegen_static_fields_for(ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_il2cpp_TypeInfo_var))->_____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting), (void*)L_3);
 		return;
 	}
 }
+// Method Definition Index: 94317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Emit_Internal_Injected_m2FDA9094E323EDFE3C1F5F2CE8DA7830E728556D (intptr_t ___0__unity_self, int32_t ___1_count, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*ParticleSystem_Emit_Internal_Injected_m2FDA9094E323EDFE3C1F5F2CE8DA7830E728556D_ftn) (intptr_t, int32_t);
 	static ParticleSystem_Emit_Internal_Injected_m2FDA9094E323EDFE3C1F5F2CE8DA7830E728556D_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1016,6 +1339,7 @@ IL2CPP_EXTERN_C void EmitParams_tE76279CE754C7B0A4ECDA7E294587AACB039FBA0_marsha
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 94318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_m3CA9AA8947C7F0468F6C0B7F1344D747EA43D440 (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4* __this, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___0_meshes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1024,6 +1348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_m3CA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEC5621377AD9B4098EC3FB34AF35BAA9E6C07B64);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	intptr_t G_B4_0;
 	memset((&G_B4_0), 0, sizeof(G_B4_0));
 	intptr_t G_B3_0;
@@ -1053,7 +1378,7 @@ IL_000e:
 		G_B3_0 = L_3;
 	}
 	{
-		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF((RuntimeObject*)__this, NULL);
 		G_B4_0 = G_B3_0;
 	}
 
@@ -1065,8 +1390,19 @@ IL_001e:
 		return L_5;
 	}
 }
+// Method Definition Index: 94319
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemRenderer__ctor_m84AFB052ED69FD7045CC1732C3232C22D9AC6170 (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Renderer__ctor_m8B4EE9696B155A1B0A2CF13EBFC363CE175B9271((Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF*)__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_Injected_m6DADBA008313172FAE4E6150C67ADA770858C483 (intptr_t ___0__unity_self, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___1_meshes, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef int32_t (*ParticleSystemRenderer_GetMeshes_Injected_m6DADBA008313172FAE4E6150C67ADA770858C483_ftn) (intptr_t, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689*);
 	static ParticleSystemRenderer_GetMeshes_Injected_m6DADBA008313172FAE4E6150C67ADA770858C483_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -1077,14 +1413,124 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticleSystemRenderer_GetMeshes_Inje
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 94299
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCRO3_m0DC5AC88297785D3711A3897139A0F1B97D07404_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:12>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__ParticleSystemModule__SFR_FDxrw_m24121F3AEA1BAE870A936FD1CBCF644C34E603BD_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)198), NULL);
+		return;
+	}
+}
+// Method Definition Index: 94300
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FBXLB_m149B526F2052E5A6DC7147FBDD35642064CE4712_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94301
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F934g_mF612715E02E5186896789B867D5C67F5E0908A42_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral846335FE528DF7861808C74B06DABBB27998FD31);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:20>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (MinMaxCurveBlittable_tF89B91FEF1792FA68E86E6B029D083A449A61755_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterType_mD8FA5B941A87D801C30D66C459E6E353197D3A90(L_0, _stringLiteral846335FE528DF7861808C74B06DABBB27998FD31, 0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94302
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FLcC2_mA161A8FCFD4D43E30BC52495B390F8ED6B40808D_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94303
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_F8Pqq_mE1BF6163844A3D71C233F0F212F75CE0489E9F8D_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral71B91A72A6DC7E5A0B7BE52A3827177AAB0D7D0B);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:28>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (MinMaxGradientBlittable_tC20D336579526EF9AF2B98BEAF091563621E898F_0_0_0_var) };
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterType_mD8FA5B941A87D801C30D66C459E6E353197D3A90(L_0, _stringLiteral71B91A72A6DC7E5A0B7BE52A3827177AAB0D7D0B, 0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 94305
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FDyGR_mC1C9563CFA9EDB464CDB72333D64C1DA68AE4EF6_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 94307
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityEngine__ParticleSystemModule__SFR_FCghD_mF8C307040CB89AF6B1071F577EA2CE5E7907A106_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit);
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.Serialization.SerializationFactoryCodeGenerator/__UnityEngine__ParticleSystemModule__SFR.generated.cs:42>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ParticleSystemRenderer_t576C271A363A738A6C576D4C6AEFB3B5B23E46C4_0_0_0_var) };
+		intptr_t L_1;
+		L_1 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(((void*)UnityEngine__ParticleSystemModule__SFR_FEcqI_m51A66D7E33DC1DBF072B69D84E75441F70B65B4E_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_StaticInit,(TypeManagerV2_t02EBA42824096FC60F2991B4198276D8E9C45A32_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		TypeManagerV2_RegisterFactory_m4927515EAEFE21A16591BE1239BC3EEF9E265E10(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_1, ((int32_t)199), NULL);
+		return;
+	}
+}
+// Method Definition Index: 882
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m777D49552CA89D6B58E50E97AD0C1BFF4F8C0B59_gshared_inline (Action_4_tA7077251D001BE8C19EBE0353750515765019B8F* __this, Il2CppSharedGenericObject* ___0_arg1, EmitParams_tE76279CE754C7B0A4ECDA7E294587AACB039FBA0 ___1_arg2, int32_t ___2_arg3, bool ___3_arg4, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, EmitParams_tE76279CE754C7B0A4ECDA7E294587AACB039FBA0, int32_t, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 51539
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1121>
 		Il2CppSharedGenericObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = ((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0)->___m_CachedPtr;

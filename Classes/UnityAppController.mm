@@ -38,6 +38,15 @@
 @end
 #endif
 
+// Implemented in Unity/FullScreenVideoPlayer.mm, which declares these again alongside the class
+// itself. Kept out of a header so the playback class is not published to plugins as API; keep the two
+// declarations in step.
+@interface AVKitVideoPlayback : NSObject
++ (void)saveCurrentPlaybackState;
++ (void)restoreCurrentPlaybackState;
++ (BOOL)consumeDeferredEngineResume;
+@end
+
 // we assume that app delegate is never changed and we can cache it, instead of re-query UIApplication every time
 UnityAppController* _UnityAppController = nil;
 UnityAppController* GetAppController()
@@ -478,16 +487,20 @@ extern "C" void UnityCleanupTrampoline()
     [UnityRenderingView InitializeForAPI: self.renderingAPI];
     _unityView = [self createUnityView];
 
-    if ([_unityView.layer isKindOfClass: [CAMetalLayer class]])
-        UnityActivateMainDisplaySwapchain((__bridge void*)_unityView.layer);
-
     // connect main display with window and unity view
     _mainDisplay = [DisplayManager Instance].mainDisplay;
     [_mainDisplay createWithWindow: _window andView: _unityView];
+    
+    // Pre-cache device DPI
+    UnityDeviceDPI();
 
-    // create UI hierarchy, and proceed with unity graphics init
+    // create UI hierarchy
     [self createUI];
     [self preStartUnity];
+
+    // register unity view as main swapchain (it is now ready for rendering)
+    if ([_unityView.layer isKindOfClass: [CAMetalLayer class]])
+        UnityActivateMainDisplaySwapchain((__bridge void*)_unityView.layer);
 
     // if you wont use keyboard you may comment it out at save some memory
     [KeyboardDelegate Initialize];
@@ -556,13 +569,14 @@ extern "C" void UnityCleanupTrampoline()
     if (self.engineLoadState >= kUnityEngineLoadStateAppReady)
     {
         // Pause/unpause is handled by repaint if CompositorLayer is in use
-        if (self.usingCompositorLayer == NO && UnityIsPaused() && _unityExplicitlyPaused == NO)
+        if (UnityIsFullScreenPlaying())
+            [AVKitVideoPlayback restoreCurrentPlaybackState];
+        else if (self.usingCompositorLayer == NO && UnityIsPaused() && _unityExplicitlyPaused == NO)
             UnitySetPlayerPause(kUnityPauseModeResume, kPauseFlagSetEngineRunState|kPauseFlagSchedulePauseMessage);
-        if (_unityExplicitlyPaused)
-        {
-            if (UnityIsFullScreenPlaying())
-                TryResumeFullScreenVideo();
-        }
+
+        // A movie that ended while we were inactive left its engine resume to us.
+        if ([AVKitVideoPlayback consumeDeferredEngineResume] && UnityIsPaused())
+            UnitySetPlayerPause(kUnityPauseModeResume, kPauseFlagSetEngineRunState|kPauseFlagSchedulePauseMessage);
         // need to do this with delay because FMOD restarts audio in AVAudioSessionInterruptionNotification handler
         [self performSelector: @selector(updateUnityAudioOutput) withObject: nil afterDelay: 0.1];
 
@@ -670,6 +684,9 @@ options:(UISceneConnectionOptions *)options
         // signal unity that the frame rendering have ended
         // as we will not get the callback from the display link current frame
         UnityDisplayLinkCallback(0);
+
+        if (UnityIsFullScreenPlaying())
+            [AVKitVideoPlayback saveCurrentPlaybackState];
 
         _unityExplicitlyPaused = UnityIsPaused();
         // Pause/unpause is handled by repaint if CompositorLayer is in use

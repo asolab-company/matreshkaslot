@@ -374,13 +374,15 @@ bool UnityDeviceIsStylusTouchSupported()
     }
 }
 
-float UnityDeviceDPI()
+// Pure DPI lookup, separated from the cache + screen query in UnityDeviceDPI() so the table
+// (and the unknown-iPhone screen-scale fallback) can be unit-tested. For deviceiPhoneUnknown,
+// pass the live screen scale; pass 0 when it is unavailable to fall back to a constant.
+float UnityDPIForDeviceGeneration(DeviceGeneration device, float nativeScale)
 {
-    static float _DeviceDPI = -1.0f;
+    float _DeviceDPI = -1.0f;
 
-    if (_DeviceDPI < 0.0f)
     {
-        switch (UnityDeviceGeneration())
+        switch (device)
         {
             // iPhone
             case deviceiPhone3GS:
@@ -488,9 +490,12 @@ float UnityDeviceDPI()
             case deviceiPodTouch7Gen:
                 _DeviceDPI = 326.0f; break;
 
-            // unknown (new) devices
+            // unknown (new) devices: derive DPI from the live screen scale instead of a stale
+            // constant. An unrecognized (e.g. newer) iPhone would otherwise report 326 DPI -
+            // ~30% low on modern hardware, which is 460. iPhone point density is 163 DPI at 1x,
+            // so a 3x device gives ~489. Fall back to 326 if the native scale is unavailable.
             case deviceiPhoneUnknown:
-                _DeviceDPI = 326.0f; break;
+                _DeviceDPI = nativeScale > 0.0f ? nativeScale * 163.0f : 326.0f; break;
             case deviceiPadUnknown:
             case deviceiPadPro6Gen:
             case deviceiPadPro11Inch4Gen:
@@ -513,6 +518,17 @@ float UnityDeviceDPI()
         if (_DeviceDPI < 0.0f)
             _DeviceDPI = 0.0f;
     }
+
+    return _DeviceDPI;
+}
+
+float UnityDeviceDPI()
+{
+    // Computed once and cached
+    static float _DeviceDPI = -1.0f;
+
+    if (_DeviceDPI < 0.0f)
+        _DeviceDPI = UnityDPIForDeviceGeneration(UnityDeviceGeneration(), UnityMainScreenNativeScale());
 
     return _DeviceDPI;
 }

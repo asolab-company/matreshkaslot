@@ -5,6 +5,9 @@
 #ifdef __OBJC__
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+#else
+typedef struct objc_object UIViewController;
+typedef struct objc_object UIView;
 #endif
 
 #include <stdbool.h>
@@ -265,10 +268,9 @@ void UnityLowMemory(void);
 void UnityCleanup(void);
 void UnityCleanupTrampoline(void);
 void UnitySendMessage(const char* obj, const char* method, const char* arg);
-#ifdef __OBJC__
+
 UIViewController* UnityGetGLViewController();
 UIView* UnityGetGLView();
-#endif
 
 // file system
 const char* UnityDataBundleDir(void);
@@ -313,6 +315,9 @@ float UnityCalculateScalingFactorFromTargetDPI(UIScreen* screen);
 bool  UnityResolutionScalingFixedDPIFactorChanged(void);
 #endif
 
+// raw main-screen native pixel scale (no target-DPI scaling); 0 if unavailable. used by UnityDeviceDPI()
+float UnityMainScreenNativeScale(void);
+
 // DeviceSettings.mm / DeviceSettings.swift
 const char* UnityDeviceUniqueIdentifier(void);
 const char* UnityAdIdentifier(void);
@@ -328,6 +333,7 @@ const char* UnityDeviceModel(void);
 DeviceGeneration UnityDeviceGeneration(void);
 DeviceGeneration UnityParseDeviceGeneration(const char*);
 float UnityDeviceDPI(void);
+float UnityDPIForDeviceGeneration(DeviceGeneration device, float nativeScale); // pure lookup behind UnityDeviceDPI; exposed for tests
 const char* UnitySystemLanguage(void);
 bool UnityDeviceSupportsUpsideDown(void);
 unsigned UnityDeviceSupportedOrientations(void);
@@ -357,9 +363,7 @@ bool UnityKeyboard_CanGetSelection(void);
 void UnityKeyboard_GetSelection(int* location, int* range);
 bool UnityKeyboard_CanSetSelection(void);
 void UnityKeyboard_SetSelection(int location, int range);
-#ifdef __cplusplus
-void UnityKeyboard_GetRect(float& x, float& y, float& w, float& h);
-#endif
+void UnityKeyboard_GetRect(float* x, float* y, float* w, float* h);
 #ifdef __OBJC__
 NSString* UnityKeyboard_GetText(void);
 #endif
@@ -425,7 +429,7 @@ void UnityKeyboard_LayoutChanged(NSString* layout);
 
 typedef bool (*UnityLogEntryHandler)(Unity_LogType logType, const char* log, size_t logLength);
 void UnitySetLogEntryHandler(UnityLogEntryHandler newHandler);
-
+void UnityTrampolineLog(int type, const char* message);
 
 // native plugins
 struct IUnityInterfaces;
@@ -449,6 +453,67 @@ void UnityRegisterAudioPlugin(UnityPluginGetAudioEffectDefinitionsFunc getAudioE
 #if PLATFORM_SUPPORTS_AUDIO_SPATIAL_EXPERIENCE
 void UnitySetAudioSpatialExperience(int spatialAudioExperience);
 #endif
+
+void UnityUpdateDisplayListCache(void** screens, int screenCount);
+void UnityInvalidateDisplayDataCache(void* screen);
+int UnityReportResizeView(unsigned w, unsigned h, unsigned /*ScreenOrientation*/ contentOrientation);   // returns ScreenOrientation
+int UnityGetUseCustomAppBackgroundBehavior(void);
+
+// sensors
+void UnityEnableStylusTouch(bool value);
+int UnityGetAccelerometerFrequency(void);
+
+// Apple TV Remote
+int UnityGetAppleTVRemoteAllowExitToMenu(void);
+void UnitySetAppleTVRemoteAllowExitToMenu(int val);
+int UnityGetAppleTVRemoteAllowRotation(void);
+void UnitySetAppleTVRemoteAllowRotation(int val);
+int UnityGetAppleTVRemoteReportAbsoluteDpadValues(void);
+void UnitySetAppleTVRemoteReportAbsoluteDpadValues(int val);
+int UnityGetAppleTVRemoteTouchesEnabled(void);
+void UnitySetAppleTVRemoteTouchesEnabled(int val);
+
+void UnityInstallPostCrashCallback(void);
+void UnityCleanupPostCrashCallBack(void);
+
+int UnityShouldRunInBackground(void);
+void UnitySendEmbeddedLaunchEvent(int launchType); // Tracks events when application is launched from native host app (Unity as a Library)
+
+void UnityPlayFullScreenVideo(const char* path, const float* color, unsigned control, unsigned scaling);
+int UnityIsFullScreenPlaying(void);
+
+bool UnityRequestStoreReview(void);
+
+// On Demand Resources, implemented in trampoline.
+struct OnDemandResourcesRequestData;
+typedef void (*OnDemandResourcesRequestCompleteHandler)(void* handlerData, const char* error);
+
+void UnityOnDemandResourcesRelease(struct OnDemandResourcesRequestData* data);
+float UnityOnDemandResourcesGetProgress(struct OnDemandResourcesRequestData* data);
+float UnityOnDemandResourcesGetLoadingPriority(struct OnDemandResourcesRequestData* data);
+void UnityOnDemandResourcesSetLoadingPriority(struct OnDemandResourcesRequestData* data, float priority);
+#ifdef __OBJC__
+struct OnDemandResourcesRequestData* UnityOnDemandResourcesCreateRequest(NSSet* tags, OnDemandResourcesRequestCompleteHandler handler, void* handlerData);
+NSString* UnityOnDemandResourcesGetResourcePath(struct OnDemandResourcesRequestData* data, const char* resource);
+#endif
+
+// AVCapture, implemented in trampoline
+int UnityGetAVCapturePermission(int captureType);
+void UnityRequestAVCapturePermission(int captureType, void* userData);
+void UnityReportAVCapturePermission(void* userData);
+
+// CameraCapture, implemented in trampoline
+void UnityEnumVideoCaptureDevices(void* udata, void(*callback)(void* udata, const char* name, int frontFacing, int autoFocusPointSupported, int kind, const int* resolutions, int resCount));
+void* UnityInitCameraCapture(int device, int w, int h, int fps, int isDepth, void* udata);
+void UnityStartCameraCapture(void* capture);
+void UnityPauseCameraCapture(void* capture);
+void UnityStopCameraCapture(void* capture);
+void UnityCameraCaptureExtents(void* capture, int* w, int* h);
+void UnityCameraCaptureReadToMemory(void* capture, void* dst, int w, int h);
+int UnityCameraCaptureVideoRotationDeg(void* capture);
+int UnityCameraCaptureVerticallyMirrored(void* capture);
+int UnityCameraCaptureSetAutoFocusPoint(void* capture, float x, float y);
+void UnityDidCaptureVideoFrame(intptr_t tex, void* udata);
 
 
 #ifdef __cplusplus

@@ -16,6 +16,7 @@ extern void NativeInputSystem_get_onDeviceDiscovered_mD55A996A1107331B95C4D9409B
 extern void NativeInputSystem_set_onDeviceDiscovered_m8DEE711BB866D1C923DA537B7DE62BF03094D855 (void);
 extern void NativeInputSystem_Clear_m21EAE98C3BDA1269AB27AE9DD3474F83B38CA724 (void);
 extern void NativeInputSystem_NotifyDeviceDiscovered_m861CCAFB4DD314DB3DC58FBD0398800CF9272C03 (void);
+extern void NativeInputSystem_ShouldRunUpdate_mD61872671A1E1BBA875E834F279F24864B62AF9D (void);
 extern void NativeInputSystem_NotifyBeforeUpdate_mDAB0E67B7769AB089D5BD4966DBA90139D29B3C1 (void);
 extern void NativeInputSystem_ProcessInputUpdate_mCA6744E5BB12FA2D14583F76127672A620E775AA (void);
 extern void NativeInputSystem_DoSendMouseEvents_m1D11FB9DBBB4E2CD0C22F18B8A2F439E1F2E40EB (void);
@@ -36,7 +37,7 @@ extern void NativeInputSystem___AutoStaticsCleanup_Unity_Scripting_LifecycleMana
 extern void NativeInputSystem_UnityEngineInternal_Input_NativeInputSystem_Clear_RegisterLifecycleMethod_m5367DA948D8330C725330EECE49A69A3BB106918 (void);
 extern void NativeInputSystem__cctor_mADBD6616441651B2AFE2AD8AF64D63DF0BA66693 (void);
 extern void InputFocusEvent_get_hasApplicationFocus_m344427AED1ACE991F16CAAF780C84ED664A73E78 (void);
-static Il2CppMethodPointer s_methodPointers[29] = 
+static Il2CppMethodPointer s_methodPointers[30] = 
 {
 	EmbeddedAttribute__ctor_m21A058F23627F8E6DB17BCE0D170B7F70952FE43,
 	RefSafetyRulesAttribute__ctor_mF529A1A065F46DCF6EBE5DEC64C5961D5234FE90,
@@ -47,6 +48,7 @@ static Il2CppMethodPointer s_methodPointers[29] =
 	NativeInputSystem_set_onDeviceDiscovered_m8DEE711BB866D1C923DA537B7DE62BF03094D855,
 	NativeInputSystem_Clear_m21EAE98C3BDA1269AB27AE9DD3474F83B38CA724,
 	NativeInputSystem_NotifyDeviceDiscovered_m861CCAFB4DD314DB3DC58FBD0398800CF9272C03,
+	NativeInputSystem_ShouldRunUpdate_mD61872671A1E1BBA875E834F279F24864B62AF9D,
 	NativeInputSystem_NotifyBeforeUpdate_mDAB0E67B7769AB089D5BD4966DBA90139D29B3C1,
 	NativeInputSystem_ProcessInputUpdate_mCA6744E5BB12FA2D14583F76127672A620E775AA,
 	NativeInputSystem_DoSendMouseEvents_m1D11FB9DBBB4E2CD0C22F18B8A2F439E1F2E40EB,
@@ -72,7 +74,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_InputModule_CodeGenModul
 const Il2CppCodeGenModule g_UnityEngine_InputModule_CodeGenModule = 
 {
 	"UnityEngine.InputModule.dll",
-	29,
+	30,
 	s_methodPointers,
 	0,
 	NULL,

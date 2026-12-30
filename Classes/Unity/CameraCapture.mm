@@ -5,8 +5,11 @@
 #include "CMVideoSampling.h"
 #include "CVTextureCache.h"
 
+#import <UnityRuntime/UnityInternalInterface.h>
+
+// ScreenOrientation still lives in a per-trampoline header; see the ScreenOrientation clash task
 #if UNITY_XCODE_PROJECT_TYPE_SWIFT
-#include "UnityCoreInterface.h"
+#import <UnityAPI/UnityOrientation.h>
 #endif
 
 #import <CoreVideo/CoreVideo.h>

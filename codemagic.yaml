@@ -5,6 +5,7 @@ workflows:
 
     environment:
       xcode: 26.4
+      cocoapods: default
       ios_signing:
         distribution_type: app_store
         bundle_identifier: com.matreshkaslot.app
@@ -25,6 +26,11 @@ workflows:
           test -n "$APP_STORE_CONNECT_ISSUER_ID" || (echo "ISSUER_ID empty" && exit 1)
           test -n "$APP_STORE_CONNECT_KEY_ID" || (echo "KEY_ID empty" && exit 1)
           test -n "$APP_STORE_CONNECT_PRIVATE_KEY" || (echo "PRIVATE_KEY empty" && exit 1)
+
+      - name: Install CocoaPods
+        script: |
+          set -e
+          pod install --repo-update
 
       - name: Fetch signing files
         script: |
@@ -58,7 +64,7 @@ workflows:
         script: |
           set -e
           xcode-project build-ipa \
-            --project "Unity-iPhone.xcodeproj" \
+            --workspace "Unity-iPhone.xcworkspace" \
             --scheme "Unity-iPhone" \
             --config Release
 

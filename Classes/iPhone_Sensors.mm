@@ -11,12 +11,15 @@
 #endif
 #import <GameController/GameController.h>
 
-#if !UNITY_XCODE_PROJECT_TYPE_SWIFT
-#include "OrientationSupport.h"
-#include "Unity/UnityInterface.h"
-#else
-#import <UnityAPI/UnityCoreInterface.h>
+#include <atomic>
+
 #import <UnityRuntime/UnityInternalInterface.h>
+
+#if UNITY_XCODE_PROJECT_TYPE_SWIFT
+#import <UnityAPI/UnityOrientation.h>
+#else
+#include "Unity/UnityInterface.h"
+#include "OrientationSupport.h"
 #endif
 
 #include "Vector3.h"
@@ -798,7 +801,8 @@ private:
     LocationServiceDelegate* delegate;
     CLLocationManager* locationManager;
 public:
-    LocationServiceStatus locationStatus;
+    // Atomic: written by the delegate callbacks on the main thread, read by consumers polling on other threads.
+    std::atomic<LocationServiceStatus> locationStatus;
     LocationServiceStatus headingStatus;
 
     float desiredAccuracy;
@@ -819,12 +823,14 @@ LocationServiceInfo::LocationServiceInfo()
 
 static LocationServiceInfo gLocationServiceStatus;
 
+// CLLocationManager is not thread-safe and delivers its delegate callbacks to the run loop of the thread that
+// created it, so every entry point reaching this must run on the main thread.
 CLLocationManager* LocationServiceInfo::GetLocationManager()
 {
     if (locationManager == nil)
     {
         locationManager = [[CLLocationManager alloc] init];
-        delegate = [LocationServiceDelegate alloc];
+        delegate = [[LocationServiceDelegate alloc] init];
 
         locationManager.delegate = delegate;
     }

@@ -72,7 +72,7 @@ Il2CppGenericParameter DeserializeGenericParameter(const Il2CppMetadataGenericPa
 Il2CppGenericContainer DeserializeGenericContainer(const Il2CppMetadataGenericContainerHandle ptr, const SerializedIndexSizes& sizes);
 Il2CppImageDefinition DeserializeImageDefinition(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppWindowsRuntimeTypeNamePair DeserializeWindowsRuntimeTypeNamePair(const char* ptr, const SerializedIndexSizes& sizes);
-Il2CppInlineArrayLength DeserializeInlineArrayLength(const char* ptr, const SerializedIndexSizes& sizes);
+Il2CppTypeIndexAndLength DeserializeTypeIndexAndLength(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppFieldRef DeserializeFieldRef(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppPropertyDefinition DeserializePropertyDefinition(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppMethodSpecOnGenericType DeserializeMethodSpecOnGenericType(const char* ptr, const SerializedIndexSizes& sizes);
@@ -80,3 +80,4 @@ Il2CppGenericMethodSpecOnType DeserializeGenericMethodSpecOnType(const char* ptr
 Il2CppMethodSpec DeserializeMethodSpec(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppGenericMethodFunctionsDefinitions DeserializeGenericMethodFunctionsDefinitions(const char* ptr, const SerializedIndexSizes& sizes);
 Il2CppGenericMethodFunctionsDefinitionsWithAdjustor DeserializeGenericMethodFunctionsDefinitionsWithAdjustor(const char* ptr, const SerializedIndexSizes& sizes);
+Il2CppGeneratedMethodTypeInfo DeserializeGeneratedMethodTypeInfo(const char* ptr, const SerializedIndexSizes& sizes);

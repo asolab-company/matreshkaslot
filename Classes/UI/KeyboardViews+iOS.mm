@@ -1,7 +1,5 @@
 #import "KeyboardViews+iOS.h"
-#if UNITY_XCODE_PROJECT_TYPE_SWIFT
 #import <UnityRuntime/UnityInternalInterface.h>
-#endif
 
 
 #if PLATFORM_IOS

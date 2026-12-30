@@ -46,8 +46,13 @@ namespace Reflection
             aname = (Il2CppMonoAssemblyName*)IL2CPP_MALLOC_ZERO(sizeof(Il2CppMonoAssemblyName));
             il2cpp::vm::AssemblyName::FillNativeAssemblyName(assembly->aname, aname, false);
 
-            il2cpp::vm::Reflection::SetMonoAssemblyName(assembly, aname);
-            return aname;
+            Il2CppMonoAssemblyName* cached = (Il2CppMonoAssemblyName*)il2cpp::vm::Reflection::SetMonoAssemblyName(assembly, aname);
+            if (cached != aname)
+            {
+                // Another thread cached a name for this assembly first. The strings were not copied, so only the struct needs freeing.
+                IL2CPP_FREE(aname);
+            }
+            return cached;
         }
     }
 

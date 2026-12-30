@@ -1,5 +1,18 @@
 #pragma once
 
+#include <stdbool.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+// only ever called from the trampoline RegisterFeatures files
+void UnityEnableGyroscope(bool value);
+
+#ifdef __cplusplus
+} // extern "C"
+#endif
+
 enum LocationServiceStatus
 {
     kLocationServiceStopped,

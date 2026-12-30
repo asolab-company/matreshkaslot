@@ -2,6 +2,7 @@
 #define UnityInternalGraphicsInterface_h
 
 #include <stdbool.h>
+#include <stdint.h>
 
 //
 // forward declarations
@@ -115,8 +116,31 @@ bool UnityIsFullscreen(void);
 void UnityGetRenderingResolution(unsigned* w, unsigned* h);
 void UnityGetSystemResolution(unsigned* w, unsigned* h);
 void UnityRequestRenderingResolution(unsigned w, unsigned h);
-bool UnityDeviceCanShowWideColor(void);
 
+bool UnityDeviceCanShowWideColor(void);
+int UnityGetWideColorRequested(void);
+int UnityIsWideColorSupported(void);
+
+int UnityGetSRGBRequested(void);
+int UnityGetHDRModeRequested(void);
+int UnityMetalFramebufferOnly(void);
+int UnityMetalMemorylessDepth(void);
+int UnityPreserveFramebufferAlpha(void);
+int UnityDisableDepthAndStencilBuffers(void);
+int UnityGetDesiredMSAASampleCount(int defaultSampleCount);
+
+unsigned UnityHDRSurfaceDepth(void);
+void UnitySetHDRMode(int hdrMode);
+void UnitySetEDRValues(float maxEDRValue, float currentEDRValue);
+
+// rendering setup and metal device, implemented in trampoline
+void UnityGfxInitedCallback(void);
+void UnityFramerateChangeCallback(int targetFPS);
+void UnitySelectRenderingAPI(void);
+MTLDeviceRef UnityGetMetalDevice(void);
+MTLCommandQueueRef UnityGetMetalCommandQueue(void);
+int UnityCommandQueueMaxCommandBufferCountMTL(void);
+void UnityDestroyUnityRenderSurfaces(void);
 
 // handling of unity "backbuffer"
 // internally we still pretend that backbuffer has depth, can have MSAA, or extents different from the window/view size

@@ -38,6 +38,20 @@ namespace baselib
                     return baselib::AcquireScoped(SynchronizationObject(),  func, maxSpinCount);
                 }
 
+                // Call Acquire only if condition is true, and return an object that calls
+                // Release on its destruction only if it acquired.
+                //
+                // Example usage:
+                //  {
+                //      auto scope = lock.AcquireScopedIf(sharedStateIsInUse);
+                //      enteredCriticalSection++;
+                //  }
+                COMPILER_WARN_UNUSED_RESULT
+                FORCE_INLINE ScopedRelease<T> AcquireScopedIf(const bool condition, const uint32_t maxSpinCount = 0)
+                {
+                    return baselib::AcquireScopedIf(SynchronizationObject(), condition, maxSpinCount);
+                }
+
                 // Call TryAcquire and return an object that calls Release on its destruction.
                 // The returned object will be flagged unsuccessful and not call Release if TryAcquire failed.
                 //

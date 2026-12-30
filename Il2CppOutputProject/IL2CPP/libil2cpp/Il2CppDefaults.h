@@ -35,8 +35,8 @@ typedef struct Il2CppDefaults
     Il2CppClass *multicastdelegate_class;
 #if !MONO_NET_BCL
     Il2CppClass *asyncresult_class;
-#endif
     Il2CppClass *manualresetevent_class;
+#endif
     Il2CppClass *typehandle_class;
     Il2CppClass *fieldhandle_class;
     Il2CppClass *methodhandle_class;
@@ -126,4 +126,8 @@ typedef struct Il2CppDefaults
     Il2CppClass *il2cpp_fully_shared_struct_type;
     const MethodInfo *thread_sleep_internal_method;
     const MethodInfo *runtime_type_get_type_method;
+#if MONO_NET_BCL
+    Il2CppClass *idynamic_interface_castable;
+    Il2CppClass *thread_wait_info_class;
+#endif
 } Il2CppDefaults;

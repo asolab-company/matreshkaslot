@@ -94,6 +94,10 @@ namespace vm
         static void ReleaseMetadataLocks();
         static void Clear();
 
+        // Walks every method that currently has a MethodInfo — definitions then generic
+        // instantiations — invoking callback for each (e.g. code-coverage reset).
+        static void WalkAllMethods(MethodWalkCallback callback, void* context);
+
         static void ExecuteEagerStaticClassConstructors();
         static void ExecuteModuleInitializers();
         static void InitAlwaysInitMetadataUsages();
@@ -156,7 +160,8 @@ namespace vm
         static const uint8_t* GetFieldDefaultValue(const FieldInfo* field, const Il2CppType** type);
         static const uint8_t* GetParameterDefaultValue(const MethodInfo* method, int32_t parameterPosition, const Il2CppType** type, bool* isExplicitlySetNullDefaultValue);
         static int GetFieldMarshaledSizeForField(const FieldInfo* field);
-        static int32_t GetInlineArrayLengthForType(const Il2CppType* field);
+        static int32_t GetInlineArrayLengthForType(const Il2CppType* type);
+        static int32_t GetExplicitSizeForType(const Il2CppType* type);
         static const MethodInfo* GetMethodInfoFromMethodHandle(Il2CppMetadataMethodDefinitionHandle handle);
 
         // returns the compiler computed field offset for type definition fields
@@ -191,6 +196,7 @@ namespace vm
         static Il2CppMetadataPropertyInfo GetPropertyInfo(const Il2CppClass* klass, TypePropertyIndex index);
         static Il2CppMetadataEventInfo GetEventInfo(const Il2CppClass* klass, TypeEventIndex index);
         static uint32_t GetReturnParameterToken(Il2CppMetadataMethodDefinitionHandle handle);
+        static uint32_t GetParameterToken(const Il2CppClass* klass, Il2CppMetadataMethodDefinitionHandle handle, MethodParameterIndex paramIndex);
 
         static void MakeGenericArgType(Il2CppMetadataGenericContainerHandle containerHandle, Il2CppMetadataGenericParameterHandle paramHandle, Il2CppType* arg);
         static uint16_t GetGenericContainerCount(Il2CppMetadataGenericContainerHandle handle);

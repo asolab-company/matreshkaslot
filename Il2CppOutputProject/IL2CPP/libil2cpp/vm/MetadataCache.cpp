@@ -342,6 +342,15 @@ void il2cpp::vm::MetadataCache::ReleaseMetadataLocks()
     g_MetadataLock.Release();
 }
 
+void il2cpp::vm::MetadataCache::WalkAllMethods(MethodWalkCallback callback, void* context)
+{
+    // Definition methods are walked under g_MetadataLock; generic instantiations under the generic
+    // method map's own lock. Each walker acquires and releases its own lock, so the two metadata
+    // locks are never held at the same time (no lock-order inversion).
+    GlobalMetadata::WalkInitializedMethods(callback, context);
+    metadata::GenericMethod::WalkAllGenericMethods(callback, context);
+}
+
 void il2cpp::vm::MetadataCache::Clear()
 {
     ClearGenericMethodTable();
@@ -1146,6 +1155,11 @@ int32_t il2cpp::vm::MetadataCache::GetInlineArrayLengthForType(const Il2CppType*
     return il2cpp::vm::GlobalMetadata::GetInlineArrayLengthForType(type);
 }
 
+int32_t il2cpp::vm::MetadataCache::GetExplicitSizeForType(const Il2CppType* type)
+{
+    return il2cpp::vm::GlobalMetadata::GetExplicitSizeForType(type);
+}
+
 int32_t il2cpp::vm::MetadataCache::GetFieldOffsetFromIndexLocked(const Il2CppClass* klass, int32_t fieldIndexInType, FieldInfo* field, const il2cpp::os::FastAutoLock& lock)
 {
     int32_t offset = il2cpp::vm::GlobalMetadata::GetFieldOffset(klass, fieldIndexInType, field);
@@ -1317,6 +1331,11 @@ Il2CppMetadataEventInfo il2cpp::vm::MetadataCache::GetEventInfo(const Il2CppClas
 uint32_t il2cpp::vm::MetadataCache::GetReturnParameterToken(Il2CppMetadataMethodDefinitionHandle handle)
 {
     return il2cpp::vm::GlobalMetadata::GetReturnParameterToken(handle);
+}
+
+uint32_t il2cpp::vm::MetadataCache::GetParameterToken(const Il2CppClass* klass, Il2CppMetadataMethodDefinitionHandle handle, MethodParameterIndex paramIndex)
+{
+    return il2cpp::vm::GlobalMetadata::GetParameterToken(klass, handle, paramIndex);
 }
 
 uint16_t il2cpp::vm::MetadataCache::GetGenericContainerCount(Il2CppMetadataGenericContainerHandle handle)

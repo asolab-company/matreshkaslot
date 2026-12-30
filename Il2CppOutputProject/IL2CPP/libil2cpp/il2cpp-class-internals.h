@@ -217,7 +217,17 @@ typedef struct MethodInfo
     uint8_t wrapper_type : 1; /* always zero (MONO_WRAPPER_NONE) needed for the debugger */
     uint8_t has_full_generic_sharing_signature : 1;
     uint8_t is_unmanaged_callers_only : 1;
+#if IL2CPP_CODE_COVERAGE
+    uint64_t* sequencePointHits;
+    const Il2CppSequencePoint* sequencePoints; // points at the method's first sequence point in its module's debugger metadata; the rest follow sequentially
+    int32_t sequencePointCount;
+#endif
 } MethodInfo;
+
+// Callback for the metadata method walkers (GlobalMetadata::WalkInitializedMethods,
+// GenericMethod::WalkAllGenericMethods, MetadataCache::WalkAllMethods). Defined here, beside
+// MethodInfo, so all three can share one type without their headers having to include one another.
+typedef void (*MethodWalkCallback)(const MethodInfo* method, void* context);
 
 // One entry per interface that an Il2CppClass implements, holding everything needed for
 // both interface dispatch and reflection/assignability. Array layout invariants:
@@ -246,12 +256,6 @@ static const int32_t kInvalidInterfaceOffset = -1;
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #endif
-
-typedef struct GenericParameterFlags
-{
-    uint32_t count;
-    uint16_t flags[IL2CPP_ZERO_LEN_ARRAY];
-} GenericParameterFlags;
 
 typedef struct Il2CppClass
 {
@@ -291,7 +295,10 @@ typedef struct Il2CppClass
     union
     {
         const Il2CppRGCTXData* rgctx_data;                // Initialized in Init for inflated generic classes
-        const GenericParameterFlags* genericParameterFlags; // Initialized in Init for generic type definitions
+        // Initialized for generic type definitions by GenericClass::CreateClass, before their first instance exists. A
+        // definition with a covariant or contravariant parameter stores one entry per generic parameter, holding only its
+        // IL2CPP_GENERIC_PARAMETER_ATTRIBUTE_VARIANCE_MASK bits; any other definition points at a shared sentinel that is never read.
+        const uint16_t* genericParameterVarianceFlags;
     };
 
     // used for fast parent checks
@@ -350,12 +357,13 @@ typedef struct Il2CppClass
     uint8_t size_init_pending : 1;
     uint8_t size_inited : 1;
     uint8_t has_finalize : 1;
-    uint8_t has_cctor : 1;
+    uint8_t has_idynamic_interface_castable : 1;
     uint8_t is_blittable : 1;
     uint8_t is_import_or_windows_runtime : 1;
     uint8_t is_vtable_initialized : 1;
     uint8_t is_byref_like : 1;
     uint8_t has_inline_array : 1;
+    uint8_t has_variant_generic_parameters : 1; // Set on generic instances whose generic type definition has a covariant or contravariant parameter
     VirtualInvokeData vtable[IL2CPP_ZERO_LEN_ARRAY];
 } Il2CppClass;
 

@@ -102,7 +102,20 @@
     const float  scale = self.contentScaleFactor;
     const CGSize systemRenderSize = CGSizeMake(::roundf(size.width * scale), ::roundf(size.height * scale));
 
-    _curOrientation = (ScreenOrientation)UnityReportResizeView((unsigned)systemRenderSize.width, (unsigned)systemRenderSize.height, _curOrientation);
+    ScreenOrientation orient = _curOrientation;
+#if PLATFORM_IOS
+    // Source orientation from the OS's authoritative interface orientation (matching the Swift
+    // trampoline), not from a tracked value or the view's width/height. interfaceOrientation is
+    // correct in fullscreen, Split View, Stage Manager and on non-standard aspect ratios,
+    // so the native side no longer has to infer orientation from the buffer extents.
+    // Keep the previous value before the view is attached to a scene, or while the OS reports
+    // an unknown interface orientation (e.g. mid-transition).
+    UIWindowScene* windowScene = self.window.windowScene;
+    if (windowScene != nil && windowScene.interfaceOrientation != UIInterfaceOrientationUnknown)
+        orient = ConvertToUnityScreenOrientation(windowScene.interfaceOrientation);
+#endif
+
+    _curOrientation = (ScreenOrientation)UnityReportResizeView((unsigned)systemRenderSize.width, (unsigned)systemRenderSize.height, orient);
     ReportSafeAreaChangeForView(self);
 }
 

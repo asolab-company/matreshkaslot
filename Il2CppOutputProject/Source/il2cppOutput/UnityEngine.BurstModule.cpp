@@ -162,7 +162,6 @@ IL2CPP_EXTERN_C RuntimeClass* String_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral095255162964C376C50DCE630D972167CA5AE0D8;
 IL2CPP_EXTERN_C String_t* _stringLiteral16764301FDE0B2444923BB6CE0B9B7F315E4DB64;
 IL2CPP_EXTERN_C String_t* _stringLiteral17490A99BE5820911E7C397A415006E24720C376;
@@ -273,9 +272,6 @@ struct BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67  : public RuntimeOb
 struct BurstUnsafeUtility_tDFB91CC647CCAA242A2ADDD8625F0486A88934DB  : public RuntimeObject
 {
 };
-struct Common_tD5F198962EE47101D9FBA8F9883B8CC9FC2528AF  : public RuntimeObject
-{
-};
 struct MemberInfo_t  : public RuntimeObject
 {
 };
@@ -287,15 +283,6 @@ struct String_t  : public RuntimeObject
 	int32_t ____stringLength;
 	Il2CppChar ____firstChar;
 };
-struct V128DebugView_tE0420F8F06A683556D39F05D2711A47F66FC0E32  : public RuntimeObject
-{
-};
-struct V256DebugView_t4B63B9BAEE6AE4C5C4D101DECE85E7AF1A10739B  : public RuntimeObject
-{
-};
-struct V64DebugView_tBFBF06AD8A3D1BCCC8E4CA1A5CFC0CE97592DB98  : public RuntimeObject
-{
-};
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
 {
 };
@@ -303,9 +290,6 @@ struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
 {
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
-{
-};
-struct X86_t236F939A1BEBF9185096F2B16399BD2210EDD4DB  : public RuntimeObject
 {
 };
 struct __UnityModuleInitialization_t3C624DA7759DEC2FDF4501919463D5FD098A770F  : public RuntimeObject
@@ -319,18 +303,6 @@ struct FakeDelegate_tAFD10E5EBD93F04FBF9C164DC260F586542BD2AA  : public RuntimeO
 	MethodInfo_t* ___U3CMethodU3Ek__BackingField;
 };
 struct U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B  : public RuntimeObject
-{
-};
-struct Avx_t6230BA45A175846C8E5CB9B558A406E8B51080DE  : public RuntimeObject
-{
-};
-struct Avx2_tB90F796E6F5691DA0F3CA58F53254244988AD210  : public RuntimeObject
-{
-};
-struct Sse_t88FFA6854C86F288C1EB9F58470DAE8ACF6A47DC  : public RuntimeObject
-{
-};
-struct Sse2_tE577091F7EEB2B8C6C0A99781EAD741617D22F27  : public RuntimeObject
 {
 };
 struct Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 
@@ -443,10 +415,6 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 		};
 		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
 	};
-};
-struct f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 
-{
-	uint16_t ___value;
 };
 #pragma pack(push, tp, 1)
 struct __StaticArrayInitTypeSizeU3D256_t2F059CDE66879491232692D95A3D1F1CC6AC8217 
@@ -700,434 +668,6 @@ struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B
 {
 	intptr_t ___value;
 };
-struct v64_tD1BD02EBC90CAFD7B674244E6D7C4D6C24404CB0 
-{
-	union
-	{
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint8_t ___Byte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint8_t ___Byte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte1_OffsetPadding[1];
-			uint8_t ___Byte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte1_OffsetPadding_forAlignmentOnly[1];
-			uint8_t ___Byte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte2_OffsetPadding[2];
-			uint8_t ___Byte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte2_OffsetPadding_forAlignmentOnly[2];
-			uint8_t ___Byte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte3_OffsetPadding[3];
-			uint8_t ___Byte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte3_OffsetPadding_forAlignmentOnly[3];
-			uint8_t ___Byte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte4_OffsetPadding[4];
-			uint8_t ___Byte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte4_OffsetPadding_forAlignmentOnly[4];
-			uint8_t ___Byte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte5_OffsetPadding[5];
-			uint8_t ___Byte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte5_OffsetPadding_forAlignmentOnly[5];
-			uint8_t ___Byte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte6_OffsetPadding[6];
-			uint8_t ___Byte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte6_OffsetPadding_forAlignmentOnly[6];
-			uint8_t ___Byte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte7_OffsetPadding[7];
-			uint8_t ___Byte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte7_OffsetPadding_forAlignmentOnly[7];
-			uint8_t ___Byte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int8_t ___SByte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int8_t ___SByte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte1_OffsetPadding[1];
-			int8_t ___SByte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte1_OffsetPadding_forAlignmentOnly[1];
-			int8_t ___SByte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte2_OffsetPadding[2];
-			int8_t ___SByte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte2_OffsetPadding_forAlignmentOnly[2];
-			int8_t ___SByte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte3_OffsetPadding[3];
-			int8_t ___SByte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte3_OffsetPadding_forAlignmentOnly[3];
-			int8_t ___SByte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte4_OffsetPadding[4];
-			int8_t ___SByte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte4_OffsetPadding_forAlignmentOnly[4];
-			int8_t ___SByte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte5_OffsetPadding[5];
-			int8_t ___SByte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte5_OffsetPadding_forAlignmentOnly[5];
-			int8_t ___SByte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte6_OffsetPadding[6];
-			int8_t ___SByte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte6_OffsetPadding_forAlignmentOnly[6];
-			int8_t ___SByte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte7_OffsetPadding[7];
-			int8_t ___SByte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte7_OffsetPadding_forAlignmentOnly[7];
-			int8_t ___SByte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint16_t ___UShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint16_t ___UShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort1_OffsetPadding[2];
-			uint16_t ___UShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort1_OffsetPadding_forAlignmentOnly[2];
-			uint16_t ___UShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort2_OffsetPadding[4];
-			uint16_t ___UShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort2_OffsetPadding_forAlignmentOnly[4];
-			uint16_t ___UShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort3_OffsetPadding[6];
-			uint16_t ___UShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort3_OffsetPadding_forAlignmentOnly[6];
-			uint16_t ___UShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int16_t ___SShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int16_t ___SShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort1_OffsetPadding[2];
-			int16_t ___SShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort1_OffsetPadding_forAlignmentOnly[2];
-			int16_t ___SShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort2_OffsetPadding[4];
-			int16_t ___SShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort2_OffsetPadding_forAlignmentOnly[4];
-			int16_t ___SShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort3_OffsetPadding[6];
-			int16_t ___SShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort3_OffsetPadding_forAlignmentOnly[6];
-			int16_t ___SShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half1_OffsetPadding[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half1_OffsetPadding_forAlignmentOnly[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half2_OffsetPadding[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half2_OffsetPadding_forAlignmentOnly[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half3_OffsetPadding[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half3_OffsetPadding_forAlignmentOnly[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint32_t ___UInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint32_t ___UInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt1_OffsetPadding[4];
-			uint32_t ___UInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt1_OffsetPadding_forAlignmentOnly[4];
-			uint32_t ___UInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int32_t ___SInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int32_t ___SInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt1_OffsetPadding[4];
-			int32_t ___SInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt1_OffsetPadding_forAlignmentOnly[4];
-			int32_t ___SInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint64_t ___ULong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint64_t ___ULong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int64_t ___SLong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int64_t ___SLong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			float ___Float0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			float ___Float0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float1_OffsetPadding[4];
-			float ___Float1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float1_OffsetPadding_forAlignmentOnly[4];
-			float ___Float1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			double ___Double0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			double ___Double0_forAlignmentOnly;
-		};
-	};
-};
 struct BurstLogType_t1204E59A13A22FC5C4256C1D309127A0EF0D7274 
 {
 	int32_t ___value__;
@@ -1187,900 +727,6 @@ struct Type_t  : public MemberInfo_t
 {
 	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
 };
-struct v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD 
-{
-	union
-	{
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint8_t ___Byte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint8_t ___Byte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte1_OffsetPadding[1];
-			uint8_t ___Byte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte1_OffsetPadding_forAlignmentOnly[1];
-			uint8_t ___Byte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte2_OffsetPadding[2];
-			uint8_t ___Byte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte2_OffsetPadding_forAlignmentOnly[2];
-			uint8_t ___Byte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte3_OffsetPadding[3];
-			uint8_t ___Byte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte3_OffsetPadding_forAlignmentOnly[3];
-			uint8_t ___Byte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte4_OffsetPadding[4];
-			uint8_t ___Byte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte4_OffsetPadding_forAlignmentOnly[4];
-			uint8_t ___Byte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte5_OffsetPadding[5];
-			uint8_t ___Byte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte5_OffsetPadding_forAlignmentOnly[5];
-			uint8_t ___Byte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte6_OffsetPadding[6];
-			uint8_t ___Byte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte6_OffsetPadding_forAlignmentOnly[6];
-			uint8_t ___Byte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte7_OffsetPadding[7];
-			uint8_t ___Byte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte7_OffsetPadding_forAlignmentOnly[7];
-			uint8_t ___Byte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte8_OffsetPadding[8];
-			uint8_t ___Byte8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte8_OffsetPadding_forAlignmentOnly[8];
-			uint8_t ___Byte8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte9_OffsetPadding[9];
-			uint8_t ___Byte9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte9_OffsetPadding_forAlignmentOnly[9];
-			uint8_t ___Byte9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte10_OffsetPadding[10];
-			uint8_t ___Byte10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte10_OffsetPadding_forAlignmentOnly[10];
-			uint8_t ___Byte10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte11_OffsetPadding[11];
-			uint8_t ___Byte11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte11_OffsetPadding_forAlignmentOnly[11];
-			uint8_t ___Byte11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte12_OffsetPadding[12];
-			uint8_t ___Byte12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte12_OffsetPadding_forAlignmentOnly[12];
-			uint8_t ___Byte12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte13_OffsetPadding[13];
-			uint8_t ___Byte13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte13_OffsetPadding_forAlignmentOnly[13];
-			uint8_t ___Byte13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte14_OffsetPadding[14];
-			uint8_t ___Byte14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte14_OffsetPadding_forAlignmentOnly[14];
-			uint8_t ___Byte14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte15_OffsetPadding[15];
-			uint8_t ___Byte15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte15_OffsetPadding_forAlignmentOnly[15];
-			uint8_t ___Byte15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int8_t ___SByte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int8_t ___SByte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte1_OffsetPadding[1];
-			int8_t ___SByte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte1_OffsetPadding_forAlignmentOnly[1];
-			int8_t ___SByte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte2_OffsetPadding[2];
-			int8_t ___SByte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte2_OffsetPadding_forAlignmentOnly[2];
-			int8_t ___SByte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte3_OffsetPadding[3];
-			int8_t ___SByte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte3_OffsetPadding_forAlignmentOnly[3];
-			int8_t ___SByte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte4_OffsetPadding[4];
-			int8_t ___SByte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte4_OffsetPadding_forAlignmentOnly[4];
-			int8_t ___SByte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte5_OffsetPadding[5];
-			int8_t ___SByte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte5_OffsetPadding_forAlignmentOnly[5];
-			int8_t ___SByte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte6_OffsetPadding[6];
-			int8_t ___SByte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte6_OffsetPadding_forAlignmentOnly[6];
-			int8_t ___SByte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte7_OffsetPadding[7];
-			int8_t ___SByte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte7_OffsetPadding_forAlignmentOnly[7];
-			int8_t ___SByte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte8_OffsetPadding[8];
-			int8_t ___SByte8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte8_OffsetPadding_forAlignmentOnly[8];
-			int8_t ___SByte8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte9_OffsetPadding[9];
-			int8_t ___SByte9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte9_OffsetPadding_forAlignmentOnly[9];
-			int8_t ___SByte9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte10_OffsetPadding[10];
-			int8_t ___SByte10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte10_OffsetPadding_forAlignmentOnly[10];
-			int8_t ___SByte10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte11_OffsetPadding[11];
-			int8_t ___SByte11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte11_OffsetPadding_forAlignmentOnly[11];
-			int8_t ___SByte11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte12_OffsetPadding[12];
-			int8_t ___SByte12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte12_OffsetPadding_forAlignmentOnly[12];
-			int8_t ___SByte12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte13_OffsetPadding[13];
-			int8_t ___SByte13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte13_OffsetPadding_forAlignmentOnly[13];
-			int8_t ___SByte13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte14_OffsetPadding[14];
-			int8_t ___SByte14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte14_OffsetPadding_forAlignmentOnly[14];
-			int8_t ___SByte14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte15_OffsetPadding[15];
-			int8_t ___SByte15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte15_OffsetPadding_forAlignmentOnly[15];
-			int8_t ___SByte15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint16_t ___UShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint16_t ___UShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort1_OffsetPadding[2];
-			uint16_t ___UShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort1_OffsetPadding_forAlignmentOnly[2];
-			uint16_t ___UShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort2_OffsetPadding[4];
-			uint16_t ___UShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort2_OffsetPadding_forAlignmentOnly[4];
-			uint16_t ___UShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort3_OffsetPadding[6];
-			uint16_t ___UShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort3_OffsetPadding_forAlignmentOnly[6];
-			uint16_t ___UShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort4_OffsetPadding[8];
-			uint16_t ___UShort4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort4_OffsetPadding_forAlignmentOnly[8];
-			uint16_t ___UShort4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort5_OffsetPadding[10];
-			uint16_t ___UShort5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort5_OffsetPadding_forAlignmentOnly[10];
-			uint16_t ___UShort5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort6_OffsetPadding[12];
-			uint16_t ___UShort6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort6_OffsetPadding_forAlignmentOnly[12];
-			uint16_t ___UShort6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort7_OffsetPadding[14];
-			uint16_t ___UShort7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort7_OffsetPadding_forAlignmentOnly[14];
-			uint16_t ___UShort7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int16_t ___SShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int16_t ___SShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort1_OffsetPadding[2];
-			int16_t ___SShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort1_OffsetPadding_forAlignmentOnly[2];
-			int16_t ___SShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort2_OffsetPadding[4];
-			int16_t ___SShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort2_OffsetPadding_forAlignmentOnly[4];
-			int16_t ___SShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort3_OffsetPadding[6];
-			int16_t ___SShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort3_OffsetPadding_forAlignmentOnly[6];
-			int16_t ___SShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort4_OffsetPadding[8];
-			int16_t ___SShort4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort4_OffsetPadding_forAlignmentOnly[8];
-			int16_t ___SShort4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort5_OffsetPadding[10];
-			int16_t ___SShort5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort5_OffsetPadding_forAlignmentOnly[10];
-			int16_t ___SShort5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort6_OffsetPadding[12];
-			int16_t ___SShort6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort6_OffsetPadding_forAlignmentOnly[12];
-			int16_t ___SShort6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort7_OffsetPadding[14];
-			int16_t ___SShort7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort7_OffsetPadding_forAlignmentOnly[14];
-			int16_t ___SShort7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half1_OffsetPadding[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half1_OffsetPadding_forAlignmentOnly[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half2_OffsetPadding[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half2_OffsetPadding_forAlignmentOnly[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half3_OffsetPadding[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half3_OffsetPadding_forAlignmentOnly[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half4_OffsetPadding[8];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half4_OffsetPadding_forAlignmentOnly[8];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half5_OffsetPadding[10];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half5_OffsetPadding_forAlignmentOnly[10];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half6_OffsetPadding[12];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half6_OffsetPadding_forAlignmentOnly[12];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half7_OffsetPadding[14];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half7_OffsetPadding_forAlignmentOnly[14];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint32_t ___UInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint32_t ___UInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt1_OffsetPadding[4];
-			uint32_t ___UInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt1_OffsetPadding_forAlignmentOnly[4];
-			uint32_t ___UInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt2_OffsetPadding[8];
-			uint32_t ___UInt2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt2_OffsetPadding_forAlignmentOnly[8];
-			uint32_t ___UInt2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt3_OffsetPadding[12];
-			uint32_t ___UInt3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt3_OffsetPadding_forAlignmentOnly[12];
-			uint32_t ___UInt3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int32_t ___SInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int32_t ___SInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt1_OffsetPadding[4];
-			int32_t ___SInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt1_OffsetPadding_forAlignmentOnly[4];
-			int32_t ___SInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt2_OffsetPadding[8];
-			int32_t ___SInt2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt2_OffsetPadding_forAlignmentOnly[8];
-			int32_t ___SInt2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt3_OffsetPadding[12];
-			int32_t ___SInt3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt3_OffsetPadding_forAlignmentOnly[12];
-			int32_t ___SInt3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint64_t ___ULong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint64_t ___ULong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___ULong1_OffsetPadding[8];
-			uint64_t ___ULong1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___ULong1_OffsetPadding_forAlignmentOnly[8];
-			uint64_t ___ULong1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int64_t ___SLong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int64_t ___SLong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SLong1_OffsetPadding[8];
-			int64_t ___SLong1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SLong1_OffsetPadding_forAlignmentOnly[8];
-			int64_t ___SLong1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			float ___Float0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			float ___Float0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float1_OffsetPadding[4];
-			float ___Float1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float1_OffsetPadding_forAlignmentOnly[4];
-			float ___Float1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float2_OffsetPadding[8];
-			float ___Float2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float2_OffsetPadding_forAlignmentOnly[8];
-			float ___Float2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float3_OffsetPadding[12];
-			float ___Float3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float3_OffsetPadding_forAlignmentOnly[12];
-			float ___Float3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			double ___Double0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			double ___Double0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Double1_OffsetPadding[8];
-			double ___Double1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Double1_OffsetPadding_forAlignmentOnly[8];
-			double ___Double1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			v64_tD1BD02EBC90CAFD7B674244E6D7C4D6C24404CB0 ___Lo64;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			v64_tD1BD02EBC90CAFD7B674244E6D7C4D6C24404CB0 ___Lo64_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Hi64_OffsetPadding[8];
-			v64_tD1BD02EBC90CAFD7B674244E6D7C4D6C24404CB0 ___Hi64;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Hi64_OffsetPadding_forAlignmentOnly[8];
-			v64_tD1BD02EBC90CAFD7B674244E6D7C4D6C24404CB0 ___Hi64_forAlignmentOnly;
-		};
-	};
-};
 struct FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 
 {
 	uint8_t ___Kind;
@@ -2136,1788 +782,6 @@ struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public Sys
 struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
 {
 };
-struct v256_t7F250724DA89D2748DD296CC0B685A05B041E468 
-{
-	union
-	{
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint8_t ___Byte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint8_t ___Byte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte1_OffsetPadding[1];
-			uint8_t ___Byte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte1_OffsetPadding_forAlignmentOnly[1];
-			uint8_t ___Byte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte2_OffsetPadding[2];
-			uint8_t ___Byte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte2_OffsetPadding_forAlignmentOnly[2];
-			uint8_t ___Byte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte3_OffsetPadding[3];
-			uint8_t ___Byte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte3_OffsetPadding_forAlignmentOnly[3];
-			uint8_t ___Byte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte4_OffsetPadding[4];
-			uint8_t ___Byte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte4_OffsetPadding_forAlignmentOnly[4];
-			uint8_t ___Byte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte5_OffsetPadding[5];
-			uint8_t ___Byte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte5_OffsetPadding_forAlignmentOnly[5];
-			uint8_t ___Byte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte6_OffsetPadding[6];
-			uint8_t ___Byte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte6_OffsetPadding_forAlignmentOnly[6];
-			uint8_t ___Byte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte7_OffsetPadding[7];
-			uint8_t ___Byte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte7_OffsetPadding_forAlignmentOnly[7];
-			uint8_t ___Byte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte8_OffsetPadding[8];
-			uint8_t ___Byte8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte8_OffsetPadding_forAlignmentOnly[8];
-			uint8_t ___Byte8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte9_OffsetPadding[9];
-			uint8_t ___Byte9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte9_OffsetPadding_forAlignmentOnly[9];
-			uint8_t ___Byte9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte10_OffsetPadding[10];
-			uint8_t ___Byte10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte10_OffsetPadding_forAlignmentOnly[10];
-			uint8_t ___Byte10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte11_OffsetPadding[11];
-			uint8_t ___Byte11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte11_OffsetPadding_forAlignmentOnly[11];
-			uint8_t ___Byte11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte12_OffsetPadding[12];
-			uint8_t ___Byte12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte12_OffsetPadding_forAlignmentOnly[12];
-			uint8_t ___Byte12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte13_OffsetPadding[13];
-			uint8_t ___Byte13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte13_OffsetPadding_forAlignmentOnly[13];
-			uint8_t ___Byte13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte14_OffsetPadding[14];
-			uint8_t ___Byte14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte14_OffsetPadding_forAlignmentOnly[14];
-			uint8_t ___Byte14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte15_OffsetPadding[15];
-			uint8_t ___Byte15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte15_OffsetPadding_forAlignmentOnly[15];
-			uint8_t ___Byte15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte16_OffsetPadding[16];
-			uint8_t ___Byte16;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte16_OffsetPadding_forAlignmentOnly[16];
-			uint8_t ___Byte16_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte17_OffsetPadding[17];
-			uint8_t ___Byte17;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte17_OffsetPadding_forAlignmentOnly[17];
-			uint8_t ___Byte17_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte18_OffsetPadding[18];
-			uint8_t ___Byte18;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte18_OffsetPadding_forAlignmentOnly[18];
-			uint8_t ___Byte18_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte19_OffsetPadding[19];
-			uint8_t ___Byte19;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte19_OffsetPadding_forAlignmentOnly[19];
-			uint8_t ___Byte19_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte20_OffsetPadding[20];
-			uint8_t ___Byte20;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte20_OffsetPadding_forAlignmentOnly[20];
-			uint8_t ___Byte20_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte21_OffsetPadding[21];
-			uint8_t ___Byte21;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte21_OffsetPadding_forAlignmentOnly[21];
-			uint8_t ___Byte21_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte22_OffsetPadding[22];
-			uint8_t ___Byte22;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte22_OffsetPadding_forAlignmentOnly[22];
-			uint8_t ___Byte22_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte23_OffsetPadding[23];
-			uint8_t ___Byte23;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte23_OffsetPadding_forAlignmentOnly[23];
-			uint8_t ___Byte23_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte24_OffsetPadding[24];
-			uint8_t ___Byte24;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte24_OffsetPadding_forAlignmentOnly[24];
-			uint8_t ___Byte24_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte25_OffsetPadding[25];
-			uint8_t ___Byte25;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte25_OffsetPadding_forAlignmentOnly[25];
-			uint8_t ___Byte25_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte26_OffsetPadding[26];
-			uint8_t ___Byte26;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte26_OffsetPadding_forAlignmentOnly[26];
-			uint8_t ___Byte26_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte27_OffsetPadding[27];
-			uint8_t ___Byte27;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte27_OffsetPadding_forAlignmentOnly[27];
-			uint8_t ___Byte27_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte28_OffsetPadding[28];
-			uint8_t ___Byte28;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte28_OffsetPadding_forAlignmentOnly[28];
-			uint8_t ___Byte28_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte29_OffsetPadding[29];
-			uint8_t ___Byte29;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte29_OffsetPadding_forAlignmentOnly[29];
-			uint8_t ___Byte29_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte30_OffsetPadding[30];
-			uint8_t ___Byte30;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte30_OffsetPadding_forAlignmentOnly[30];
-			uint8_t ___Byte30_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Byte31_OffsetPadding[31];
-			uint8_t ___Byte31;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Byte31_OffsetPadding_forAlignmentOnly[31];
-			uint8_t ___Byte31_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int8_t ___SByte0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int8_t ___SByte0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte1_OffsetPadding[1];
-			int8_t ___SByte1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte1_OffsetPadding_forAlignmentOnly[1];
-			int8_t ___SByte1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte2_OffsetPadding[2];
-			int8_t ___SByte2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte2_OffsetPadding_forAlignmentOnly[2];
-			int8_t ___SByte2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte3_OffsetPadding[3];
-			int8_t ___SByte3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte3_OffsetPadding_forAlignmentOnly[3];
-			int8_t ___SByte3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte4_OffsetPadding[4];
-			int8_t ___SByte4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte4_OffsetPadding_forAlignmentOnly[4];
-			int8_t ___SByte4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte5_OffsetPadding[5];
-			int8_t ___SByte5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte5_OffsetPadding_forAlignmentOnly[5];
-			int8_t ___SByte5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte6_OffsetPadding[6];
-			int8_t ___SByte6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte6_OffsetPadding_forAlignmentOnly[6];
-			int8_t ___SByte6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte7_OffsetPadding[7];
-			int8_t ___SByte7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte7_OffsetPadding_forAlignmentOnly[7];
-			int8_t ___SByte7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte8_OffsetPadding[8];
-			int8_t ___SByte8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte8_OffsetPadding_forAlignmentOnly[8];
-			int8_t ___SByte8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte9_OffsetPadding[9];
-			int8_t ___SByte9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte9_OffsetPadding_forAlignmentOnly[9];
-			int8_t ___SByte9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte10_OffsetPadding[10];
-			int8_t ___SByte10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte10_OffsetPadding_forAlignmentOnly[10];
-			int8_t ___SByte10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte11_OffsetPadding[11];
-			int8_t ___SByte11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte11_OffsetPadding_forAlignmentOnly[11];
-			int8_t ___SByte11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte12_OffsetPadding[12];
-			int8_t ___SByte12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte12_OffsetPadding_forAlignmentOnly[12];
-			int8_t ___SByte12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte13_OffsetPadding[13];
-			int8_t ___SByte13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte13_OffsetPadding_forAlignmentOnly[13];
-			int8_t ___SByte13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte14_OffsetPadding[14];
-			int8_t ___SByte14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte14_OffsetPadding_forAlignmentOnly[14];
-			int8_t ___SByte14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte15_OffsetPadding[15];
-			int8_t ___SByte15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte15_OffsetPadding_forAlignmentOnly[15];
-			int8_t ___SByte15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte16_OffsetPadding[16];
-			int8_t ___SByte16;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte16_OffsetPadding_forAlignmentOnly[16];
-			int8_t ___SByte16_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte17_OffsetPadding[17];
-			int8_t ___SByte17;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte17_OffsetPadding_forAlignmentOnly[17];
-			int8_t ___SByte17_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte18_OffsetPadding[18];
-			int8_t ___SByte18;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte18_OffsetPadding_forAlignmentOnly[18];
-			int8_t ___SByte18_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte19_OffsetPadding[19];
-			int8_t ___SByte19;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte19_OffsetPadding_forAlignmentOnly[19];
-			int8_t ___SByte19_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte20_OffsetPadding[20];
-			int8_t ___SByte20;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte20_OffsetPadding_forAlignmentOnly[20];
-			int8_t ___SByte20_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte21_OffsetPadding[21];
-			int8_t ___SByte21;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte21_OffsetPadding_forAlignmentOnly[21];
-			int8_t ___SByte21_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte22_OffsetPadding[22];
-			int8_t ___SByte22;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte22_OffsetPadding_forAlignmentOnly[22];
-			int8_t ___SByte22_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte23_OffsetPadding[23];
-			int8_t ___SByte23;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte23_OffsetPadding_forAlignmentOnly[23];
-			int8_t ___SByte23_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte24_OffsetPadding[24];
-			int8_t ___SByte24;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte24_OffsetPadding_forAlignmentOnly[24];
-			int8_t ___SByte24_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte25_OffsetPadding[25];
-			int8_t ___SByte25;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte25_OffsetPadding_forAlignmentOnly[25];
-			int8_t ___SByte25_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte26_OffsetPadding[26];
-			int8_t ___SByte26;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte26_OffsetPadding_forAlignmentOnly[26];
-			int8_t ___SByte26_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte27_OffsetPadding[27];
-			int8_t ___SByte27;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte27_OffsetPadding_forAlignmentOnly[27];
-			int8_t ___SByte27_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte28_OffsetPadding[28];
-			int8_t ___SByte28;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte28_OffsetPadding_forAlignmentOnly[28];
-			int8_t ___SByte28_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte29_OffsetPadding[29];
-			int8_t ___SByte29;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte29_OffsetPadding_forAlignmentOnly[29];
-			int8_t ___SByte29_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte30_OffsetPadding[30];
-			int8_t ___SByte30;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte30_OffsetPadding_forAlignmentOnly[30];
-			int8_t ___SByte30_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SByte31_OffsetPadding[31];
-			int8_t ___SByte31;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SByte31_OffsetPadding_forAlignmentOnly[31];
-			int8_t ___SByte31_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint16_t ___UShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint16_t ___UShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort1_OffsetPadding[2];
-			uint16_t ___UShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort1_OffsetPadding_forAlignmentOnly[2];
-			uint16_t ___UShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort2_OffsetPadding[4];
-			uint16_t ___UShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort2_OffsetPadding_forAlignmentOnly[4];
-			uint16_t ___UShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort3_OffsetPadding[6];
-			uint16_t ___UShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort3_OffsetPadding_forAlignmentOnly[6];
-			uint16_t ___UShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort4_OffsetPadding[8];
-			uint16_t ___UShort4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort4_OffsetPadding_forAlignmentOnly[8];
-			uint16_t ___UShort4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort5_OffsetPadding[10];
-			uint16_t ___UShort5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort5_OffsetPadding_forAlignmentOnly[10];
-			uint16_t ___UShort5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort6_OffsetPadding[12];
-			uint16_t ___UShort6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort6_OffsetPadding_forAlignmentOnly[12];
-			uint16_t ___UShort6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort7_OffsetPadding[14];
-			uint16_t ___UShort7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort7_OffsetPadding_forAlignmentOnly[14];
-			uint16_t ___UShort7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort8_OffsetPadding[16];
-			uint16_t ___UShort8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort8_OffsetPadding_forAlignmentOnly[16];
-			uint16_t ___UShort8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort9_OffsetPadding[18];
-			uint16_t ___UShort9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort9_OffsetPadding_forAlignmentOnly[18];
-			uint16_t ___UShort9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort10_OffsetPadding[20];
-			uint16_t ___UShort10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort10_OffsetPadding_forAlignmentOnly[20];
-			uint16_t ___UShort10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort11_OffsetPadding[22];
-			uint16_t ___UShort11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort11_OffsetPadding_forAlignmentOnly[22];
-			uint16_t ___UShort11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort12_OffsetPadding[24];
-			uint16_t ___UShort12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort12_OffsetPadding_forAlignmentOnly[24];
-			uint16_t ___UShort12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort13_OffsetPadding[26];
-			uint16_t ___UShort13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort13_OffsetPadding_forAlignmentOnly[26];
-			uint16_t ___UShort13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort14_OffsetPadding[28];
-			uint16_t ___UShort14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort14_OffsetPadding_forAlignmentOnly[28];
-			uint16_t ___UShort14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UShort15_OffsetPadding[30];
-			uint16_t ___UShort15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UShort15_OffsetPadding_forAlignmentOnly[30];
-			uint16_t ___UShort15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int16_t ___SShort0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int16_t ___SShort0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort1_OffsetPadding[2];
-			int16_t ___SShort1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort1_OffsetPadding_forAlignmentOnly[2];
-			int16_t ___SShort1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort2_OffsetPadding[4];
-			int16_t ___SShort2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort2_OffsetPadding_forAlignmentOnly[4];
-			int16_t ___SShort2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort3_OffsetPadding[6];
-			int16_t ___SShort3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort3_OffsetPadding_forAlignmentOnly[6];
-			int16_t ___SShort3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort4_OffsetPadding[8];
-			int16_t ___SShort4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort4_OffsetPadding_forAlignmentOnly[8];
-			int16_t ___SShort4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort5_OffsetPadding[10];
-			int16_t ___SShort5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort5_OffsetPadding_forAlignmentOnly[10];
-			int16_t ___SShort5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort6_OffsetPadding[12];
-			int16_t ___SShort6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort6_OffsetPadding_forAlignmentOnly[12];
-			int16_t ___SShort6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort7_OffsetPadding[14];
-			int16_t ___SShort7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort7_OffsetPadding_forAlignmentOnly[14];
-			int16_t ___SShort7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort8_OffsetPadding[16];
-			int16_t ___SShort8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort8_OffsetPadding_forAlignmentOnly[16];
-			int16_t ___SShort8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort9_OffsetPadding[18];
-			int16_t ___SShort9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort9_OffsetPadding_forAlignmentOnly[18];
-			int16_t ___SShort9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort10_OffsetPadding[20];
-			int16_t ___SShort10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort10_OffsetPadding_forAlignmentOnly[20];
-			int16_t ___SShort10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort11_OffsetPadding[22];
-			int16_t ___SShort11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort11_OffsetPadding_forAlignmentOnly[22];
-			int16_t ___SShort11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort12_OffsetPadding[24];
-			int16_t ___SShort12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort12_OffsetPadding_forAlignmentOnly[24];
-			int16_t ___SShort12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort13_OffsetPadding[26];
-			int16_t ___SShort13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort13_OffsetPadding_forAlignmentOnly[26];
-			int16_t ___SShort13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort14_OffsetPadding[28];
-			int16_t ___SShort14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort14_OffsetPadding_forAlignmentOnly[28];
-			int16_t ___SShort14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SShort15_OffsetPadding[30];
-			int16_t ___SShort15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SShort15_OffsetPadding_forAlignmentOnly[30];
-			int16_t ___SShort15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half1_OffsetPadding[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half1_OffsetPadding_forAlignmentOnly[2];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half2_OffsetPadding[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half2_OffsetPadding_forAlignmentOnly[4];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half3_OffsetPadding[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half3_OffsetPadding_forAlignmentOnly[6];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half4_OffsetPadding[8];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half4_OffsetPadding_forAlignmentOnly[8];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half5_OffsetPadding[10];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half5_OffsetPadding_forAlignmentOnly[10];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half6_OffsetPadding[12];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half6_OffsetPadding_forAlignmentOnly[12];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half7_OffsetPadding[14];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half7_OffsetPadding_forAlignmentOnly[14];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half8_OffsetPadding[16];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half8;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half8_OffsetPadding_forAlignmentOnly[16];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half8_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half9_OffsetPadding[18];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half9;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half9_OffsetPadding_forAlignmentOnly[18];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half9_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half10_OffsetPadding[20];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half10;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half10_OffsetPadding_forAlignmentOnly[20];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half10_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half11_OffsetPadding[22];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half11;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half11_OffsetPadding_forAlignmentOnly[22];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half11_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half12_OffsetPadding[24];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half12;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half12_OffsetPadding_forAlignmentOnly[24];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half12_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half13_OffsetPadding[26];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half13;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half13_OffsetPadding_forAlignmentOnly[26];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half13_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half14_OffsetPadding[28];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half14;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half14_OffsetPadding_forAlignmentOnly[28];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half14_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Half15_OffsetPadding[30];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half15;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Half15_OffsetPadding_forAlignmentOnly[30];
-			f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___Half15_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint32_t ___UInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint32_t ___UInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt1_OffsetPadding[4];
-			uint32_t ___UInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt1_OffsetPadding_forAlignmentOnly[4];
-			uint32_t ___UInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt2_OffsetPadding[8];
-			uint32_t ___UInt2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt2_OffsetPadding_forAlignmentOnly[8];
-			uint32_t ___UInt2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt3_OffsetPadding[12];
-			uint32_t ___UInt3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt3_OffsetPadding_forAlignmentOnly[12];
-			uint32_t ___UInt3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt4_OffsetPadding[16];
-			uint32_t ___UInt4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt4_OffsetPadding_forAlignmentOnly[16];
-			uint32_t ___UInt4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt5_OffsetPadding[20];
-			uint32_t ___UInt5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt5_OffsetPadding_forAlignmentOnly[20];
-			uint32_t ___UInt5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt6_OffsetPadding[24];
-			uint32_t ___UInt6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt6_OffsetPadding_forAlignmentOnly[24];
-			uint32_t ___UInt6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___UInt7_OffsetPadding[28];
-			uint32_t ___UInt7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___UInt7_OffsetPadding_forAlignmentOnly[28];
-			uint32_t ___UInt7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int32_t ___SInt0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int32_t ___SInt0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt1_OffsetPadding[4];
-			int32_t ___SInt1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt1_OffsetPadding_forAlignmentOnly[4];
-			int32_t ___SInt1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt2_OffsetPadding[8];
-			int32_t ___SInt2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt2_OffsetPadding_forAlignmentOnly[8];
-			int32_t ___SInt2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt3_OffsetPadding[12];
-			int32_t ___SInt3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt3_OffsetPadding_forAlignmentOnly[12];
-			int32_t ___SInt3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt4_OffsetPadding[16];
-			int32_t ___SInt4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt4_OffsetPadding_forAlignmentOnly[16];
-			int32_t ___SInt4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt5_OffsetPadding[20];
-			int32_t ___SInt5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt5_OffsetPadding_forAlignmentOnly[20];
-			int32_t ___SInt5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt6_OffsetPadding[24];
-			int32_t ___SInt6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt6_OffsetPadding_forAlignmentOnly[24];
-			int32_t ___SInt6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SInt7_OffsetPadding[28];
-			int32_t ___SInt7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SInt7_OffsetPadding_forAlignmentOnly[28];
-			int32_t ___SInt7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			uint64_t ___ULong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			uint64_t ___ULong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___ULong1_OffsetPadding[8];
-			uint64_t ___ULong1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___ULong1_OffsetPadding_forAlignmentOnly[8];
-			uint64_t ___ULong1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___ULong2_OffsetPadding[16];
-			uint64_t ___ULong2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___ULong2_OffsetPadding_forAlignmentOnly[16];
-			uint64_t ___ULong2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___ULong3_OffsetPadding[24];
-			uint64_t ___ULong3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___ULong3_OffsetPadding_forAlignmentOnly[24];
-			uint64_t ___ULong3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			int64_t ___SLong0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			int64_t ___SLong0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SLong1_OffsetPadding[8];
-			int64_t ___SLong1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SLong1_OffsetPadding_forAlignmentOnly[8];
-			int64_t ___SLong1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SLong2_OffsetPadding[16];
-			int64_t ___SLong2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SLong2_OffsetPadding_forAlignmentOnly[16];
-			int64_t ___SLong2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___SLong3_OffsetPadding[24];
-			int64_t ___SLong3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___SLong3_OffsetPadding_forAlignmentOnly[24];
-			int64_t ___SLong3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			float ___Float0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			float ___Float0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float1_OffsetPadding[4];
-			float ___Float1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float1_OffsetPadding_forAlignmentOnly[4];
-			float ___Float1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float2_OffsetPadding[8];
-			float ___Float2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float2_OffsetPadding_forAlignmentOnly[8];
-			float ___Float2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float3_OffsetPadding[12];
-			float ___Float3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float3_OffsetPadding_forAlignmentOnly[12];
-			float ___Float3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float4_OffsetPadding[16];
-			float ___Float4;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float4_OffsetPadding_forAlignmentOnly[16];
-			float ___Float4_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float5_OffsetPadding[20];
-			float ___Float5;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float5_OffsetPadding_forAlignmentOnly[20];
-			float ___Float5_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float6_OffsetPadding[24];
-			float ___Float6;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float6_OffsetPadding_forAlignmentOnly[24];
-			float ___Float6_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Float7_OffsetPadding[28];
-			float ___Float7;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Float7_OffsetPadding_forAlignmentOnly[28];
-			float ___Float7_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			double ___Double0;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			double ___Double0_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Double1_OffsetPadding[8];
-			double ___Double1;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Double1_OffsetPadding_forAlignmentOnly[8];
-			double ___Double1_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Double2_OffsetPadding[16];
-			double ___Double2;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Double2_OffsetPadding_forAlignmentOnly[16];
-			double ___Double2_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Double3_OffsetPadding[24];
-			double ___Double3;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Double3_OffsetPadding_forAlignmentOnly[24];
-			double ___Double3_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___Lo128;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___Lo128_forAlignmentOnly;
-		};
-		#pragma pack(push, tp, 1)
-		struct
-		{
-			char ___Hi128_OffsetPadding[16];
-			v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___Hi128;
-		};
-		#pragma pack(pop, tp)
-		struct
-		{
-			char ___Hi128_OffsetPadding_forAlignmentOnly[16];
-			v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___Hi128_forAlignmentOnly;
-		};
-	};
-};
 struct ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15  : public MulticastDelegate_t
 {
 };
@@ -3933,10 +797,10 @@ struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_StaticFields
 };
 struct U3CPrivateImplementationDetailsU3E_tD8EBCEC13C7BE50B02F5DEB27FF31F67DB439523_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D256_t2F059CDE66879491232692D95A3D1F1CC6AC8217 ___07DB995E8ED2CFB0AB71EBA69F3A3EC07D5C6AC10C0C64F33E94ED2949B348AA;
-	__StaticArrayInitTypeSizeU3D32_tA97B7CA441E8AEDCD9F92D4A8C638C449A1ADEBE ___C69994AC61B52FBCEA582D6CCCD595C12E00BDB18F0C6F593FB6B393CAEDB08C;
+	alignas(1) __StaticArrayInitTypeSizeU3D256_t2F059CDE66879491232692D95A3D1F1CC6AC8217 ___07DB995E8ED2CFB0AB71EBA69F3A3EC07D5C6AC10C0C64F33E94ED2949B348AA;
+	alignas(1) __StaticArrayInitTypeSizeU3D32_tA97B7CA441E8AEDCD9F92D4A8C638C449A1ADEBE ___C69994AC61B52FBCEA582D6CCCD595C12E00BDB18F0C6F593FB6B393CAEDB08C;
 	int64_t ___D0067CAD9A63E0813759A2BB841051CA73570C0DA2E08E840A8EB45DB6A7A010;
-	__StaticArrayInitTypeSizeU3D3_t645ACEC6D3386F4061F03D61C7248557EA49769D ___D5B592C05DC25B5032553F1B27F4139BE95E881F73DB33B02B05AB20C3F9981E;
+	alignas(1) __StaticArrayInitTypeSizeU3D3_t645ACEC6D3386F4061F03D61C7248557EA49769D ___D5B592C05DC25B5032553F1B27F4139BE95E881F73DB33B02B05AB20C3F9981E;
 };
 struct BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields
 {
@@ -4243,6 +1107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstComp
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstSafetyChecks_m0B3BB88AA19287D1B52DA2D92FED3EA02AD73DEC (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_IsGlobal_m04F0F92F718D2835251288A790AE8E1F497652AA_inline (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_ForceDisableBurstCompilation_m0409020E8A24E6DC6E980915E2555AF33743CCF7 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C (bool ___0_enabled, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_OnOptionsChanged_mAE3F7E9329F744D6E752B0C2DF35D76BE73D4464 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_MaybeTriggerRecompilation_mB019091C9647A4406D0106B4C79C6CA50B49D0F0 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemberInfo_op_Equality_m4B4F1AF29C9361D125F6D7FAB3D227ED3FECE685 (MemberInfo_t* ___0_left, MemberInfo_t* ___1_right, const RuntimeMethod* method) ;
@@ -4328,20 +1193,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tFloatUnion64_IsNegative_m8993D4E9E29452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_m918500C1EFB475181349A79989BB79BB36102894 (String_t* ___0_format, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FormatOptions_ToString_mBD55E8FD75446A8D2A0D16CEA04658E898508E99 (FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompilerService_GetOrCreateSharedMemory_m6117DFC1C8F155C5F690A7465BDC0F76CC494699 (int64_t ___0_keyLow, int64_t ___1_keyHigh, uint32_t ___2_size_of, uint32_t ___3_alignment, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363_inline (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___0_rhs, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool f16_Equals_mCD714A7455678A0E0F3029F8F31235228E624395 (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t f16_GetHashCode_mC6EBC1EE55501C0D1C1B55AAE958EF62F0DC8C20_inline (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx_mm256_load_ps_m3B3736E3D5B73E5EA1BB6B41DF40776A287DFA03 (void* ___0_ptr, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Avx_mm256_store_ps_m37756B4468F1732E1935F080E7F1F50FCB47F826 (void* ___0_ptr, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_val, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void v256__ctor_m09EDD6D5B594A80414E162C79E69DC32F1F68C27 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468* __this, int32_t ___0_v, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_xor_si128_m71A5473AE7B37C7FC2F39AD8A4AEB59E00FA261C (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468* __this, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_lo, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_hi, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_add_epi64_m933B5BB403BC3F8C87A181E82BFB84BE54DADFD8 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_mul_epu32_mD1D7E061EBB05CA4709403A35241F524EDFD0EC1 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_slli_epi64_m5D8306E7D319B0967DC6B094250E6EA269619C30 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_srli_epi64_m2F0E67DEF8DD4F887F5B49860D00C873756F2709 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_shuffle_epi32_m7A4849A4B2D4552C8CFE78EDC823D430FC3C3779 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980 (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalEmptyOrNullString_mA7E06E9C8BEF97EC745F7DE392C854F5F5B49999_inline (String_t* ___0_s, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_managedSpanWrapper, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 MemoryExtensions_AsSpan_m0EB07912D71097A8B05F586158966837F5C3DB38_inline (String_t* ___0_text, const RuntimeMethod* method) ;
@@ -4380,10 +1231,12 @@ inline void ReadOnlySpan_1__ctor_m0152E50B40750679B83FF9F30CA539FFBB98EEE8_inlin
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mDADEB9C6C7A820738A5D93EA963473E0B9B44026 (EmbeddedAttribute_t41716FCE29A1A997F9A0D54F8E4E99D73B7F117A* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		return;
 	}
 }
@@ -4395,10 +1248,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mDADEB9C6C7A8207
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mAD199F9531D8AA8A542C8A2F5EF2D09030383A32 (RefSafetyRulesAttribute_tE15C0E4D7289DDCEAE1D7846ED5FA33631325235* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		int32_t L_0 = ___0_p;
 		__this->___Version = L_0;
 		return;
@@ -4412,10 +1267,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mAD199F953
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __UnityModuleInitialization_Initialize_mEE2ACAEF44640A52E5C672E62D6A88EFDE721BA2 (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:8>
 		BurstCompilerService_Unity_Burst_LowLevel_BurstCompilerService_ClearCacheBetweenCodeLoads_RegisterLifecycleMethod_mE4BF757540209DBE791A47B5BC64F613673EE725(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.ModuleInitialization.ModuleInitializationCodeGenerator/UnityModuleInitialization.generated.cs:9>
 		return;
 	}
 }
@@ -4451,25 +1309,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __UnityModuleInitialization_Initialize_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_FloatMode_mD3DFDBBBE47A2E177F2D0764CD8F4F594B224047 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:121>
 		int32_t L_0 = ___0_value;
 		__this->___U3CFloatModeU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 90698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_FloatPrecision_m51910AF7BA7B527BF0B12F5634B5C187B384EC25 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:130>
 		int32_t L_0 = ___0_value;
 		__this->___U3CFloatPrecisionU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 90699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_CompileSynchronously_mB5EDE71C1B8820D3ECF853F4448970E239C04720 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:141>
 		bool L_0 = ___0_value;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -4478,9 +1342,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_CompileSynchro
 		return;
 	}
 }
+// Method Definition Index: 90700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_DisableSafetyChecks_mC59260A30D53202FCADB79548C0DF7868794A2FB (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:173>
 		bool L_0 = ___0_value;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -4489,38 +1355,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_DisableSafetyC
 		return;
 	}
 }
+// Method Definition Index: 90701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_OptimizeFor_mA72C8C5110B44CBFE7EB483EFF86B340D3E9106B (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:199>
 		int32_t L_0 = ___0_value;
 		__this->___U3COptimizeForU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 90702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_Options_m0210E524B7FE44CDD4A4030AFE0BB4586B9E39A9 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:201>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___0_value;
 		__this->___U3COptionsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3COptionsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 90703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute__ctor_m008E06219AB42305C40B9B130074718859EB3551 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, const RuntimeMethod* method) 
 {
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:215>
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:217>
 		return;
 	}
 }
+// Method Definition Index: 90704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute__ctor_mEA04C0EB3B2E2F268E438E8324DAF141AB9FC478 (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_floatPrecision, int32_t ___1_floatMode, const RuntimeMethod* method) 
 {
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:233>
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:235>
 		int32_t L_0 = ___1_floatMode;
 		BurstCompileAttribute_set_FloatMode_mD3DFDBBBE47A2E177F2D0764CD8F4F594B224047_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:236>
 		int32_t L_1 = ___0_floatPrecision;
 		BurstCompileAttribute_set_FloatPrecision_m51910AF7BA7B527BF0B12F5634B5C187B384EC25_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:237>
 		return;
 	}
 }
@@ -4532,6 +1410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompileAttribute__ctor_mEA04C0EB3B2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4544,6 +1423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompiler_get_IsEnabled_m20E5AC4B35E
 	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
 	CHECKED_LOCAL(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:179>
 		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0 = ((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->____IsEnabled;
 		if (!L_0)
@@ -4562,6 +1442,7 @@ IL_000d:
 		return (bool)0;
 	}
 }
+// Method Definition Index: 90707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mF64F58440FAD34F65750AAF482F45E3F7C2D1B3C (RuntimeObject* ___0_delegateObj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4573,6 +1454,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mF64F58440FAD34F6
 	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
 	Delegate_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:398>
 		RuntimeObject* L_0 = ___0_delegateObj;
 		if (((Delegate_t*)IsInstClass((RuntimeObject*)L_0, Delegate_t_il2cpp_TypeInfo_var)))
 		{
@@ -4580,6 +1462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mF64F58440FAD34F6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:398>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC13C026731BF574915EF781C5CC709D179D7F4C7)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8AC6E2C9E3B0B89CE7829E6FE9748CF10C25C407)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mF64F58440FAD34F65750AAF482F45E3F7C2D1B3C_RuntimeMethod_var)));
@@ -4587,8 +1470,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mF64F58440FAD34F6
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:399>
 		RuntimeObject* L_2 = ___0_delegateObj;
 		V_0 = ((Delegate_t*)CastclassClass((RuntimeObject*)L_2, Delegate_t_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:400>
 		Delegate_t* L_3 = V_0;
 		Delegate_t* L_4 = V_0;
 		NullCheck(L_4);
@@ -4596,10 +1481,11 @@ IL_0018:
 		L_5 = Delegate_get_Method_mB684A7525653DFE0EFC35E58449E1FC8E2A9F019(L_4, NULL);
 		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		void* L_6;
-		L_6 = BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC(L_3, L_5, NULL);
+		L_6 = BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC((RuntimeObject*)L_3, L_5, NULL);
 		return L_6;
 	}
 }
+// Method Definition Index: 90708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC (RuntimeObject* ___0_delegateObj, MethodInfo_t* ___1_methodInfo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4628,6 +1514,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mBFACF2C17E76D35D
 	RuntimeObject* V_4 = NULL;
 	String_t* V_5 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:405>
 		RuntimeObject* L_0 = ___0_delegateObj;
 		if (L_0)
 		{
@@ -4635,6 +1522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mBFACF2C17E76D35D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:405>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8AC6E2C9E3B0B89CE7829E6FE9748CF10C25C407)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4642,25 +1530,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompiler_Compile_mBFACF2C17E76D35D
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:407>
 		RuntimeObject* L_2 = ___0_delegateObj;
 		NullCheck(L_2);
 		Type_t* L_3;
 		L_3 = il2cpp_codegen_object_get_type(L_2);
 		NullCheck(L_3);
 		bool L_4;
-		L_4 = VirtualFuncInvoker0< bool >::Invoke(40, L_3);
+		L_4 = VirtualFuncInvoker0< bool >::Invoke(41, L_3);
 		if (!L_4)
 		{
 			goto IL_0031;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:409>
 		RuntimeObject* L_5 = ___0_delegateObj;
 		NullCheck(L_5);
 		Type_t* L_6;
 		L_6 = il2cpp_codegen_object_get_type(L_5);
 		String_t* L_7;
-		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCB10577699DFF2E53EAEE7AF1A6306F8D8F38230)), L_6, NULL);
+		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCB10577699DFF2E53EAEE7AF1A6306F8D8F38230)), (RuntimeObject*)L_6, NULL);
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_8 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_8, L_7, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4668,19 +1558,21 @@ IL_000e:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:411>
 		MethodInfo_t* L_9 = ___1_methodInfo;
-		NullCheck(L_9);
+		NullCheck((MethodBase_t*)L_9);
 		bool L_10;
-		L_10 = MethodBase_get_IsStatic_mD2921396167EC4F99E2ADC46C39CCCEC3CD0E16E(L_9, NULL);
+		L_10 = MethodBase_get_IsStatic_mD2921396167EC4F99E2ADC46C39CCCEC3CD0E16E((MethodBase_t*)L_9, NULL);
 		if (L_10)
 		{
 			goto IL_004a;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:413>
 		MethodInfo_t* L_11 = ___1_methodInfo;
 		String_t* L_12;
-		L_12 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral85F734AB4B70F85FBE3AD2752128D17420A8753B)), L_11, NULL);
+		L_12 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral85F734AB4B70F85FBE3AD2752128D17420A8753B)), (RuntimeObject*)L_11, NULL);
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_13 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_13, L_12, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_13, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4688,19 +1580,21 @@ IL_0031:
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:415>
 		MethodInfo_t* L_14 = ___1_methodInfo;
-		NullCheck(L_14);
+		NullCheck((MethodBase_t*)L_14);
 		bool L_15;
-		L_15 = VirtualFuncInvoker0< bool >::Invoke(25, L_14);
+		L_15 = VirtualFuncInvoker0< bool >::Invoke(27, (MethodBase_t*)L_14);
 		if (!L_15)
 		{
 			goto IL_0063;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:417>
 		MethodInfo_t* L_16 = ___1_methodInfo;
 		String_t* L_17;
-		L_17 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7AD6BA121E4A8420E000A0297BE2958650057EEB)), L_16, NULL);
+		L_17 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7AD6BA121E4A8420E000A0297BE2958650057EEB)), (RuntimeObject*)L_16, NULL);
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_18 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_18, L_17, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4708,11 +1602,14 @@ IL_004a:
 
 IL_0063:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:421>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:422>
 		V_1 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:423>
 		MethodInfo_t* L_19 = ___1_methodInfo;
 		RuntimeObject* L_20;
-		L_20 = CustomAttributeExtensions_GetCustomAttributes_m2851556A37AAF9A808EFB2C603D11E48635FA785(L_19, NULL);
+		L_20 = CustomAttributeExtensions_GetCustomAttributes_m2851556A37AAF9A808EFB2C603D11E48635FA785((MemberInfo_t*)L_19, NULL);
 		NullCheck(L_20);
 		RuntimeObject* L_21;
 		L_21 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IEnumerable_1_tF5487DDC9BFE72D77C0A279762BD5851F02B4F03_il2cpp_TypeInfo_var, L_20);
@@ -4751,16 +1648,18 @@ IL_00c3:
 
 IL_0076_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:423>
 				RuntimeObject* L_24 = V_4;
 				NullCheck(L_24);
 				Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* L_25;
 				L_25 = InterfaceFuncInvoker0< Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* >::Invoke(0, IEnumerator_1_tE3FBD2D20AA88C9A0F855ADC37B0F385A3ADC2C1_il2cpp_TypeInfo_var, L_24);
-				NullCheck(L_25);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:425>
+				NullCheck((RuntimeObject*)L_25);
 				Type_t* L_26;
-				L_26 = il2cpp_codegen_object_get_type(L_25);
-				NullCheck(L_26);
+				L_26 = il2cpp_codegen_object_get_type((RuntimeObject*)L_25);
+				NullCheck((MemberInfo_t*)L_26);
 				String_t* L_27;
-				L_27 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_26);
+				L_27 = VirtualFuncInvoker0< String_t* >::Invoke(8, (MemberInfo_t*)L_26);
 				V_5 = L_27;
 				String_t* L_28 = V_5;
 				bool L_29;
@@ -4785,17 +1684,21 @@ IL_0076_1:
 
 IL_00a7_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:428>
 				V_1 = (bool)1;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:429>
 				goto IL_00ad_1;
 			}
 
 IL_00ab_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:432>
 				V_0 = (bool)1;
 			}
 
 IL_00ad_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:423>
 				RuntimeObject* L_32 = V_4;
 				NullCheck(L_32);
 				bool L_33;
@@ -4821,6 +1724,7 @@ IL_00ad_1:
 
 IL_00c4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:436>
 		bool L_34 = V_0;
 		if (L_34)
 		{
@@ -4835,28 +1739,33 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:438>
 		MethodInfo_t* L_36 = ___1_methodInfo;
 		String_t* L_37;
-		L_37 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral4BCE0A6A775CEDDE2F72825B7D364029086B76D3, L_36, NULL);
+		L_37 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral4BCE0A6A775CEDDE2F72825B7D364029086B76D3, (RuntimeObject*)L_36, NULL);
 		Debug_LogWarning_m3DD7B93DF977FC792633C5821D2870381B94D249(L_37, NULL);
 	}
 
 IL_00da:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:449>
 		RuntimeObject* L_38 = ___0_delegateObj;
 		V_3 = ((Delegate_t*)IsInstClass((RuntimeObject*)L_38, Delegate_t_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:480>
 		MethodInfo_t* L_39 = ___1_methodInfo;
 		CHECKED_LOCAL_INIT(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit,(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_40;
-		L_40 = BurstCompilerOptions_HasBurstCompileAttribute_m33D637AD44900B97A7874AF69456E4352C1E2D71(L_39, NULL);
+		L_40 = BurstCompilerOptions_HasBurstCompileAttribute_m33D637AD44900B97A7874AF69456E4352C1E2D71((MemberInfo_t*)L_39, NULL);
 		if (!L_40)
 		{
 			goto IL_012a;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:482>
 		uintptr_t L_41 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = (void*)L_41;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:484>
 		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* L_42 = ((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->___Options;
 		NullCheck(L_42);
@@ -4876,10 +1785,12 @@ IL_00da:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:486>
 		RuntimeObject* L_45 = ___0_delegateObj;
 		String_t* L_46 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		int32_t L_47;
 		L_47 = BurstCompilerService_CompileAsyncDelegateMethod_mBA2CC9173C2B5D5E7A34F82D45FFA8ED8D044BCC(L_45, L_46, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:487>
 		void* L_48;
 		L_48 = BurstCompilerService_GetAsyncCompiledAsyncDelegateMethod_m01D6DED81167EEDAB3E556388CE397DCE9889B1E(L_47, NULL);
 		V_2 = L_48;
@@ -4887,6 +1798,7 @@ IL_00da:
 
 IL_0110:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:490>
 		void* L_49 = V_2;
 		uintptr_t L_50 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_49) == ((uintptr_t)L_50))))
@@ -4895,9 +1807,11 @@ IL_0110:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:493>
 		Delegate_t* L_51 = V_3;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_52;
-		L_52 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_51, NULL);
+		L_52 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D((RuntimeObject*)L_51, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:500>
 		Delegate_t* L_53 = V_3;
 		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_54;
@@ -4910,9 +1824,10 @@ IL_0110:
 
 IL_012a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:506>
 		MethodInfo_t* L_56 = ___1_methodInfo;
 		String_t* L_57;
-		L_57 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral16764301FDE0B2444923BB6CE0B9B7F315E4DB64)), L_56, NULL);
+		L_57 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral16764301FDE0B2444923BB6CE0B9B7F315E4DB64)), (RuntimeObject*)L_56, NULL);
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_58 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_58, L_57, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_58, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4920,6 +1835,7 @@ IL_012a:
 
 IL_013b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:512>
 		void* L_59 = V_2;
 		uintptr_t L_60 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_59) == ((uintptr_t)L_60))))
@@ -4928,9 +1844,10 @@ IL_013b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:514>
 		MethodInfo_t* L_61 = ___1_methodInfo;
 		String_t* L_62;
-		L_62 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral17490A99BE5820911E7C397A415006E24720C376)), L_61, NULL);
+		L_62 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral17490A99BE5820911E7C397A415006E24720C376)), (RuntimeObject*)L_61, NULL);
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_63 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_63, L_62, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_63, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompiler_Compile_mBFACF2C17E76D35DBFCBB579799239F166ED10EC_RuntimeMethod_var)));
@@ -4938,16 +1855,20 @@ IL_013b:
 
 IL_0151:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:519>
 		void* L_64 = V_2;
 		return L_64;
 	}
 }
+// Method Definition Index: 90709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompiler_DummyMethod_m9EA1C3E0ED3A425837485D851AE31A8586DB9920 (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:939>
 		return;
 	}
 }
+// Method Definition Index: 90710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompiler__cctor_m471B26AB88D87B9C27702A81DBB074AD45999734 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4960,10 +1881,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompiler__cctor_m471B26AB88D87B9C27
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:185>
 		BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* L_0 = (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D*)il2cpp_codegen_object_new(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var);
 		BurstCompilerOptions__ctor_m04EAF7189F35896254CA6DBF65702F47AA2674C4(L_0, (bool)1, NULL);
 		((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->___Options = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->___Options), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:934>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_2;
@@ -4993,6 +1916,7 @@ extern "C" int32_t CDECL ReversePInvokeWrapper_BurstCompilerHelper_IsBurstEnable
 
 	return static_cast<int32_t>(returnValue);
 }
+// Method Definition Index: 90711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerHelper_IsBurstEnabled_mC2CE69BA880DB5A9980580DF02F209ADC821695C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5004,34 +1928,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerHelper_IsBurstEnabled_mC2CE
 	CHECKED_LOCAL(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticInit);
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:956>
 		V_0 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:957>
 		CHECKED_LOCAL_INIT(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticInit,(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstCompilerHelper_DiscardedMethod_m9CE28DBE9515D43D1F25EABF1361CDCF76011EAA((&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:958>
 		bool L_0 = V_0;
 		return L_0;
 	}
 }
+// Method Definition Index: 90712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerHelper_DiscardedMethod_m9CE28DBE9515D43D1F25EABF1361CDCF76011EAA (bool* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:964>
 		bool* L_0 = ___0_value;
 		*(((int8_t*)L_0)) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:965>
 		return;
 	}
 }
+// Method Definition Index: 90713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerHelper_IsCompiledByBurst_m8E563561693D6AB7FE06B9A0C9A4A046BC222FE9 (Delegate_t* ___0_del, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:969>
 		Delegate_t* L_0 = ___0_del;
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		int32_t L_2;
-		L_2 = BurstCompilerService_CompileAsyncDelegateMethod_mBA2CC9173C2B5D5E7A34F82D45FFA8ED8D044BCC(L_0, L_1, NULL);
+		L_2 = BurstCompilerService_CompileAsyncDelegateMethod_mBA2CC9173C2B5D5E7A34F82D45FFA8ED8D044BCC((RuntimeObject*)L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:971>
 		void* L_3;
 		L_3 = BurstCompilerService_GetAsyncCompiledAsyncDelegateMethod_m01D6DED81167EEDAB3E556388CE397DCE9889B1E(L_2, NULL);
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((((int32_t)((((intptr_t)L_3) == ((intptr_t)L_4))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 90714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerHelper__cctor_m0C2D7A80B05753A80DBC7C67998D948067F1FB0C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5043,13 +1977,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerHelper__cctor_m0C2D7A80B057
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:950>
 		IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5* L_0 = (IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5*)il2cpp_codegen_object_new(IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5_il2cpp_TypeInfo_var);
 		IsBurstEnabledDelegate__ctor_mD51149821405F43677350B4CB66BC9F48D84EB87(L_0, NULL, (intptr_t)((void*)BurstCompilerHelper_IsBurstEnabled_mC2CE69BA880DB5A9980580DF02F209ADC821695C_RuntimeMethod_var), NULL);
 		((BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_il2cpp_TypeInfo_var))->___IsBurstEnabledImpl = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_il2cpp_TypeInfo_var))->___IsBurstEnabledImpl), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:977>
 		IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5* L_1 = ((BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_il2cpp_TypeInfo_var))->___IsBurstEnabledImpl;
 		bool L_2;
-		L_2 = BurstCompilerHelper_IsCompiledByBurst_m8E563561693D6AB7FE06B9A0C9A4A046BC222FE9(L_1, NULL);
+		L_2 = BurstCompilerHelper_IsCompiledByBurst_m8E563561693D6AB7FE06B9A0C9A4A046BC222FE9((Delegate_t*)L_1, NULL);
 		((BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerHelper_tBB8EDBE020B273D4FD292F992F726B072FB52E46_il2cpp_TypeInfo_var))->___IsBurstGenerated = L_2;
 		return;
 	}
@@ -5088,8 +2024,10 @@ IL2CPP_EXTERN_C  bool DelegatePInvokeWrapper_IsBurstEnabledDelegate_tFCC7EC72879
 
 	return static_cast<bool>(returnValue);
 }
+// Method Definition Index: 90715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IsBurstEnabledDelegate__ctor_mD51149821405F43677350B4CB66BC9F48D84EB87 (IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -5121,8 +2059,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IsBurstEnabledDelegate__ctor_mD511498214
 	}
 	__this->___extra_arg = (intptr_t)IsBurstEnabledDelegate_Invoke_m0EFB0ED0696D474E76DAEAFF37FF1E7EE260A3BB_Multicast;
 }
+// Method Definition Index: 90716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IsBurstEnabledDelegate_Invoke_m0EFB0ED0696D474E76DAEAFF37FF1E7EE260A3BB (IsBurstEnabledDelegate_tFCC7EC7287956E81CE0828CA2FBFFB397F0BC0E5* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
@@ -5134,9 +2074,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IsBurstEnabledDelegate_Invoke_m0EFB0ED06
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MethodInfo_t* FakeDelegate_get_Method_m349AF1AA324DDD47BE1740026A483AD13267B91E (FakeDelegate_tAFD10E5EBD93F04FBF9C164DC260F586542BD2AA* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompiler.cs:996>
 		MethodInfo_t* L_0 = __this->___U3CMethodU3Ek__BackingField;
 		return L_0;
 	}
@@ -5149,6 +2091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MethodInfo_t* FakeDelegate_get_Method_m349AF1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_ForceDisableBurstCompilation_m0409020E8A24E6DC6E980915E2555AF33743CCF7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5159,6 +2102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_ForceDisableBur
 	}
 	CHECKED_LOCAL(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:330>
 		CHECKED_LOCAL_INIT(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit,(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0 = ((BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var))->___IsSecondaryUnityProcess;
 		if (L_0)
@@ -5177,31 +2121,42 @@ IL_000d:
 		return (bool)1;
 	}
 }
+// Method Definition Index: 90719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions__ctor_m04EAF7189F35896254CA6DBF65702F47AA2674C4 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, bool ___0_isGlobal, const RuntimeMethod* method) 
 {
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:350>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:358>
 		bool L_0 = ___0_isGlobal;
 		__this->___U3CIsGlobalU3Ek__BackingField = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:360>
 		BurstCompilerOptions_set_EnableBurstCompilation_m5D17141E242FC4414C55B3397F4D4D774A7CB900(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:361>
 		BurstCompilerOptions_set_EnableBurstSafetyChecks_m0B3BB88AA19287D1B52DA2D92FED3EA02AD73DEC(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:369>
 		return;
 	}
 }
+// Method Definition Index: 90720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_IsGlobal_m04F0F92F718D2835251288A790AE8E1F497652AA (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:374>
 		bool L_0 = __this->___U3CIsGlobalU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 90721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_EnableBurstCompilation_m84315C6A223375A16B0322C4F1290F8A730C3868 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:389>
 		bool L_0 = __this->____enableBurstCompilation;
 		return L_0;
 	}
 }
+// Method Definition Index: 90722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstCompilation_m5D17141E242FC4414C55B3397F4D4D774A7CB900 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5216,6 +2171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstComp
 	int32_t G_B5_0 = 0;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:393>
 		bool L_0;
 		L_0 = BurstCompilerOptions_get_IsGlobal_m04F0F92F718D2835251288A790AE8E1F497652AA_inline(__this, NULL);
 		if (!L_0)
@@ -5233,76 +2189,97 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstComp
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:393>
 		___0_value = (bool)0;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:395>
 		bool L_2 = __this->____enableBurstCompilation;
 		bool L_3 = ___0_value;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:397>
 		bool L_4 = ___0_value;
 		__this->____enableBurstCompilation = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:400>
 		bool L_5;
 		L_5 = BurstCompilerOptions_get_IsGlobal_m04F0F92F718D2835251288A790AE8E1F497652AA_inline(__this, NULL);
 		if (!L_5)
 		{
 			G_B5_0 = ((((int32_t)((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-			goto IL_0033;
+			goto IL_0039;
 		}
 		G_B4_0 = ((((int32_t)((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:419>
 		bool L_6 = ___0_value;
 		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->____IsEnabled = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:421>
+		bool L_7 = ___0_value;
+		BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C(L_7, NULL);
 		G_B5_0 = G_B4_0;
 	}
 
-IL_0033:
+IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:425>
 		if (!G_B5_0)
 		{
-			goto IL_003b;
+			goto IL_0041;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:427>
 		BurstCompilerOptions_OnOptionsChanged_mAE3F7E9329F744D6E752B0C2DF35D76BE73D4464(__this, NULL);
 	}
 
-IL_003b:
+IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:429>
 		return;
 	}
 }
+// Method Definition Index: 90723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_set_EnableBurstSafetyChecks_m0B3BB88AA19287D1B52DA2D92FED3EA02AD73DEC (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:460>
 		bool L_0 = __this->____enableBurstSafetyChecks;
 		bool L_1 = ___0_value;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:462>
 		bool L_2 = ___0_value;
 		__this->____enableBurstSafetyChecks = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:463>
 		if (!((((int32_t)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0))
 		{
 			goto IL_0021;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:465>
 		BurstCompilerOptions_OnOptionsChanged_mAE3F7E9329F744D6E752B0C2DF35D76BE73D4464(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:466>
 		BurstCompilerOptions_MaybeTriggerRecompilation_mB019091C9647A4406D0106B4C79C6CA50B49D0F0(__this, NULL);
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:468>
 		return;
 	}
 }
+// Method Definition Index: 90724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* BurstCompilerOptions_get_OptionsChanged_m8BB1CE7D1D6C0C6065DDDC65BF6EC28E31828BE0 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:577>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___U3COptionsChangedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 90725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_TryGetAttribute_m30C3A21614EEB1D2345EB7ABE26CC2BFCFCD533E (MemberInfo_t* ___0_member, BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735** ___1_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5313,9 +2290,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_TryGetAttribute_m30
 	}
 	CHECKED_LOCAL(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:598>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735** L_0 = ___1_attribute;
 		*(((RuntimeObject**)L_0)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_0), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:600>
 		MemberInfo_t* L_1 = ___0_member;
 		bool L_2;
 		L_2 = MemberInfo_op_Equality_m4B4F1AF29C9361D125F6D7FAB3D227ED3FECE685(L_1, (MemberInfo_t*)NULL, NULL);
@@ -5325,11 +2304,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_TryGetAttribute_m30
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:602>
 		return (bool)0;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:606>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735** L_3 = ___1_attribute;
 		MemberInfo_t* L_4 = ___0_member;
 		CHECKED_LOCAL_INIT(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit,(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -5337,6 +2318,7 @@ IL_000e:
 		L_5 = BurstCompilerOptions_GetBurstCompileAttribute_m31EA507F18A9ADDBB6F2A9C19B3BDAFA9229E5A3(L_4, NULL);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_5);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:607>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735** L_6 = ___1_attribute;
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_7 = *(L_6);
 		if (L_7)
@@ -5345,14 +2327,17 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:609>
 		return (bool)0;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:612>
 		return (bool)1;
 	}
 }
+// Method Definition Index: 90726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* BurstCompilerOptions_GetBurstCompileAttribute_m31EA507F18A9ADDBB6F2A9C19B3BDAFA9229E5A3 (MemberInfo_t* ___0_memberInfo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5380,10 +2365,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BurstCompileAttribute_tC5073AAD2F6466A5EEBC9D
 	BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* V_4 = NULL;
 	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* V_5 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:632>
 		MemberInfo_t* L_0 = ___0_memberInfo;
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_1;
 		L_1 = CustomAttributeExtensions_GetCustomAttribute_TisBurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735_m066492ECDDCAAC8F70AE72DD608CDD5AFBF1545E(L_0, CustomAttributeExtensions_GetCustomAttribute_TisBurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735_m066492ECDDCAAC8F70AE72DD608CDD5AFBF1545E_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:633>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_2 = V_0;
 		if (!L_2)
 		{
@@ -5391,12 +2378,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BurstCompileAttribute_tC5073AAD2F6466A5EEBC9D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:635>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_3 = V_0;
 		return L_3;
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:638>
 		MemberInfo_t* L_4 = ___0_memberInfo;
 		RuntimeObject* L_5;
 		L_5 = CustomAttributeExtensions_GetCustomAttributes_m2851556A37AAF9A808EFB2C603D11E48635FA785(L_4, NULL);
@@ -5438,18 +2427,21 @@ IL_00d1:
 
 IL_001d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:638>
 				RuntimeObject* L_9 = V_1;
 				NullCheck(L_9);
 				Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* L_10;
 				L_10 = InterfaceFuncInvoker0< Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* >::Invoke(0, IEnumerator_1_tE3FBD2D20AA88C9A0F855ADC37B0F385A3ADC2C1_il2cpp_TypeInfo_var, L_9);
-				NullCheck(L_10);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:640>
+				NullCheck((RuntimeObject*)L_10);
 				Type_t* L_11;
-				L_11 = il2cpp_codegen_object_get_type(L_10);
+				L_11 = il2cpp_codegen_object_get_type((RuntimeObject*)L_10);
 				V_2 = L_11;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:642>
 				Type_t* L_12 = V_2;
 				NullCheck(L_12);
 				String_t* L_13;
-				L_13 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_12);
+				L_13 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_12);
 				bool L_14;
 				L_14 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_13, _stringLiteralBEE03BDA1448C10795E764222E36CC6226EECA1A, NULL);
 				if (!L_14)
@@ -5458,9 +2450,11 @@ IL_001d_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:644>
 				List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 				List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_15, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
 				V_3 = L_15;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:646>
 				BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_16 = (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735*)il2cpp_codegen_object_new(BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735_il2cpp_TypeInfo_var);
 				BurstCompileAttribute__ctor_mEA04C0EB3B2E2F268E438E8324DAF141AB9FC478(L_16, 0, 0, NULL);
 				BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_17 = L_16;
@@ -5479,10 +2473,11 @@ IL_001d_1:
 
 IL_005f_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:658>
 				Type_t* L_21 = V_2;
 				NullCheck(L_21);
 				String_t* L_22;
-				L_22 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_21);
+				L_22 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_21);
 				bool L_23;
 				L_23 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_22, _stringLiteral254BFB4048DFFA4802D5BB90D1DC360FC3ACBB38, NULL);
 				if (L_23)
@@ -5494,7 +2489,7 @@ IL_005f_1:
 				Type_t* L_24 = V_2;
 				NullCheck(L_24);
 				String_t* L_25;
-				L_25 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_24);
+				L_25 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_24);
 				bool L_26;
 				L_26 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_25, _stringLiteralD3F0FDAE71133B9BF16858FF004D87C3B396A932, NULL);
 				if (L_26)
@@ -5506,7 +2501,7 @@ IL_005f_1:
 				Type_t* L_27 = V_2;
 				NullCheck(L_27);
 				String_t* L_28;
-				L_28 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_27);
+				L_28 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_27);
 				bool L_29;
 				L_29 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_28, _stringLiteral94EE69212742BFD239103CA73396AEE5B4021ECD, NULL);
 				if (!L_29)
@@ -5517,9 +2512,11 @@ IL_005f_1:
 
 IL_0095_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:662>
 				List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_30 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 				List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_30, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
 				V_5 = L_30;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:664>
 				BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_31 = (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735*)il2cpp_codegen_object_new(BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735_il2cpp_TypeInfo_var);
 				BurstCompileAttribute__ctor_mEA04C0EB3B2E2F268E438E8324DAF141AB9FC478(L_31, 0, 0, NULL);
 				BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_32 = L_31;
@@ -5538,6 +2535,7 @@ IL_0095_1:
 
 IL_00bb_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:638>
 				RuntimeObject* L_36 = V_1;
 				NullCheck(L_36);
 				bool L_37;
@@ -5563,15 +2561,18 @@ IL_00bb_1:
 
 IL_00d2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:672>
 		return (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735*)NULL;
 	}
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:673>
 		BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* L_38 = V_4;
 		return L_38;
 	}
 }
+// Method Definition Index: 90727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_HasBurstCompileAttribute_m33D637AD44900B97A7874AF69456E4352C1E2D71 (MemberInfo_t* ___0_member, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5583,6 +2584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_HasBurstCompileAttr
 	CHECKED_LOCAL(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit);
 	BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:677>
 		MemberInfo_t* L_0 = ___0_member;
 		bool L_1;
 		L_1 = MemberInfo_op_Equality_m4B4F1AF29C9361D125F6D7FAB3D227ED3FECE685(L_0, (MemberInfo_t*)NULL, NULL);
@@ -5592,6 +2594,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_HasBurstCompileAttr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:677>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4784CA4E159D86F8767CCC55143536AF34801074)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BurstCompilerOptions_HasBurstCompileAttribute_m33D637AD44900B97A7874AF69456E4352C1E2D71_RuntimeMethod_var)));
@@ -5599,6 +2602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompilerOptions_HasBurstCompileAttr
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:679>
 		MemberInfo_t* L_3 = ___0_member;
 		CHECKED_LOCAL_INIT(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticInit,(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -5606,11 +2610,13 @@ IL_0014:
 		return L_4;
 	}
 }
+// Method Definition Index: 90728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_OnOptionsChanged_mAE3F7E9329F744D6E752B0C2DF35D76BE73D4464 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:814>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0;
 		L_0 = BurstCompilerOptions_get_OptionsChanged_m8BB1CE7D1D6C0C6065DDDC65BF6EC28E31828BE0_inline(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
@@ -5629,15 +2635,19 @@ IL_000b:
 	{
 		NullCheck(G_B2_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:815>
 		return;
 	}
 }
+// Method Definition Index: 90729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions_MaybeTriggerRecompilation_mB019091C9647A4406D0106B4C79C6CA50B49D0F0 (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:825>
 		return;
 	}
 }
+// Method Definition Index: 90730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions__cctor_m6D7ADBD01216E559A874FB4B1243D2BC9620F8BD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5656,6 +2666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions__cctor_m6D7ADBD0121
 	String_t* V_2 = NULL;
 	String_t* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:832>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0;
 		L_0 = Environment_GetCommandLineArgs_mD29CFA1CD3C84F9BD91152E70302E908114A831D(NULL);
 		V_0 = L_0;
@@ -5665,14 +2676,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerOptions__cctor_m6D7ADBD0121
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:832>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		String_t* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:834>
 		String_t* L_5 = V_2;
 		V_3 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:835>
 		String_t* L_6 = V_2;
 		NullCheck(L_6);
 		bool L_7;
@@ -5683,6 +2697,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:837>
 		String_t* L_8 = V_2;
 		NullCheck(L_8);
 		String_t* L_9;
@@ -5693,6 +2708,7 @@ IL_000a:
 
 IL_0027:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:839>
 		String_t* L_10 = V_2;
 		NullCheck(L_10);
 		bool L_11;
@@ -5703,6 +2719,7 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:841>
 		String_t* L_12 = V_2;
 		NullCheck(L_12);
 		String_t* L_13;
@@ -5744,12 +2761,15 @@ IL_003c:
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:852>
 		((BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var))->____forceDisableBurstCompilation = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:853>
 		goto IL_0073;
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:855>
 		((BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_il2cpp_TypeInfo_var))->___ForceBurstCompilationSynchronously = (bool)1;
 	}
 
@@ -5761,6 +2781,7 @@ IL_0073:
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:832>
 		int32_t L_21 = V_1;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = V_0;
 		NullCheck(L_22);
@@ -5771,6 +2792,7 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:859>
 		return;
 	}
 }
@@ -5782,6 +2804,7 @@ IL_0077:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t BurstRuntime_HashStringWithFNV1A64_mB99A3F00B50E38FE98BAD95DC4268387AC1FD933 (String_t* ___0_text, const RuntimeMethod* method) 
 {
 	uint64_t V_0 = 0;
@@ -5789,7 +2812,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t BurstRuntime_HashStringWithFNV1A64_mB
 	int32_t V_2 = 0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:92>
 		V_0 = ((int64_t)-3750763034362895579LL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:94>
 		String_t* L_0 = ___0_text;
 		V_1 = L_0;
 		V_2 = 0;
@@ -5798,17 +2823,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t BurstRuntime_HashStringWithFNV1A64_mB
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:94>
 		String_t* L_1 = V_1;
 		int32_t L_2 = V_2;
 		NullCheck(L_1);
 		Il2CppChar L_3;
 		L_3 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_1, L_2, NULL);
 		V_3 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:96>
 		uint64_t L_4 = V_0;
 		Il2CppChar L_5 = V_3;
 		uint8_t L_6 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_5&((int32_t)255))),NULL));
 		uint64_t L_7 = (il2cpp_codegen_conv<uint64_t,uint8_t,int32_t,false,false>(L_6,NULL));
 		V_0 = ((int64_t)il2cpp_codegen_multiply(((int64_t)1099511628211LL), ((int64_t)((int64_t)L_4^(int64_t)L_7))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:97>
 		uint64_t L_8 = V_0;
 		Il2CppChar L_9 = V_3;
 		uint8_t L_10 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_9>>8)),NULL));
@@ -5820,6 +2848,7 @@ IL_0010:
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:94>
 		int32_t L_13 = V_2;
 		String_t* L_14 = V_1;
 		NullCheck(L_14);
@@ -5831,22 +2860,27 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:100>
 		uint64_t L_16 = V_0;
 		return (int64_t)L_16;
 	}
 }
+// Method Definition Index: 90733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstRuntime_RuntimeLog_mBDB9DB7DF0AC27C9DF65204B12FF9D19DC91318D (uint8_t* ___0_message, int32_t ___1_logType, uint8_t* ___2_fileName, int32_t ___3_lineNumber, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:152>
 		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
 		int32_t L_1 = ___1_logType;
 		uint8_t* L_2 = ___0_message;
 		uint8_t* L_3 = ___2_fileName;
 		int32_t L_4 = ___3_lineNumber;
 		BurstCompilerService_RuntimeLog_m6AF51F93F64B2888F5A8F28DDCA81723CF2D0B2B((void*)L_0, L_1, L_2, L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:153>
 		return;
 	}
 }
+// Method Definition Index: 90734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstRuntime_PreventRequiredAttributeStrip_m7BC1CA068FD4BF9BD24DD5A9DCED740209FEFFE9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5858,22 +2892,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstRuntime_PreventRequiredAttributeStr
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:174>
 		BurstDiscardAttribute_tFD6040CDC21DC75DE6457CA5E7686375C8426157* L_0 = (BurstDiscardAttribute_tFD6040CDC21DC75DE6457CA5E7686375C8426157*)il2cpp_codegen_object_new(BurstDiscardAttribute_tFD6040CDC21DC75DE6457CA5E7686375C8426157_il2cpp_TypeInfo_var);
 		BurstDiscardAttribute__ctor_m4560DDB0821067081A9A4AE7AF8B90BD3407A7A6(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:177>
 		ConditionalAttribute_tBBDC0DB2EEFFA35C6A2802ADF484A1BD5B400BE0* L_1 = (ConditionalAttribute_tBBDC0DB2EEFFA35C6A2802ADF484A1BD5B400BE0*)il2cpp_codegen_object_new(ConditionalAttribute_tBBDC0DB2EEFFA35C6A2802ADF484A1BD5B400BE0_il2cpp_TypeInfo_var);
 		ConditionalAttribute__ctor_m948BC90599397308C76C433D98236C3BD81BF27F(L_1, _stringLiteral7EAAC6CF31A5C9BD93736FBA006E9BA2CA274A12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:178>
 		return;
 	}
 }
+// Method Definition Index: 90735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstRuntime_Log_m1668CDAD14DB90EC619567AF38343EB727CB9C8E (uint8_t* ___0_message, int32_t ___1_logType, uint8_t* ___2_fileName, int32_t ___3_lineNumber, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:203>
 		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
 		int32_t L_1 = ___1_logType;
 		uint8_t* L_2 = ___0_message;
 		intptr_t L_3 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
 		int32_t L_4 = ___3_lineNumber;
 		BurstCompilerService_Log_m239CB5D912F4EAAE5EC7AE8EB353675FCEE4051E((void*)L_0, L_1, L_2, (uint8_t*)L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstRuntime.cs:204>
 		return;
 	}
 }
@@ -5885,11 +2925,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstRuntime_Log_m1668CDAD14DB90EC619567
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_CopyFixedString_m07B3CDF8DBFE3B6207092425A84253D231BD227B (uint8_t* ___0_dest, int32_t ___1_destLength, uint8_t* ___2_src, int32_t ___3_srcLength, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:37>
 		int32_t L_0 = ___3_srcLength;
 		int32_t L_1 = ___1_destLength;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -5912,21 +2954,26 @@ IL_0007:
 IL_0008:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:39>
 		uint8_t* L_4 = ___0_dest;
 		int32_t L_5 = V_0;
 		uint16_t L_6 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_5,NULL));
 		*(((int16_t*)((uint8_t*)il2cpp_codegen_subtract((intptr_t)L_4, 2)))) = ((int16_t)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:40>
 		uint8_t* L_7 = ___0_dest;
 		int32_t L_8 = V_0;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_7, L_8)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:44>
 		uint8_t* L_9 = ___0_dest;
 		uint8_t* L_10 = ___2_src;
 		int32_t L_11 = V_0;
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_11,NULL));
 		BurstUnsafeUtility_MemCpy_m2AC37FF2F833B5D0941CF54DA8FBFFB2FCEC5D04((void*)L_9, (void*)L_10, L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:46>
 		return;
 	}
 }
+// Method Definition Index: 90738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m33C367302884776121D2E1069EA3128508C68615 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint8_t* ___3_src, int32_t ___4_srcLength, int32_t ___5_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5942,9 +2989,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m33C367302884776121D2
 	int32_t V_2 = 0;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:62>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___5_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:65>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -5960,15 +3009,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m33C367302884776121D2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:65>
 		return;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:67>
 		int32_t L_9 = ___2_destLength;
 		int32_t* L_10 = ___1_destIndex;
 		int32_t L_11 = *(L_10);
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_9, L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:68>
 		int32_t L_12 = ___4_srcLength;
 		int32_t L_13 = V_1;
 		if ((((int32_t)L_12) > ((int32_t)L_13)))
@@ -5991,6 +3043,7 @@ IL_002a:
 IL_002b:
 	{
 		V_2 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:69>
 		int32_t L_16 = V_2;
 		if ((((int32_t)L_16) <= ((int32_t)0)))
 		{
@@ -5998,6 +3051,7 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:74>
 		uint8_t* L_17 = ___0_dest;
 		int32_t* L_18 = ___1_destIndex;
 		int32_t L_19 = *(L_18);
@@ -6005,11 +3059,13 @@ IL_002b:
 		int32_t L_21 = V_2;
 		int64_t L_22 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_21,NULL));
 		BurstUnsafeUtility_MemCpy_m2AC37FF2F833B5D0941CF54DA8FBFFB2FCEC5D04((void*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_17, L_19)), (void*)L_20, L_22, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:76>
 		int32_t* L_23 = ___1_destIndex;
 		int32_t* L_24 = ___1_destIndex;
 		int32_t L_25 = *(L_24);
 		int32_t L_26 = V_2;
 		*(L_23) = ((int32_t)il2cpp_codegen_add(L_25, L_26));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:79>
 		uint8_t* L_27 = ___0_dest;
 		int32_t* L_28 = ___1_destIndex;
 		int32_t L_29 = ___2_destLength;
@@ -6023,9 +3079,11 @@ IL_002b:
 
 IL_0053:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:81>
 		return;
 	}
 }
+// Method Definition Index: 90739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m7263D7B20DD7EE839839567FB6AEBE923B07C207 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, float ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6038,9 +3096,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m7263D7B20DD7EE839839
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:96>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:97>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -6048,9 +3108,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m7263D7B20DD7EE839839
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_6 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertFloatToString_mAE985C11AB2384510261E959CD5F267AF19E088D(L_2, L_3, L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:98>
 		return;
 	}
 }
+// Method Definition Index: 90740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mD8ED58C44FCE630CD8F309257934E62DF70FE81E (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, double ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6063,9 +3125,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mD8ED58C44FCE630CD8F3
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:113>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:114>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -6073,9 +3137,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mD8ED58C44FCE630CD8F3
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_6 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertDoubleToString_mEB2CBC122A76752E9FCA3F8AD8CA898E5761EBE1(L_2, L_3, L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:115>
 		return;
 	}
 }
+// Method Definition Index: 90741
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_m2E019B2CA579ADE7DB443D7F9CC56DD0CAA3C693 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, bool ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6091,6 +3157,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_m2E0
 	int32_t V_2 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:131>
 		bool L_0 = ___3_value;
 		if (L_0)
 		{
@@ -6110,9 +3177,11 @@ IL_0006:
 IL_0007:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:132>
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_1);
 		V_1 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:135>
 		uint8_t* L_3 = ___0_dest;
 		int32_t* L_4 = ___1_destIndex;
 		int32_t L_5 = ___2_destLength;
@@ -6128,11 +3197,13 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:135>
 		return;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:137>
 		bool L_10 = ___3_value;
 		if (!L_10)
 		{
@@ -6140,6 +3211,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:139>
 		int32_t* L_11 = ___1_destIndex;
 		int32_t L_12 = *(L_11);
 		int32_t L_13 = ___2_destLength;
@@ -6149,11 +3221,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:139>
 		return;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:140>
 		uint8_t* L_14 = ___0_dest;
 		int32_t* L_15 = ___1_destIndex;
 		int32_t* L_16 = ___1_destIndex;
@@ -6163,6 +3237,7 @@ IL_002c:
 		*(L_15) = ((int32_t)il2cpp_codegen_add(L_18, 1));
 		int32_t L_19 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_14, L_19)))) = ((int8_t)((int32_t)84));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:141>
 		int32_t* L_20 = ___1_destIndex;
 		int32_t L_21 = *(L_20);
 		int32_t L_22 = ___2_destLength;
@@ -6172,11 +3247,13 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:141>
 		return;
 	}
 
 IL_0040:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:142>
 		uint8_t* L_23 = ___0_dest;
 		int32_t* L_24 = ___1_destIndex;
 		int32_t* L_25 = ___1_destIndex;
@@ -6186,6 +3263,7 @@ IL_0040:
 		*(L_24) = ((int32_t)il2cpp_codegen_add(L_27, 1));
 		int32_t L_28 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_23, L_28)))) = ((int8_t)((int32_t)114));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:143>
 		int32_t* L_29 = ___1_destIndex;
 		int32_t L_30 = *(L_29);
 		int32_t L_31 = ___2_destLength;
@@ -6195,11 +3273,13 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:143>
 		return;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:144>
 		uint8_t* L_32 = ___0_dest;
 		int32_t* L_33 = ___1_destIndex;
 		int32_t* L_34 = ___1_destIndex;
@@ -6209,6 +3289,7 @@ IL_0054:
 		*(L_33) = ((int32_t)il2cpp_codegen_add(L_36, 1));
 		int32_t L_37 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_32, L_37)))) = ((int8_t)((int32_t)117));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:145>
 		int32_t* L_38 = ___1_destIndex;
 		int32_t L_39 = *(L_38);
 		int32_t L_40 = ___2_destLength;
@@ -6218,11 +3299,13 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:145>
 		return;
 	}
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:146>
 		uint8_t* L_41 = ___0_dest;
 		int32_t* L_42 = ___1_destIndex;
 		int32_t* L_43 = ___1_destIndex;
@@ -6237,6 +3320,7 @@ IL_0068:
 
 IL_0078:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:150>
 		int32_t* L_47 = ___1_destIndex;
 		int32_t L_48 = *(L_47);
 		int32_t L_49 = ___2_destLength;
@@ -6246,11 +3330,13 @@ IL_0078:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:150>
 		return;
 	}
 
 IL_007e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:151>
 		uint8_t* L_50 = ___0_dest;
 		int32_t* L_51 = ___1_destIndex;
 		int32_t* L_52 = ___1_destIndex;
@@ -6260,6 +3346,7 @@ IL_007e:
 		*(L_51) = ((int32_t)il2cpp_codegen_add(L_54, 1));
 		int32_t L_55 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_50, L_55)))) = ((int8_t)((int32_t)70));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:152>
 		int32_t* L_56 = ___1_destIndex;
 		int32_t L_57 = *(L_56);
 		int32_t L_58 = ___2_destLength;
@@ -6269,11 +3356,13 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:152>
 		return;
 	}
 
 IL_0092:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:153>
 		uint8_t* L_59 = ___0_dest;
 		int32_t* L_60 = ___1_destIndex;
 		int32_t* L_61 = ___1_destIndex;
@@ -6283,6 +3372,7 @@ IL_0092:
 		*(L_60) = ((int32_t)il2cpp_codegen_add(L_63, 1));
 		int32_t L_64 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_59, L_64)))) = ((int8_t)((int32_t)97));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:154>
 		int32_t* L_65 = ___1_destIndex;
 		int32_t L_66 = *(L_65);
 		int32_t L_67 = ___2_destLength;
@@ -6292,11 +3382,13 @@ IL_0092:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:154>
 		return;
 	}
 
 IL_00a6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:155>
 		uint8_t* L_68 = ___0_dest;
 		int32_t* L_69 = ___1_destIndex;
 		int32_t* L_70 = ___1_destIndex;
@@ -6306,6 +3398,7 @@ IL_00a6:
 		*(L_69) = ((int32_t)il2cpp_codegen_add(L_72, 1));
 		int32_t L_73 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_68, L_73)))) = ((int8_t)((int32_t)108));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:156>
 		int32_t* L_74 = ___1_destIndex;
 		int32_t L_75 = *(L_74);
 		int32_t L_76 = ___2_destLength;
@@ -6315,11 +3408,13 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:156>
 		return;
 	}
 
 IL_00ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:157>
 		uint8_t* L_77 = ___0_dest;
 		int32_t* L_78 = ___1_destIndex;
 		int32_t* L_79 = ___1_destIndex;
@@ -6329,6 +3424,7 @@ IL_00ba:
 		*(L_78) = ((int32_t)il2cpp_codegen_add(L_81, 1));
 		int32_t L_82 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_77, L_82)))) = ((int8_t)((int32_t)115));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:158>
 		int32_t* L_83 = ___1_destIndex;
 		int32_t L_84 = *(L_83);
 		int32_t L_85 = ___2_destLength;
@@ -6338,11 +3434,13 @@ IL_00ba:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:158>
 		return;
 	}
 
 IL_00ce:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:159>
 		uint8_t* L_86 = ___0_dest;
 		int32_t* L_87 = ___1_destIndex;
 		int32_t* L_88 = ___1_destIndex;
@@ -6356,6 +3454,7 @@ IL_00ce:
 
 IL_00dc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:163>
 		uint8_t* L_92 = ___0_dest;
 		int32_t* L_93 = ___1_destIndex;
 		int32_t L_94 = ___2_destLength;
@@ -6365,9 +3464,11 @@ IL_00dc:
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_98;
 		L_98 = BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712(L_92, L_93, L_94, L_96, L_97, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:164>
 		return;
 	}
 }
+// Method Definition Index: 90742
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mEF4A71BCD8D81372A86849E5BC1587D75EC30334 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, Il2CppChar ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6384,6 +3485,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mEF4
 	int32_t G_B5_0 = 0;
 	int32_t G_B21_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:180>
 		Il2CppChar L_0 = ___3_value;
 		if ((((int32_t)L_0) <= ((int32_t)((int32_t)127))))
 		{
@@ -6416,9 +3518,11 @@ IL_0013:
 IL_0014:
 	{
 		V_0 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:181>
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_3 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_2);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:185>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -6433,11 +3537,13 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:185>
 		return;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:188>
 		int32_t L_10 = V_0;
 		if ((!(((uint32_t)L_10) == ((uint32_t)1))))
 		{
@@ -6445,6 +3551,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:190>
 		int32_t* L_11 = ___1_destIndex;
 		int32_t L_12 = *(L_11);
 		int32_t L_13 = ___2_destLength;
@@ -6454,11 +3561,13 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:190>
 		return;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:191>
 		uint8_t* L_14 = ___0_dest;
 		int32_t* L_15 = ___1_destIndex;
 		int32_t* L_16 = ___1_destIndex;
@@ -6475,6 +3584,7 @@ IL_003a:
 
 IL_004d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:193>
 		int32_t L_22 = V_0;
 		if ((!(((uint32_t)L_22) == ((uint32_t)2))))
 		{
@@ -6482,6 +3592,7 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:195>
 		int32_t* L_23 = ___1_destIndex;
 		int32_t L_24 = *(L_23);
 		int32_t L_25 = ___2_destLength;
@@ -6491,11 +3602,13 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:195>
 		return;
 	}
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:196>
 		uint8_t* L_26 = ___0_dest;
 		int32_t* L_27 = ___1_destIndex;
 		int32_t* L_28 = ___1_destIndex;
@@ -6507,6 +3620,7 @@ IL_0057:
 		Il2CppChar L_32 = ___3_value;
 		uint8_t L_33 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)((int32_t)L_32>>6))|((int32_t)192))),NULL));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_26, L_31)))) = ((int8_t)L_33);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:198>
 		int32_t* L_34 = ___1_destIndex;
 		int32_t L_35 = *(L_34);
 		int32_t L_36 = ___2_destLength;
@@ -6516,11 +3630,13 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:198>
 		return;
 	}
 
 IL_0073:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:199>
 		uint8_t* L_37 = ___0_dest;
 		int32_t* L_38 = ___1_destIndex;
 		int32_t* L_39 = ___1_destIndex;
@@ -6537,6 +3653,7 @@ IL_0073:
 
 IL_008f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:201>
 		int32_t L_45 = V_0;
 		if ((!(((uint32_t)L_45) == ((uint32_t)3))))
 		{
@@ -6544,6 +3661,7 @@ IL_008f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:205>
 		Il2CppChar L_46 = ___3_value;
 		if ((((int32_t)L_46) < ((int32_t)((int32_t)55296))))
 		{
@@ -6563,12 +3681,14 @@ IL_00ab:
 
 IL_00ac:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:206>
 		if (!G_B21_0)
 		{
 			goto IL_00f5;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:208>
 		int32_t* L_48 = ___1_destIndex;
 		int32_t L_49 = *(L_48);
 		int32_t L_50 = ___2_destLength;
@@ -6578,11 +3698,13 @@ IL_00ac:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:208>
 		return;
 	}
 
 IL_00b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:209>
 		uint8_t* L_51 = ___0_dest;
 		int32_t* L_52 = ___1_destIndex;
 		int32_t* L_53 = ___1_destIndex;
@@ -6592,6 +3714,7 @@ IL_00b4:
 		*(L_52) = ((int32_t)il2cpp_codegen_add(L_55, 1));
 		int32_t L_56 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_51, L_56)))) = ((int8_t)((int32_t)239));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:211>
 		int32_t* L_57 = ___1_destIndex;
 		int32_t L_58 = *(L_57);
 		int32_t L_59 = ___2_destLength;
@@ -6601,11 +3724,13 @@ IL_00b4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:211>
 		return;
 	}
 
 IL_00cb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:212>
 		uint8_t* L_60 = ___0_dest;
 		int32_t* L_61 = ___1_destIndex;
 		int32_t* L_62 = ___1_destIndex;
@@ -6615,6 +3740,7 @@ IL_00cb:
 		*(L_61) = ((int32_t)il2cpp_codegen_add(L_64, 1));
 		int32_t L_65 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_60, L_65)))) = ((int8_t)((int32_t)191));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:214>
 		int32_t* L_66 = ___1_destIndex;
 		int32_t L_67 = *(L_66);
 		int32_t L_68 = ___2_destLength;
@@ -6624,11 +3750,13 @@ IL_00cb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:214>
 		return;
 	}
 
 IL_00e2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:215>
 		uint8_t* L_69 = ___0_dest;
 		int32_t* L_70 = ___1_destIndex;
 		int32_t* L_71 = ___1_destIndex;
@@ -6643,6 +3771,7 @@ IL_00e2:
 
 IL_00f5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:219>
 		int32_t* L_75 = ___1_destIndex;
 		int32_t L_76 = *(L_75);
 		int32_t L_77 = ___2_destLength;
@@ -6652,11 +3781,13 @@ IL_00f5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:219>
 		return;
 	}
 
 IL_00fb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:220>
 		uint8_t* L_78 = ___0_dest;
 		int32_t* L_79 = ___1_destIndex;
 		int32_t* L_80 = ___1_destIndex;
@@ -6668,6 +3799,7 @@ IL_00fb:
 		Il2CppChar L_84 = ___3_value;
 		uint8_t L_85 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)((int32_t)L_84>>((int32_t)12)))|((int32_t)224))),NULL));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_78, L_83)))) = ((int8_t)L_85);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:222>
 		int32_t* L_86 = ___1_destIndex;
 		int32_t L_87 = *(L_86);
 		int32_t L_88 = ___2_destLength;
@@ -6677,11 +3809,13 @@ IL_00fb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:222>
 		return;
 	}
 
 IL_0118:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:223>
 		uint8_t* L_89 = ___0_dest;
 		int32_t* L_90 = ___1_destIndex;
 		int32_t* L_91 = ___1_destIndex;
@@ -6693,6 +3827,7 @@ IL_0118:
 		Il2CppChar L_95 = ___3_value;
 		uint8_t L_96 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(((int32_t)((int32_t)L_95>>6))&((int32_t)63)))|((int32_t)128))),NULL));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_89, L_94)))) = ((int8_t)L_96);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:225>
 		int32_t* L_97 = ___1_destIndex;
 		int32_t L_98 = *(L_97);
 		int32_t L_99 = ___2_destLength;
@@ -6702,11 +3837,13 @@ IL_0118:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:225>
 		return;
 	}
 
 IL_0137:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:226>
 		uint8_t* L_100 = ___0_dest;
 		int32_t* L_101 = ___1_destIndex;
 		int32_t* L_102 = ___1_destIndex;
@@ -6722,6 +3859,7 @@ IL_0137:
 
 IL_014e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:232>
 		uint8_t* L_108 = ___0_dest;
 		int32_t* L_109 = ___1_destIndex;
 		int32_t L_110 = ___2_destLength;
@@ -6730,9 +3868,11 @@ IL_014e:
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_113;
 		L_113 = BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712(L_108, L_109, L_110, L_112, 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:233>
 		return;
 	}
 }
+// Method Definition Index: 90743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m64C549F43586B2DC7D69F6603F37E93C48C54783 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint8_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6743,6 +3883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m64C549F43586B2DC7D69
 	}
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:248>
 		uint8_t* L_0 = ___0_dest;
 		int32_t* L_1 = ___1_destIndex;
 		int32_t L_2 = ___2_destLength;
@@ -6751,9 +3892,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m64C549F43586B2DC7D69
 		int32_t L_5 = ___4_formatOptionsRaw;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_Format_m1A5619CB4956238310C441388A064236CD6DBC91(L_0, L_1, L_2, L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:249>
 		return;
 	}
 }
+// Method Definition Index: 90744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mB2527FD71AF6BE5416D4447F11104EDF354F8FDE (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint16_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6764,6 +3907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mB2527FD71AF6BE5416D4
 	}
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:264>
 		uint8_t* L_0 = ___0_dest;
 		int32_t* L_1 = ___1_destIndex;
 		int32_t L_2 = ___2_destLength;
@@ -6772,9 +3916,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mB2527FD71AF6BE5416D4
 		int32_t L_5 = ___4_formatOptionsRaw;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_Format_m1A5619CB4956238310C441388A064236CD6DBC91(L_0, L_1, L_2, L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:265>
 		return;
 	}
 }
+// Method Definition Index: 90745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mAF0C01AE90EB07C7AAB214E4AEF2993440E04DBD (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint32_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6787,9 +3933,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mAF0C01AE90EB07C7AAB2
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:280>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:281>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -6798,9 +3946,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mAF0C01AE90EB07C7AAB2
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_7 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertUnsignedIntegerToString_m09588E952C8523ED6C4933843510D0D5C599905F(L_2, L_3, L_4, L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:282>
 		return;
 	}
 }
+// Method Definition Index: 90746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m1A5619CB4956238310C441388A064236CD6DBC91 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint64_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6813,9 +3963,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m1A5619CB4956238310C4
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:297>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:298>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -6823,9 +3975,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m1A5619CB4956238310C4
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_6 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertUnsignedIntegerToString_m09588E952C8523ED6C4933843510D0D5C599905F(L_2, L_3, L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:299>
 		return;
 	}
 }
+// Method Definition Index: 90747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m475B9166933A3EF3D0941B0B194A4C1545269D2D (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int8_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6838,9 +3992,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m475B9166933A3EF3D094
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:314>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:315>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = V_0;
 		uint8_t L_3 = L_2.___Kind;
 		if ((!(((uint32_t)L_3) == ((uint32_t)3))))
@@ -6849,6 +4005,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m475B9166933A3EF3D094
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:317>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -6863,6 +4020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_m475B9166933A3EF3D094
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:321>
 		uint8_t* L_11 = ___0_dest;
 		int32_t* L_12 = ___1_destIndex;
 		int32_t L_13 = ___2_destLength;
@@ -6871,9 +4029,11 @@ IL_001f:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_16 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertIntegerToString_m4991AB440CAF8F1D4E99B55B8B8383232B7A475D(L_11, L_12, L_13, L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:323>
 		return;
 	}
 }
+// Method Definition Index: 90748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mE7507287303C32A2A29B07A48466FA595FFE771D (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int16_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6886,9 +4046,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mE7507287303C32A2A29B
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:338>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:339>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = V_0;
 		uint8_t L_3 = L_2.___Kind;
 		if ((!(((uint32_t)L_3) == ((uint32_t)3))))
@@ -6897,6 +4059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mE7507287303C32A2A29B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:341>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -6911,6 +4074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mE7507287303C32A2A29B
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:345>
 		uint8_t* L_11 = ___0_dest;
 		int32_t* L_12 = ___1_destIndex;
 		int32_t L_13 = ___2_destLength;
@@ -6919,9 +4083,11 @@ IL_001f:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_16 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertIntegerToString_m4991AB440CAF8F1D4E99B55B8B8383232B7A475D(L_11, L_12, L_13, L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:348>
 		return;
 	}
 }
+// Method Definition Index: 90749
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mA39269E07A08D0085F034FF50A5C8ABC997A982D (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int32_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6934,9 +4100,11 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mA39
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:364>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:365>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = V_0;
 		uint8_t L_3 = L_2.___Kind;
 		if ((!(((uint32_t)L_3) == ((uint32_t)3))))
@@ -6945,6 +4113,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mA39
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:367>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -6958,6 +4127,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_Format_mA39
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:371>
 		uint8_t* L_10 = ___0_dest;
 		int32_t* L_11 = ___1_destIndex;
 		int32_t L_12 = ___2_destLength;
@@ -6966,9 +4136,11 @@ IL_001e:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_15 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertIntegerToString_m4991AB440CAF8F1D4E99B55B8B8383232B7A475D(L_10, L_11, L_12, L_14, L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:373>
 		return;
 	}
 }
+// Method Definition Index: 90750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mBA2CCF5A6E2680A6F3E1DA8E440BEEC7B7AEE8E0 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int64_t ___3_value, int32_t ___4_formatOptionsRaw, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6981,9 +4153,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mBA2CCF5A6E2680A6F3E1
 	FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:388>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t*,intptr_t,false,false>((&___4_formatOptionsRaw),NULL));
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_1 = (*(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18*)L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:389>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = V_0;
 		uint8_t L_3 = L_2.___Kind;
 		if ((!(((uint32_t)L_3) == ((uint32_t)3))))
@@ -6992,6 +4166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mBA2CCF5A6E2680A6F3E1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:391>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -7004,6 +4179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_Format_mBA2CCF5A6E2680A6F3E1
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:395>
 		uint8_t* L_9 = ___0_dest;
 		int32_t* L_10 = ___1_destIndex;
 		int32_t L_11 = ___2_destLength;
@@ -7011,9 +4187,11 @@ IL_001d:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_13 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_ConvertIntegerToString_m4991AB440CAF8F1D4E99B55B8B8383232B7A475D(L_9, L_10, L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:397>
 		return;
 	}
 }
+// Method Definition Index: 90751
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertUnsignedIntegerToString_m09588E952C8523ED6C4933843510D0D5C599905F (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint64_t ___3_value, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___4_options, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7031,9 +4209,11 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertUnsi
 	NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441 V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:402>
 		int32_t L_0;
 		L_0 = FormatOptions_GetBase_m2AC486A4073138DFEBECB692B0C0949C4B75D16A((&___4_options), NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:403>
 		uint32_t L_1 = V_0;
 		if ((!(((uint32_t)L_1) >= ((uint32_t)2))))
 		{
@@ -7050,24 +4230,30 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertUnsi
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:403>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:406>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:407>
 		uint64_t L_3 = ___3_value;
 		V_2 = L_3;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:410>
 		uint64_t L_4 = V_2;
 		uint32_t L_5 = V_0;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_5,NULL));
 		V_2 = ((int64_t)((uint64_t)(int64_t)L_4/(uint64_t)(int64_t)L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:411>
 		int32_t L_7 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:412>
 		uint64_t L_8 = V_2;
 		if (L_8)
 		{
@@ -7075,8 +4261,10 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:415>
 		int32_t L_9 = V_1;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_9, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:416>
 		int32_t L_10 = V_1;
 		uintptr_t L_11 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(L_10, 1)),NULL));
 		uintptr_t L_12 = L_11;
@@ -7091,12 +4279,14 @@ IL_0016:
 			memset(L_13, 0, L_12);
 		}
 		V_4 = (uint8_t*)L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:418>
 		uint64_t L_14 = ___3_value;
 		V_2 = L_14;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:421>
 		uint8_t* L_15 = V_4;
 		int32_t L_16 = V_3;
 		int32_t L_17 = L_16;
@@ -7111,10 +4301,12 @@ IL_0030:
 		uint8_t L_23;
 		L_23 = BurstString_ValueToIntegerChar_mFF833032B3AC2D63302A8C3E81DF178DA031335F(L_21, L_22, NULL);
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_15, L_17)))) = ((int8_t)L_23);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:422>
 		uint64_t L_24 = V_2;
 		uint32_t L_25 = V_0;
 		uint64_t L_26 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_25,NULL));
 		V_2 = ((int64_t)((uint64_t)(int64_t)L_24/(uint64_t)(int64_t)L_26));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:423>
 		uint64_t L_27 = V_2;
 		if (L_27)
 		{
@@ -7122,13 +4314,16 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:425>
 		uint8_t* L_28 = V_4;
 		int32_t L_29 = V_1;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_28, L_29)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:427>
 		uint8_t* L_30 = V_4;
 		int32_t L_31 = V_1;
 		int32_t L_32 = V_1;
 		NumberBuffer__ctor_mC6C15EBB2ACB2878357EF1E3F851F3E78BDA3960((&V_5), 0, L_30, L_31, L_32, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:428>
 		uint8_t* L_33 = ___0_dest;
 		int32_t* L_34 = ___1_destIndex;
 		int32_t L_35 = ___2_destLength;
@@ -7137,27 +4332,34 @@ IL_0030:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_38 = ___4_options;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatNumber_m6C8D8E03586FCB9F31E36AFA63E054967F7BFC55(L_33, L_34, L_35, (&V_5), (int32_t)L_37, L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:429>
 		return;
 	}
 }
+// Method Definition Index: 90752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_GetLengthIntegerToString_m9B709036A6A62EEAB7EBAF1E96FBAE4B5159566D (int64_t ___0_value, int32_t ___1_basis, int32_t ___2_zeroPadding, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int64_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:433>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:434>
 		int64_t L_0 = ___0_value;
 		V_1 = L_0;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:437>
 		int64_t L_1 = V_1;
 		int32_t L_2 = ___1_basis;
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_2,NULL));
 		V_1 = ((int64_t)(L_1/L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:438>
 		int32_t L_4 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:439>
 		int64_t L_5 = V_1;
 		if (L_5)
 		{
@@ -7165,6 +4367,7 @@ IL_0004:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:441>
 		int32_t L_6 = V_0;
 		int32_t L_7 = ___2_zeroPadding;
 		if ((((int32_t)L_6) >= ((int32_t)L_7)))
@@ -7173,12 +4376,14 @@ IL_0004:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:443>
 		int32_t L_8 = ___2_zeroPadding;
 		V_0 = L_8;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:446>
 		int64_t L_9 = ___0_value;
 		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((int64_t)L_9) >= ((int64_t)L_10)))
@@ -7187,16 +4392,19 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:446>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:447>
 		int32_t L_12 = V_0;
 		return L_12;
 	}
 }
+// Method Definition Index: 90753
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertIntegerToString_m4991AB440CAF8F1D4E99B55B8B8383232B7A475D (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int64_t ___3_value, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___4_options, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7214,9 +4422,11 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertInte
 	NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441 V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:453>
 		int32_t L_0;
 		L_0 = FormatOptions_GetBase_m2AC486A4073138DFEBECB692B0C0949C4B75D16A((&___4_options), NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:454>
 		int32_t L_1 = V_0;
 		if ((((int32_t)L_1) < ((int32_t)2)))
 		{
@@ -7233,24 +4443,30 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertInte
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:454>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:457>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:458>
 		int64_t L_3 = ___3_value;
 		V_2 = L_3;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:461>
 		int64_t L_4 = V_2;
 		int32_t L_5 = V_0;
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_5,NULL));
 		V_2 = ((int64_t)(L_4/L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:462>
 		int32_t L_7 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:463>
 		int64_t L_8 = V_2;
 		if (L_8)
 		{
@@ -7258,6 +4474,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:466>
 		int32_t L_9 = V_1;
 		uintptr_t L_10 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(L_9, 1)),NULL));
 		uintptr_t L_11 = L_10;
@@ -7272,14 +4489,17 @@ IL_0016:
 			memset(L_12, 0, L_11);
 		}
 		V_3 = (uint8_t*)L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:468>
 		int64_t L_13 = ___3_value;
 		V_2 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:469>
 		int32_t L_14 = V_1;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:472>
 		uint8_t* L_15 = V_3;
 		int32_t L_16 = V_4;
 		int32_t L_17 = L_16;
@@ -7294,10 +4514,12 @@ IL_0030:
 		uint8_t L_23;
 		L_23 = BurstString_ValueToIntegerChar_mFF833032B3AC2D63302A8C3E81DF178DA031335F(L_21, L_22, NULL);
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_15, L_17)))) = ((int8_t)L_23);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:473>
 		int64_t L_24 = V_2;
 		int32_t L_25 = V_0;
 		int64_t L_26 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_25,NULL));
 		V_2 = ((int64_t)(L_24/L_26));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:474>
 		int64_t L_27 = V_2;
 		if (L_27)
 		{
@@ -7305,15 +4527,18 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:475>
 		uint8_t* L_28 = V_3;
 		int32_t L_29 = V_1;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_28, L_29)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:477>
 		uint8_t* L_30 = V_3;
 		int32_t L_31 = V_1;
 		int32_t L_32 = V_1;
 		int64_t L_33 = ___3_value;
 		int64_t L_34 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		NumberBuffer__ctor_mC6C15EBB2ACB2878357EF1E3F851F3E78BDA3960((&V_5), 0, L_30, L_31, L_32, (bool)((((int64_t)L_33) < ((int64_t)L_34))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:478>
 		uint8_t* L_35 = ___0_dest;
 		int32_t* L_36 = ___1_destIndex;
 		int32_t L_37 = ___2_destLength;
@@ -7322,9 +4547,11 @@ IL_0030:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_40 = ___4_options;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatNumber_m6C8D8E03586FCB9F31E36AFA63E054967F7BFC55(L_35, L_36, L_37, (&V_5), (int32_t)L_39, L_40, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:479>
 		return;
 	}
 }
+// Method Definition Index: 90754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatNumber_m6C8D8E03586FCB9F31E36AFA63E054967F7BFC55 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* ___3_number, int32_t ___4_nMaxDigits, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___5_options, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7361,9 +4588,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatNumber_m6C8D8E03586FCB
 	int32_t* G_B21_4 = NULL;
 	uint8_t* G_B21_5 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:483>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_0 = ___3_number;
 		int32_t L_1 = L_0->___Kind;
 		V_0 = (bool)((((int32_t)L_1) == ((int32_t)1))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:486>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_2 = ___3_number;
 		int32_t L_3 = L_2->___Kind;
 		if (L_3)
@@ -7388,11 +4617,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatNumber_m6C8D8E03586FCB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:488>
 		(&___5_options)->___Kind = 1;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:492>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_8 = ___5_options;
 		uint8_t L_9 = L_8.___Kind;
 		V_5 = L_9;
@@ -7410,13 +4641,17 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:497>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_12 = ___3_number;
 		int32_t L_13 = L_12->___DigitsCount;
 		V_1 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:499>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_14 = ___5_options;
 		uint8_t L_15 = L_14.___Specifier;
 		V_2 = (int32_t)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:500>
 		V_3 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:501>
 		int32_t L_16 = V_1;
 		int32_t L_17 = V_2;
 		if ((((int32_t)L_16) >= ((int32_t)L_17)))
@@ -7425,18 +4660,22 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:503>
 		int32_t L_18 = V_2;
 		int32_t L_19 = V_1;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_18, L_19));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:504>
 		int32_t L_20 = V_2;
 		V_1 = L_20;
 	}
 
 IL_005b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:507>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_21 = ___5_options;
 		uint8_t L_22 = L_21.___Kind;
 		V_4 = (bool)((((int32_t)L_22) == ((int32_t)2))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:508>
 		int32_t L_23 = V_1;
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_24 = ___3_number;
 		bool L_25 = L_24->___IsNegative;
@@ -7463,6 +4702,7 @@ IL_0076:
 IL_0077:
 	{
 		V_1 = ((int32_t)il2cpp_codegen_add(G_B11_1, G_B11_0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:511>
 		uint8_t* L_27 = ___0_dest;
 		int32_t* L_28 = ___1_destIndex;
 		int32_t L_29 = ___2_destLength;
@@ -7478,11 +4718,13 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:511>
 		return;
 	}
 
 IL_008c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:513>
 		uint8_t* L_34 = ___0_dest;
 		int32_t* L_35 = ___1_destIndex;
 		int32_t L_36 = ___2_destLength;
@@ -7491,6 +4733,7 @@ IL_008c:
 		bool L_39 = V_4;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatDecimalOrHexadecimal_m78252DE4E0C49D39D073B93CFC6EB30E40728C62(L_34, L_35, L_36, L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:516>
 		uint8_t* L_40 = ___0_dest;
 		int32_t* L_41 = ___1_destIndex;
 		int32_t L_42 = ___2_destLength;
@@ -7499,11 +4742,13 @@ IL_008c:
 		int32_t L_45 = V_1;
 		bool L_46;
 		L_46 = BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712(L_40, L_41, L_42, L_44, L_45, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:518>
 		return;
 	}
 
 IL_00aa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:523>
 		int32_t L_47 = ___4_nMaxDigits;
 		if ((((int32_t)L_47) >= ((int32_t)1)))
 		{
@@ -7511,6 +4756,7 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:526>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_48 = ___3_number;
 		int32_t L_49 = L_48->___DigitsCount;
 		___4_nMaxDigits = L_49;
@@ -7518,16 +4764,19 @@ IL_00aa:
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:529>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_50 = ___3_number;
 		int32_t L_51 = ___4_nMaxDigits;
 		bool L_52 = V_0;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_RoundNumber_m6671299075FD59BA7D050A42A57DE4E83D8DB2CF(L_50, L_51, L_52, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:532>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_53 = ___3_number;
 		int32_t L_54 = ___4_nMaxDigits;
 		int32_t L_55;
 		L_55 = BurstString_GetLengthForFormatGeneral_m00B2F023215E5D5AE31CAEBD3ADB48C53A2EDC99(L_53, L_54, NULL);
 		V_1 = L_55;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:535>
 		uint8_t* L_56 = ___0_dest;
 		int32_t* L_57 = ___1_destIndex;
 		int32_t L_58 = ___2_destLength;
@@ -7542,11 +4791,13 @@ IL_00b7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:535>
 		return;
 	}
 
 IL_00dc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:538>
 		uint8_t* L_63 = ___0_dest;
 		int32_t* L_64 = ___1_destIndex;
 		int32_t L_65 = ___2_destLength;
@@ -7593,6 +4844,7 @@ IL_00f1:
 	{
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatGeneral_mD0670AB1AD479BEF2C33E21BD559533DF9BE8842(G_B21_5, G_B21_4, G_B21_3, G_B21_2, G_B21_1, (uint8_t)G_B21_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:541>
 		uint8_t* L_69 = ___0_dest;
 		int32_t* L_70 = ___1_destIndex;
 		int32_t L_71 = ___2_destLength;
@@ -7601,9 +4853,11 @@ IL_00f1:
 		int32_t L_74 = V_1;
 		bool L_75;
 		L_75 = BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712(L_69, L_70, L_71, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:544>
 		return;
 	}
 }
+// Method Definition Index: 90755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatDecimalOrHexadecimal_m78252DE4E0C49D39D073B93CFC6EB30E40728C62 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* ___3_number, int32_t ___4_zeroPadding, bool ___5_outputPositiveSign, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -7612,6 +4866,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatDecimalOrHexadecimal_m
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:548>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_0 = ___3_number;
 		bool L_1 = L_0->___IsNegative;
 		if (!L_1)
@@ -7620,6 +4875,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatDecimalOrHexadecimal_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:550>
 		int32_t* L_2 = ___1_destIndex;
 		int32_t L_3 = *(L_2);
 		int32_t L_4 = ___2_destLength;
@@ -7629,11 +4885,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatDecimalOrHexadecimal_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:550>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:551>
 		uint8_t* L_5 = ___0_dest;
 		int32_t* L_6 = ___1_destIndex;
 		int32_t* L_7 = ___1_destIndex;
@@ -7648,6 +4906,7 @@ IL_000e:
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:553>
 		bool L_11 = ___5_outputPositiveSign;
 		if (!L_11)
 		{
@@ -7655,6 +4914,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:555>
 		int32_t* L_12 = ___1_destIndex;
 		int32_t L_13 = *(L_12);
 		int32_t L_14 = ___2_destLength;
@@ -7664,11 +4924,13 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:555>
 		return;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:556>
 		uint8_t* L_15 = ___0_dest;
 		int32_t* L_16 = ___1_destIndex;
 		int32_t* L_17 = ___1_destIndex;
@@ -7682,12 +4944,14 @@ IL_0028:
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:560>
 		V_3 = 0;
 		goto IL_0052;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:562>
 		int32_t* L_21 = ___1_destIndex;
 		int32_t L_22 = *(L_21);
 		int32_t L_23 = ___2_destLength;
@@ -7697,11 +4961,13 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:562>
 		return;
 	}
 
 IL_0040:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:563>
 		uint8_t* L_24 = ___0_dest;
 		int32_t* L_25 = ___1_destIndex;
 		int32_t* L_26 = ___1_destIndex;
@@ -7711,12 +4977,14 @@ IL_0040:
 		*(L_25) = ((int32_t)il2cpp_codegen_add(L_28, 1));
 		int32_t L_29 = V_2;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_24, L_29)))) = ((int8_t)((int32_t)48));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:560>
 		int32_t L_30 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_0052:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:560>
 		int32_t L_31 = V_3;
 		int32_t L_32 = ___4_zeroPadding;
 		if ((((int32_t)L_31) < ((int32_t)L_32)))
@@ -7725,19 +4993,23 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:566>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_33 = ___3_number;
 		int32_t L_34 = L_33->___DigitsCount;
 		V_0 = L_34;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:567>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_35 = ___3_number;
 		uint8_t* L_36;
 		L_36 = NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC_inline(L_35, NULL);
 		V_1 = L_36;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:568>
 		V_4 = 0;
 		goto IL_0087;
 	}
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:570>
 		int32_t* L_37 = ___1_destIndex;
 		int32_t L_38 = *(L_37);
 		int32_t L_39 = ___2_destLength;
@@ -7747,11 +5019,13 @@ IL_006a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:570>
 		return;
 	}
 
 IL_0070:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:571>
 		uint8_t* L_40 = ___0_dest;
 		int32_t* L_41 = ___1_destIndex;
 		int32_t* L_42 = ___1_destIndex;
@@ -7764,12 +5038,14 @@ IL_0070:
 		int32_t L_47 = V_4;
 		int32_t L_48 = ((int32_t)*(((uint8_t*)il2cpp_codegen_add((intptr_t)L_46, L_47))));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_40, L_45)))) = ((int8_t)L_48);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:568>
 		int32_t L_49 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_0087:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:568>
 		int32_t L_50 = V_4;
 		int32_t L_51 = V_0;
 		if ((((int32_t)L_50) < ((int32_t)L_51)))
@@ -7778,14 +5054,17 @@ IL_0087:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:573>
 		return;
 	}
 }
+// Method Definition Index: 90756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t BurstString_ValueToIntegerChar_mFF833032B3AC2D63302A8C3E81DF178DA031335F (int32_t ___0_value, bool ___1_uppercase, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
 	int32_t G_B9_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:577>
 		int32_t L_0 = ___0_value;
 		if ((((int32_t)L_0) < ((int32_t)0)))
 		{
@@ -7807,6 +5086,7 @@ IL_0007:
 IL_0009:
 	{
 		___0_value = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:578>
 		int32_t L_3 = ___0_value;
 		if ((((int32_t)L_3) > ((int32_t)((int32_t)9))))
 		{
@@ -7814,6 +5094,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:579>
 		int32_t L_4 = ___0_value;
 		uint8_t L_5 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(((int32_t)48), L_4)),NULL));
 		return L_5;
@@ -7821,6 +5102,7 @@ IL_0009:
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:580>
 		int32_t L_6 = ___0_value;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)36))))
 		{
@@ -7828,6 +5110,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:581>
 		bool L_7 = ___1_uppercase;
 		if (L_7)
 		{
@@ -7853,9 +5136,11 @@ IL_0024:
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:583>
 		return (uint8_t)((int32_t)63);
 	}
 }
+// Method Definition Index: 90757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int32_t ___3_align, int32_t ___4_length, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7866,6 +5151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignRight_m09C1074FFBBD1B87
 	}
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:693>
 		int32_t L_0 = ___3_align;
 		if ((((int32_t)L_0) >= ((int32_t)0)))
 		{
@@ -7873,8 +5159,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignRight_m09C1074FFBBD1B87
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:695>
 		int32_t L_1 = ___3_align;
 		___3_align = ((-L_1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:696>
 		uint8_t* L_2 = ___0_dest;
 		int32_t* L_3 = ___1_destIndex;
 		int32_t L_4 = ___2_destLength;
@@ -7888,13 +5176,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignRight_m09C1074FFBBD1B87
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:699>
 		return (bool)0;
 	}
 }
+// Method Definition Index: 90758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignLeft_m8755645187490C1854F69EB038155B6613E36797 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, int32_t ___3_align, int32_t ___4_length, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:705>
 		int32_t L_0 = ___3_align;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -7907,6 +5198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_AlignLeft_m8755645187490C185
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:709>
 		int32_t* L_1 = ___1_destIndex;
 		int32_t L_2 = *(L_1);
 		int32_t L_3 = ___2_destLength;
@@ -7916,11 +5208,13 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:709>
 		return (bool)1;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:710>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t* L_6 = ___1_destIndex;
@@ -7930,12 +5224,14 @@ IL_000d:
 		*(L_5) = ((int32_t)il2cpp_codegen_add(L_8, 1));
 		int32_t L_9 = V_0;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_4, L_9)))) = ((int8_t)((int32_t)32));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:711>
 		int32_t L_10 = ___4_length;
 		___4_length = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:707>
 		int32_t L_11 = ___4_length;
 		int32_t L_12 = ___3_align;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -7946,9 +5242,11 @@ IL_0021:
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:715>
 		return (bool)0;
 	}
 }
+// Method Definition Index: 90759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_GetLengthForFormatGeneral_m00B2F023215E5D5AE31CAEBD3ADB48C53A2EDC99 (NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* ___0_number, int32_t ___1_nMaxDigits, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7964,11 +5262,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_GetLengthForFormatGeneral
 	uint8_t* V_3 = NULL;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:721>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:722>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_0 = ___0_number;
 		int32_t L_1 = L_0->___Scale;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:723>
 		V_1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:724>
 		V_2 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:727>
 		int32_t L_2 = V_1;
 		int32_t L_3 = ___1_nMaxDigits;
 		if ((((int32_t)L_2) > ((int32_t)L_3)))
@@ -7986,16 +5289,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_GetLengthForFormatGeneral
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:729>
 		V_1 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:730>
 		V_2 = (bool)1;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:733>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_5 = ___0_number;
 		uint8_t* L_6;
 		L_6 = NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC_inline(L_5, NULL);
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:735>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_7 = ___0_number;
 		bool L_8 = L_7->___IsNegative;
 		if (!L_8)
@@ -8004,12 +5311,14 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:737>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:740>
 		int32_t L_10 = V_1;
 		if ((((int32_t)L_10) <= ((int32_t)0)))
 		{
@@ -8019,6 +5328,7 @@ IL_002b:
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:744>
 		uint8_t* L_11 = V_3;
 		int32_t L_12 = ((int32_t)*(L_11));
 		if (!L_12)
@@ -8027,14 +5337,17 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:746>
 		uint8_t* L_13 = V_3;
 		V_3 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_13, 1));
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:748>
 		int32_t L_14 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:749>
 		int32_t L_15 = V_1;
 		int32_t L_16 = ((int32_t)il2cpp_codegen_subtract(L_15, 1));
 		V_1 = L_16;
@@ -8049,12 +5362,14 @@ IL_0037:
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:753>
 		int32_t L_17 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0049:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:756>
 		uint8_t* L_18 = V_3;
 		int32_t L_19 = ((int32_t)*(L_18));
 		if (L_19)
@@ -8072,6 +5387,7 @@ IL_0049:
 
 IL_0051:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:758>
 		int32_t L_21 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 		goto IL_005f;
@@ -8079,14 +5395,17 @@ IL_0051:
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:762>
 		int32_t L_22 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:763>
 		int32_t L_23 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:760>
 		int32_t L_24 = V_1;
 		if ((((int32_t)L_24) < ((int32_t)0)))
 		{
@@ -8099,14 +5418,17 @@ IL_005f:
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:768>
 		int32_t L_25 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:769>
 		uint8_t* L_26 = V_3;
 		V_3 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_26, 1));
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:766>
 		uint8_t* L_27 = V_3;
 		int32_t L_28 = ((int32_t)*(L_27));
 		if (L_28)
@@ -8117,6 +5439,7 @@ IL_006d:
 
 IL_0071:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:773>
 		bool L_29 = V_2;
 		if (!L_29)
 		{
@@ -8124,11 +5447,14 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:775>
 		int32_t L_30 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:776>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_31 = ___0_number;
 		int32_t L_32 = L_31->___Scale;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(L_32, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:777>
 		int32_t L_33 = V_4;
 		if ((((int32_t)L_33) < ((int32_t)0)))
 		{
@@ -8136,12 +5462,14 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:777>
 		int32_t L_34 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_008b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:778>
 		int32_t L_35 = V_0;
 		int32_t L_36 = V_4;
 		int64_t L_37 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_36,NULL));
@@ -8153,10 +5481,12 @@ IL_008b:
 
 IL_0099:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:781>
 		int32_t L_39 = V_0;
 		return L_39;
 	}
 }
+// Method Definition Index: 90760
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_FormatGeneral_mD0670AB1AD479BEF2C33E21BD559533DF9BE8842 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* ___3_number, int32_t ___4_nMaxDigits, uint8_t ___5_expChar, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8178,10 +5508,14 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_FormatGener
 	int32_t G_B13_0 = 0;
 	uint8_t* G_B13_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:787>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_0 = ___3_number;
 		int32_t L_1 = L_0->___Scale;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:788>
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:789>
 		V_1 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:792>
 		int32_t L_2 = V_0;
 		int32_t L_3 = ___4_nMaxDigits;
 		if ((((int32_t)L_2) > ((int32_t)L_3)))
@@ -8199,16 +5533,20 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_FormatGener
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:794>
 		V_0 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:795>
 		V_1 = (bool)1;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:798>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_5 = ___3_number;
 		uint8_t* L_6;
 		L_6 = NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC_inline(L_5, NULL);
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:800>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_7 = ___3_number;
 		bool L_8 = L_7->___IsNegative;
 		if (!L_8)
@@ -8217,6 +5555,7 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:802>
 		int32_t* L_9 = ___1_destIndex;
 		int32_t L_10 = *(L_9);
 		int32_t L_11 = ___2_destLength;
@@ -8226,11 +5565,13 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:802>
 		return;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:803>
 		uint8_t* L_12 = ___0_dest;
 		int32_t* L_13 = ___1_destIndex;
 		int32_t* L_14 = ___1_destIndex;
@@ -8244,6 +5585,7 @@ IL_002c:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:806>
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_18) <= ((int32_t)0)))
 		{
@@ -8253,6 +5595,7 @@ IL_003a:
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:810>
 		int32_t* L_19 = ___1_destIndex;
 		int32_t L_20 = *(L_19);
 		int32_t L_21 = ___2_destLength;
@@ -8262,11 +5605,13 @@ IL_003e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:810>
 		return;
 	}
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:811>
 		uint8_t* L_22 = ___0_dest;
 		int32_t* L_23 = ___1_destIndex;
 		int32_t* L_24 = ___1_destIndex;
@@ -8303,6 +5648,7 @@ IL_0057:
 IL_005d:
 	{
 		*(((int8_t*)G_B13_1)) = ((int8_t)G_B13_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:812>
 		int32_t L_33 = V_0;
 		int32_t L_34 = ((int32_t)il2cpp_codegen_subtract(L_33, 1));
 		V_0 = L_34;
@@ -8317,6 +5663,7 @@ IL_005d:
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:816>
 		int32_t* L_35 = ___1_destIndex;
 		int32_t L_36 = *(L_35);
 		int32_t L_37 = ___2_destLength;
@@ -8326,11 +5673,13 @@ IL_0068:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:816>
 		return;
 	}
 
 IL_006e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:817>
 		uint8_t* L_38 = ___0_dest;
 		int32_t* L_39 = ___1_destIndex;
 		int32_t* L_40 = ___1_destIndex;
@@ -8344,6 +5693,7 @@ IL_006e:
 
 IL_007c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:820>
 		uint8_t* L_44 = V_2;
 		int32_t L_45 = ((int32_t)*(L_44));
 		if (L_45)
@@ -8361,6 +5711,7 @@ IL_007c:
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:822>
 		int32_t* L_47 = ___1_destIndex;
 		int32_t L_48 = *(L_47);
 		int32_t L_49 = ___2_destLength;
@@ -8370,11 +5721,13 @@ IL_0084:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:822>
 		return;
 	}
 
 IL_008a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:823>
 		uint8_t* L_50 = ___0_dest;
 		int32_t* L_51 = ___1_destIndex;
 		int32_t* L_52 = ___1_destIndex;
@@ -8389,6 +5742,7 @@ IL_008a:
 
 IL_009a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:827>
 		int32_t* L_56 = ___1_destIndex;
 		int32_t L_57 = *(L_56);
 		int32_t L_58 = ___2_destLength;
@@ -8398,11 +5752,13 @@ IL_009a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:827>
 		return;
 	}
 
 IL_00a0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:828>
 		uint8_t* L_59 = ___0_dest;
 		int32_t* L_60 = ___1_destIndex;
 		int32_t* L_61 = ___1_destIndex;
@@ -8412,12 +5768,14 @@ IL_00a0:
 		*(L_60) = ((int32_t)il2cpp_codegen_add(L_63, 1));
 		int32_t L_64 = V_3;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_59, L_64)))) = ((int8_t)((int32_t)48));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:829>
 		int32_t L_65 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_65, 1));
 	}
 
 IL_00b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:825>
 		int32_t L_66 = V_0;
 		if ((((int32_t)L_66) < ((int32_t)0)))
 		{
@@ -8430,6 +5788,7 @@ IL_00b2:
 
 IL_00b8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:834>
 		int32_t* L_67 = ___1_destIndex;
 		int32_t L_68 = *(L_67);
 		int32_t L_69 = ___2_destLength;
@@ -8439,11 +5798,13 @@ IL_00b8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:834>
 		return;
 	}
 
 IL_00be:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:835>
 		uint8_t* L_70 = ___0_dest;
 		int32_t* L_71 = ___1_destIndex;
 		int32_t* L_72 = ___1_destIndex;
@@ -8461,6 +5822,7 @@ IL_00be:
 
 IL_00d0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:832>
 		uint8_t* L_79 = V_2;
 		int32_t L_80 = ((int32_t)*(L_79));
 		if (L_80)
@@ -8471,6 +5833,7 @@ IL_00d0:
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:839>
 		bool L_81 = V_1;
 		if (!L_81)
 		{
@@ -8478,6 +5841,7 @@ IL_00d4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:841>
 		int32_t* L_82 = ___1_destIndex;
 		int32_t L_83 = *(L_82);
 		int32_t L_84 = ___2_destLength;
@@ -8487,11 +5851,13 @@ IL_00d4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:841>
 		return;
 	}
 
 IL_00dd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:842>
 		uint8_t* L_85 = ___0_dest;
 		int32_t* L_86 = ___1_destIndex;
 		int32_t* L_87 = ___1_destIndex;
@@ -8502,10 +5868,13 @@ IL_00dd:
 		int32_t L_90 = V_3;
 		uint8_t L_91 = ___5_expChar;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_85, L_90)))) = ((int8_t)L_91);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:844>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_92 = ___3_number;
 		int32_t L_93 = L_92->___Scale;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(L_93, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:845>
 		FormatOptions__ctor_m2B3F2187A54E5310ADA5F9A4AD63E19A07FF63CD((&V_5), 2, (int8_t)0, (uint8_t)2, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:847>
 		uint8_t* L_94 = ___0_dest;
 		int32_t* L_95 = ___1_destIndex;
 		int32_t L_96 = ___2_destLength;
@@ -8518,9 +5887,11 @@ IL_00dd:
 
 IL_010d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:849>
 		return;
 	}
 }
+// Method Definition Index: 90761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_RoundNumber_m6671299075FD59BA7D050A42A57DE4E83D8DB2CF (NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* ___0_number, int32_t ___1_pos, bool ___2_isCorrectlyRounded, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8533,22 +5904,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_RoundNumber_m6671299075FD59B
 	uint8_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:853>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_0 = ___0_number;
 		uint8_t* L_1;
 		L_1 = NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:855>
 		V_1 = 0;
 		goto IL_000f;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:857>
 		int32_t L_2 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_2, 1));
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:856>
 		int32_t L_3 = V_1;
 		int32_t L_4 = ___1_pos;
 		if ((((int32_t)L_3) >= ((int32_t)L_4)))
@@ -8568,6 +5943,7 @@ IL_000f:
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:859>
 		int32_t L_8 = V_1;
 		int32_t L_9 = ___1_pos;
 		if ((!(((uint32_t)L_8) == ((uint32_t)L_9))))
@@ -8593,12 +5969,14 @@ IL_0019:
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:862>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:861>
 		int32_t L_15 = V_1;
 		if ((((int32_t)L_15) <= ((int32_t)0)))
 		{
@@ -8617,6 +5995,7 @@ IL_002d:
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:864>
 		int32_t L_19 = V_1;
 		if ((((int32_t)L_19) <= ((int32_t)0)))
 		{
@@ -8624,6 +6003,7 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:866>
 		uint8_t* L_20 = V_0;
 		int32_t L_21 = V_1;
 		uint8_t* L_22 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_20, ((int32_t)il2cpp_codegen_subtract(L_21, 1))));
@@ -8635,25 +6015,30 @@ IL_003b:
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:870>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_25 = ___0_number;
 		int32_t* L_26 = (int32_t*)(&L_25->___Scale);
 		int32_t* L_27 = L_26;
 		int32_t L_28 = *(L_27);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_28, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:871>
 		uint8_t* L_29 = V_0;
 		*(((int8_t*)L_29)) = ((int8_t)((int32_t)49));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:872>
 		V_1 = 1;
 		goto IL_0071;
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:878>
 		int32_t L_30 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_30, 1));
 	}
 
 IL_0063:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:877>
 		int32_t L_31 = V_1;
 		if ((((int32_t)L_31) <= ((int32_t)0)))
 		{
@@ -8672,6 +6057,7 @@ IL_0063:
 
 IL_0071:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:881>
 		int32_t L_35 = V_1;
 		if (L_35)
 		{
@@ -8679,29 +6065,36 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:883>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_36 = ___0_number;
 		L_36->___Scale = 0;
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:886>
 		uint8_t* L_37 = V_0;
 		int32_t L_38 = V_1;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_37, L_38)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:887>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* L_39 = ___0_number;
 		int32_t L_40 = V_1;
 		L_39->___DigitsCount = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:888>
 		return;
 	}
 }
+// Method Definition Index: 90762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_ShouldRoundUp_m93A0956A3AC2E36E56A8517C14BE780A1E8E99F4 (uint8_t* ___0_dig, int32_t ___1_i, bool ___2_isCorrectlyRounded, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:905>
 		uint8_t* L_0 = ___0_dig;
 		int32_t L_1 = ___1_i;
 		int32_t L_2 = ((int32_t)*(((uint8_t*)il2cpp_codegen_add((intptr_t)L_0, L_1))));
 		V_0 = (uint8_t)L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:907>
 		uint8_t L_3 = V_0;
 		bool L_4 = ___2_isCorrectlyRounded;
 		if (!((int32_t)(((((int32_t)L_3) == ((int32_t)0))? 1 : 0)|(int32_t)L_4)))
@@ -8710,15 +6103,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstString_ShouldRoundUp_m93A0956A3AC2E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:910>
 		return (bool)0;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:919>
 		uint8_t L_5 = V_0;
 		return (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)53)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 90763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_LogBase2_m2F319D1D37390348D8304E3DEBBD4530FC8871B0 (uint32_t ___0_val, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8730,8 +6126,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_LogBase2_m2F319D1D373903
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:74>
 		uint32_t L_0 = ___0_val;
 		V_0 = ((int32_t)((uint32_t)L_0>>((int32_t)24)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:75>
 		uint32_t L_1 = V_0;
 		if (!L_1)
 		{
@@ -8739,6 +6137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_LogBase2_m2F319D1D373903
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:76>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable;
 		uint32_t L_3 = V_0;
@@ -8750,8 +6149,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_LogBase2_m2F319D1D373903
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:78>
 		uint32_t L_6 = ___0_val;
 		V_0 = ((int32_t)((uint32_t)L_6>>((int32_t)16)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:79>
 		uint32_t L_7 = V_0;
 		if (!L_7)
 		{
@@ -8759,6 +6160,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:80>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable;
 		uint32_t L_9 = V_0;
@@ -8770,8 +6172,10 @@ IL_0013:
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:82>
 		uint32_t L_12 = ___0_val;
 		V_0 = ((int32_t)((uint32_t)L_12>>8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:83>
 		uint32_t L_13 = V_0;
 		if (!L_13)
 		{
@@ -8779,6 +6183,7 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:84>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = ((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable;
 		uint32_t L_15 = V_0;
@@ -8790,6 +6195,7 @@ IL_0026:
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:86>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = ((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable;
 		uint32_t L_19 = ___0_val;
@@ -8799,16 +6205,19 @@ IL_0037:
 		return L_21;
 	}
 }
+// Method Definition Index: 90764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_BigInt_Compare_m51FF09779D622DBD964086F559738DF85288EB28 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_lhs, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_rhs, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:173>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___0_lhs;
 		int32_t L_1 = L_0->___m_length;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___1_rhs;
 		int32_t L_3 = L_2->___m_length;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:174>
 		int32_t L_4 = V_0;
 		if (!L_4)
 		{
@@ -8816,12 +6225,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstString_BigInt_Compare_m51FF09779
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:175>
 		int32_t L_5 = V_0;
 		return L_5;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:178>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_6 = ___0_lhs;
 		int32_t L_7 = L_6->___m_length;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_7, 1));
@@ -8830,6 +6241,7 @@ IL_0013:
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:180>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_8 = ___0_lhs;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_9 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_8->___m_blocks);
 		uint32_t* L_10 = (uint32_t*)(&L_9->___FixedElementField);
@@ -8848,6 +6260,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:182>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_20 = ___0_lhs;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_21 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_20->___m_blocks);
 		uint32_t* L_22 = (uint32_t*)(&L_21->___FixedElementField);
@@ -8866,22 +6279,26 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:183>
 		return 1;
 	}
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:185>
 		return (-1);
 	}
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:178>
 		int32_t L_32 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_32, 1));
 	}
 
 IL_006e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:178>
 		int32_t L_33 = V_1;
 		if ((((int32_t)L_33) >= ((int32_t)0)))
 		{
@@ -8889,9 +6306,11 @@ IL_006e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:189>
 		return 0;
 	}
 }
+// Method Definition Index: 90765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_mF652852521D74DAB4F1AC5D011EA2C00CB99A7EA (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_lhs, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___2_rhs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8902,6 +6321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_mF652852521D74DAB
 	}
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:197>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___1_lhs;
 		int32_t L_1 = L_0->___m_length;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___2_rhs;
@@ -8912,6 +6332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_mF652852521D74DAB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:199>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_4 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_5 = ___2_rhs;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_6 = ___1_lhs;
@@ -8922,14 +6343,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_mF652852521D74DAB
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:203>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_7 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_8 = ___1_lhs;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_9 = ___2_rhs;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Add_internal_m2B84DF7C286A9C5F855143679991D3672807BBC3(L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:205>
 		return;
 	}
 }
+// Method Definition Index: 90766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_internal_m2B84DF7C286A9C5F855143679991D3672807BBC3 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_pLarge, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___2_pSmall, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -8948,21 +6372,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_internal_m2B84DF7
 	uint64_t V_13 = 0;
 	uint64_t V_14 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:208>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___1_pLarge;
 		int32_t L_1 = L_0->___m_length;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:209>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___2_pSmall;
 		int32_t L_3 = L_2->___m_length;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:212>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_4 = ___0_pResult;
 		int32_t L_5 = V_0;
 		L_4->___m_length = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:215>
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = L_6;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_7 = ___1_pLarge;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_8 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_7->___m_blocks);
 		uint32_t* L_9 = (uint32_t*)(&L_8->___FixedElementField);
 		V_4 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:216>
 		uint32_t* L_10 = V_4;
 		uintptr_t L_11 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_10,NULL));
 		V_3 = (uint32_t*)L_11;
@@ -8970,6 +6399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_internal_m2B84DF7
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_13 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_12->___m_blocks);
 		uint32_t* L_14 = (uint32_t*)(&L_13->___FixedElementField);
 		V_6 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:217>
 		uint32_t* L_15 = V_6;
 		uintptr_t L_16 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_15,NULL));
 		V_5 = (uint32_t*)L_16;
@@ -8977,17 +6407,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_internal_m2B84DF7
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_18 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_17->___m_blocks);
 		uint32_t* L_19 = (uint32_t*)(&L_18->___FixedElementField);
 		V_7 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:218>
 		uint32_t* L_20 = V_7;
 		uintptr_t L_21 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_20,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:220>
 		uint32_t* L_22 = V_3;
 		V_8 = L_22;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:221>
 		uint32_t* L_23 = V_5;
 		V_9 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:222>
 		V_10 = (uint32_t*)L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:223>
 		uint32_t* L_24 = V_8;
 		int32_t L_25 = V_0;
 		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
 		V_11 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:224>
 		uint32_t* L_27 = V_9;
 		int32_t L_28 = V_1;
 		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
@@ -8997,6 +6433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Add_internal_m2B84DF7
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:228>
 		uint64_t L_30 = V_2;
 		uint32_t* L_31 = V_8;
 		int32_t L_32 = ((int32_t)*(L_31));
@@ -9005,23 +6442,29 @@ IL_0068:
 		int32_t L_35 = ((int32_t)*(L_34));
 		uint64_t L_36 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_35,NULL));
 		V_13 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_30, (int64_t)L_33)), (int64_t)L_36));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:229>
 		uint64_t L_37 = V_13;
 		V_2 = ((int64_t)((uint64_t)L_37>>((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:230>
 		uint32_t* L_38 = V_10;
 		uint64_t L_39 = V_13;
 		uint64_t L_40 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_41 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_39&(int64_t)L_40)),NULL));
 		*(((int32_t*)L_38)) = ((int32_t)L_41);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:231>
 		uint32_t* L_42 = V_8;
 		V_8 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_42, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:232>
 		uint32_t* L_43 = V_9;
 		V_9 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_43, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:233>
 		uint32_t* L_44 = V_10;
 		V_10 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_44, 4));
 	}
 
 IL_0096:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:226>
 		uint32_t* L_45 = V_9;
 		uint32_t* L_46 = V_12;
 		if ((!(((uintptr_t)L_45) == ((uintptr_t)L_46))))
@@ -9035,26 +6478,32 @@ IL_0096:
 
 IL_009e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:239>
 		uint64_t L_47 = V_2;
 		uint32_t* L_48 = V_8;
 		int32_t L_49 = ((int32_t)*(L_48));
 		uint64_t L_50 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_49,NULL));
 		V_14 = ((int64_t)il2cpp_codegen_add((int64_t)L_47, (int64_t)L_50));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:240>
 		uint64_t L_51 = V_14;
 		V_2 = ((int64_t)((uint64_t)L_51>>((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:241>
 		uint32_t* L_52 = V_10;
 		uint64_t L_53 = V_14;
 		uint64_t L_54 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_55 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_53&(int64_t)L_54)),NULL));
 		*(((int32_t*)L_52)) = ((int32_t)L_55);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:242>
 		uint32_t* L_56 = V_8;
 		V_8 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_56, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:243>
 		uint32_t* L_57 = V_10;
 		V_10 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_57, 4));
 	}
 
 IL_00c1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:237>
 		uint32_t* L_58 = V_8;
 		uint32_t* L_59 = V_11;
 		if ((!(((uintptr_t)L_58) == ((uintptr_t)L_59))))
@@ -9063,6 +6512,7 @@ IL_00c1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:247>
 		uint64_t L_60 = V_2;
 		if (!L_60)
 		{
@@ -9070,8 +6520,10 @@ IL_00c1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:251>
 		uint32_t* L_61 = V_10;
 		*(((int32_t*)L_61)) = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:252>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_62 = ___0_pResult;
 		int32_t L_63 = V_0;
 		L_62->___m_length = ((int32_t)il2cpp_codegen_add(L_63, 1));
@@ -9080,6 +6532,7 @@ IL_00c1:
 
 IL_00d9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:256>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_64 = ___0_pResult;
 		int32_t L_65 = V_0;
 		L_64->___m_length = L_65;
@@ -9093,9 +6546,11 @@ IL_00e0:
 		V_6 = (uint32_t*)L_67;
 		uintptr_t L_68 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_4 = (uint32_t*)L_68;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:259>
 		return;
 	}
 }
+// Method Definition Index: 90767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_m35A2F6E44C81B11FDD3FCD17C42469FBFB5648F9 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_lhs, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___2_rhs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9106,6 +6561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_m35A2F6E44C8
 	}
 	CHECKED_LOCAL(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit);
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:266>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___1_lhs;
 		int32_t L_1 = L_0->___m_length;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___2_rhs;
@@ -9116,6 +6572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_m35A2F6E44C8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:268>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_4 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_5 = ___2_rhs;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_6 = ___1_lhs;
@@ -9126,14 +6583,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_m35A2F6E44C8
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:272>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_7 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_8 = ___1_lhs;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_9 = ___2_rhs;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply_internal_mD464DD354B5ABB9774D243C9AC63CA01AA2879A1(L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:274>
 		return;
 	}
 }
+// Method Definition Index: 90768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_internal_mD464DD354B5ABB9774D243C9AC63CA01AA2879A1 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_pLarge, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___2_pSmall, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -9152,29 +6612,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_internal_mD4
 	uint64_t V_13 = 0;
 	uint64_t V_14 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:279>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___1_pLarge;
 		int32_t L_1 = L_0->___m_length;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___2_pSmall;
 		int32_t L_3 = L_2->___m_length;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:284>
 		V_1 = 0;
 		goto IL_0028;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:285>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_4 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_5 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_4->___m_blocks);
 		uint32_t* L_6 = (uint32_t*)(&L_5->___FixedElementField);
 		int32_t L_7 = V_1;
 		intptr_t L_8 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_7,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_6, ((intptr_t)il2cpp_codegen_multiply(L_8, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:284>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:284>
 		int32_t L_10 = V_1;
 		int32_t L_11 = V_0;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -9187,9 +6652,12 @@ IL_0028:
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_13 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_12->___m_blocks);
 		uint32_t* L_14 = (uint32_t*)(&L_13->___FixedElementField);
 		V_2 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:288>
 		uint32_t* L_15 = V_2;
 		uintptr_t L_16 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_15,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:290>
 		V_3 = (uint32_t*)L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:291>
 		uint32_t* L_17 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_18 = ___1_pLarge;
 		int32_t L_19 = L_18->___m_length;
@@ -9199,29 +6667,36 @@ IL_0028:
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_22 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_21->___m_blocks);
 		uint32_t* L_23 = (uint32_t*)(&L_22->___FixedElementField);
 		V_5 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:294>
 		uint32_t* L_24 = V_5;
 		uintptr_t L_25 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_24,NULL));
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_26 = ___2_pSmall;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_27 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_26->___m_blocks);
 		uint32_t* L_28 = (uint32_t*)(&L_27->___FixedElementField);
 		V_6 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:295>
 		uint32_t* L_29 = V_6;
 		uintptr_t L_30 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_29,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:297>
 		V_7 = (uint32_t*)L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:298>
 		uint32_t* L_31 = V_7;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_32 = ___2_pSmall;
 		int32_t L_33 = L_32->___m_length;
 		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
 		V_8 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:299>
 		V_9 = (uint32_t*)L_25;
 		goto IL_00d9;
 	}
 
 IL_007c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:303>
 		uint32_t* L_35 = V_7;
 		int32_t L_36 = ((int32_t)*(L_35));
 		V_10 = L_36;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:304>
 		uint32_t L_37 = V_10;
 		if (!L_37)
 		{
@@ -9229,16 +6704,20 @@ IL_007c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:306>
 		uint32_t* L_38 = V_3;
 		V_11 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:307>
 		uint32_t* L_39 = V_9;
 		V_12 = L_39;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:308>
 		int64_t L_40 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_13 = L_40;
 	}
 
 IL_0090:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:311>
 		uint32_t* L_41 = V_12;
 		int32_t L_42 = ((int32_t)*(L_41));
 		uint64_t L_43 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_42,NULL));
@@ -9249,17 +6728,22 @@ IL_0090:
 		uint64_t L_48 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_47,NULL));
 		uint64_t L_49 = V_13;
 		V_14 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_43, ((int64_t)il2cpp_codegen_multiply((int64_t)L_46, (int64_t)L_48)))), (int64_t)L_49));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:312>
 		uint64_t L_50 = V_14;
 		V_13 = ((int64_t)((uint64_t)L_50>>((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:313>
 		uint32_t* L_51 = V_12;
 		uint64_t L_52 = V_14;
 		uint64_t L_53 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_54 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_52&(int64_t)L_53)),NULL));
 		*(((int32_t*)L_51)) = ((int32_t)L_54);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:314>
 		uint32_t* L_55 = V_11;
 		V_11 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_55, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:315>
 		uint32_t* L_56 = V_12;
 		V_12 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_56, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:316>
 		uint32_t* L_57 = V_11;
 		uint32_t* L_58 = V_4;
 		if ((!(((uintptr_t)L_57) == ((uintptr_t)L_58))))
@@ -9268,6 +6752,7 @@ IL_0090:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:319>
 		uint32_t* L_59 = V_12;
 		uint64_t L_60 = V_13;
 		uint64_t L_61 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
@@ -9277,14 +6762,17 @@ IL_0090:
 
 IL_00cd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:300>
 		uint32_t* L_63 = V_7;
 		V_7 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_63, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:300>
 		uint32_t* L_64 = V_9;
 		V_9 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_64, 4));
 	}
 
 IL_00d9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:300>
 		uint32_t* L_65 = V_7;
 		uint32_t* L_66 = V_8;
 		if ((!(((uintptr_t)L_65) == ((uintptr_t)L_66))))
@@ -9293,6 +6781,7 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:324>
 		int32_t L_67 = V_0;
 		if ((((int32_t)L_67) <= ((int32_t)0)))
 		{
@@ -9312,6 +6801,7 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:325>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_74 = ___0_pResult;
 		int32_t L_75 = V_0;
 		L_74->___m_length = ((int32_t)il2cpp_codegen_subtract(L_75, 1));
@@ -9320,6 +6810,7 @@ IL_00d9:
 
 IL_0103:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:327>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_76 = ___0_pResult;
 		int32_t L_77 = V_0;
 		L_76->___m_length = L_77;
@@ -9333,9 +6824,11 @@ IL_010a:
 		V_5 = (uint32_t*)L_79;
 		uintptr_t L_80 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = (uint32_t*)L_80;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:330>
 		return;
 	}
 }
+// Method Definition Index: 90769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_mE2B6CA1B5BEB924A4CFB672AB71D4CCF3C79FABA (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_lhs, uint32_t ___2_rhs, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -9347,11 +6840,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_mE2B6CA1B5BE
 	uint32_t* V_6 = NULL;
 	uint64_t V_7 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:338>
 		V_0 = 0;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_1 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_0->___m_blocks);
 		uint32_t* L_2 = (uint32_t*)(&L_1->___FixedElementField);
 		V_2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:339>
 		uint32_t* L_3 = V_2;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_3,NULL));
 		V_1 = (uint32_t*)L_4;
@@ -9359,11 +6854,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_mE2B6CA1B5BE
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_6 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_5->___m_blocks);
 		uint32_t* L_7 = (uint32_t*)(&L_6->___FixedElementField);
 		V_3 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:340>
 		uint32_t* L_8 = V_3;
 		uintptr_t L_9 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_8,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:342>
 		uint32_t* L_10 = V_1;
 		V_4 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:343>
 		V_5 = (uint32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:344>
 		uint32_t* L_11 = V_5;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_12 = ___1_lhs;
 		int32_t L_13 = L_12->___m_length;
@@ -9374,6 +6873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply_mE2B6CA1B5BE
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:347>
 		uint32_t* L_15 = V_5;
 		int32_t L_16 = ((int32_t)*(L_15));
 		uint64_t L_17 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_16,NULL));
@@ -9382,22 +6882,27 @@ IL_0034:
 		uint32_t L_20 = V_0;
 		uint64_t L_21 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_20,NULL));
 		V_7 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_multiply((int64_t)L_17, (int64_t)L_19)), (int64_t)L_21));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:348>
 		uint32_t* L_22 = V_4;
 		uint64_t L_23 = V_7;
 		uint64_t L_24 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_25 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_23&(int64_t)L_24)),NULL));
 		*(((int32_t*)L_22)) = ((int32_t)L_25);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:349>
 		uint64_t L_26 = V_7;
 		uint32_t L_27 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((uint64_t)L_26>>((int32_t)32))),NULL));
 		V_0 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:345>
 		uint32_t* L_28 = V_5;
 		V_5 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_28, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:345>
 		uint32_t* L_29 = V_4;
 		V_4 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_29, 4));
 	}
 
 IL_005c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:345>
 		uint32_t* L_30 = V_5;
 		uint32_t* L_31 = V_6;
 		if ((!(((uintptr_t)L_30) == ((uintptr_t)L_31))))
@@ -9406,6 +6911,7 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:353>
 		uint32_t L_32 = V_0;
 		if (!L_32)
 		{
@@ -9413,9 +6919,11 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:357>
 		uint32_t* L_33 = V_4;
 		uint32_t L_34 = V_0;
 		*(((int32_t*)L_33)) = ((int32_t)L_34);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:358>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_35 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_36 = ___1_lhs;
 		int32_t L_37 = L_36->___m_length;
@@ -9425,6 +6933,7 @@ IL_005c:
 
 IL_0079:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:362>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_38 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_39 = ___1_lhs;
 		int32_t L_40 = L_39->___m_length;
@@ -9437,9 +6946,11 @@ IL_0085:
 		V_3 = (uint32_t*)L_41;
 		uintptr_t L_42 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = (uint32_t*)L_42;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:365>
 		return;
 	}
 }
+// Method Definition Index: 90770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m5B20533EC78BBECD044C1235B96284A39CD3D963 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_input, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -9451,11 +6962,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m5B20533EC7
 	uint32_t* V_6 = NULL;
 	uint32_t V_7 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:373>
 		V_0 = 0;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_1 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_0->___m_blocks);
 		uint32_t* L_2 = (uint32_t*)(&L_1->___FixedElementField);
 		V_2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:375>
 		uint32_t* L_3 = V_2;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_3,NULL));
 		V_1 = (uint32_t*)L_4;
@@ -9463,11 +6976,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m5B20533EC7
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_6 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_5->___m_blocks);
 		uint32_t* L_7 = (uint32_t*)(&L_6->___FixedElementField);
 		V_3 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:376>
 		uint32_t* L_8 = V_3;
 		uintptr_t L_9 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_8,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:378>
 		uint32_t* L_10 = V_1;
 		V_4 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:379>
 		V_5 = (uint32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:380>
 		uint32_t* L_11 = V_5;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_12 = ___1_input;
 		int32_t L_13 = L_12->___m_length;
@@ -9478,23 +6995,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m5B20533EC7
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:383>
 		uint32_t* L_15 = V_5;
 		int32_t L_16 = ((int32_t)*(L_15));
 		V_7 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:384>
 		uint32_t* L_17 = V_4;
 		uint32_t L_18 = V_7;
 		uint32_t L_19 = V_0;
 		*(((int32_t*)L_17)) = ((int32_t)(((int32_t)((int32_t)L_18<<1))|(int32_t)L_19));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:385>
 		uint32_t L_20 = V_7;
 		V_0 = ((int32_t)((uint32_t)L_20>>((int32_t)31)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:381>
 		uint32_t* L_21 = V_5;
 		V_5 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_21, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:381>
 		uint32_t* L_22 = V_4;
 		V_4 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_22, 4));
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:381>
 		uint32_t* L_23 = V_5;
 		uint32_t* L_24 = V_6;
 		if ((!(((uintptr_t)L_23) == ((uintptr_t)L_24))))
@@ -9503,6 +7026,7 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:388>
 		uint32_t L_25 = V_0;
 		if (!L_25)
 		{
@@ -9510,9 +7034,11 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:392>
 		uint32_t* L_26 = V_4;
 		uint32_t L_27 = V_0;
 		*(((int32_t*)L_26)) = ((int32_t)L_27);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:393>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_28 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_29 = ___1_input;
 		int32_t L_30 = L_29->___m_length;
@@ -9522,6 +7048,7 @@ IL_0054:
 
 IL_0071:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:397>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_31 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_32 = ___1_input;
 		int32_t L_33 = L_32->___m_length;
@@ -9534,9 +7061,11 @@ IL_007d:
 		V_3 = (uint32_t*)L_34;
 		uintptr_t L_35 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = (uint32_t*)L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:400>
 		return;
 	}
 }
+// Method Definition Index: 90771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m29F699BF3248269DB8FEEDC89CA57C1FFEBB95B5 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -9545,14 +7074,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m29F699BF32
 	uint32_t* V_3 = NULL;
 	uint32_t V_4 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:408>
 		V_0 = 0;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_1 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_0->___m_blocks);
 		uint32_t* L_2 = (uint32_t*)(&L_1->___FixedElementField);
 		V_1 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:410>
 		uint32_t* L_3 = V_1;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_3,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:412>
 		V_2 = (uint32_t*)L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:413>
 		uint32_t* L_5 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_6 = ___0_pResult;
 		int32_t L_7 = L_6->___m_length;
@@ -9563,21 +7096,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply2_m29F699BF32
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:416>
 		uint32_t* L_9 = V_2;
 		int32_t L_10 = ((int32_t)*(L_9));
 		V_4 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:417>
 		uint32_t* L_11 = V_2;
 		uint32_t L_12 = V_4;
 		uint32_t L_13 = V_0;
 		*(((int32_t*)L_11)) = ((int32_t)(((int32_t)((int32_t)L_12<<1))|(int32_t)L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:418>
 		uint32_t L_14 = V_4;
 		V_0 = ((int32_t)((uint32_t)L_14>>((int32_t)31)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:414>
 		uint32_t* L_15 = V_2;
 		V_2 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_15, 4));
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:414>
 		uint32_t* L_16 = V_2;
 		uint32_t* L_17 = V_3;
 		if ((!(((uintptr_t)L_16) == ((uintptr_t)L_17))))
@@ -9586,6 +7124,7 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:421>
 		uint32_t L_18 = V_0;
 		if (!L_18)
 		{
@@ -9593,9 +7132,11 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:425>
 		uint32_t* L_19 = V_2;
 		uint32_t L_20 = V_0;
 		*(((int32_t*)L_19)) = ((int32_t)L_20);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:426>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_21 = ___0_pResult;
 		int32_t* L_22 = (int32_t*)(&L_21->___m_length);
 		int32_t* L_23 = L_22;
@@ -9607,9 +7148,11 @@ IL_004a:
 	{
 		uintptr_t L_25 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_1 = (uint32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:429>
 		return;
 	}
 }
+// Method Definition Index: 90772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, const RuntimeMethod* method) 
 {
 	uint64_t V_0 = 0;
@@ -9618,15 +7161,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply10_m6F3551E63
 	uint32_t* V_3 = NULL;
 	uint64_t V_4 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:437>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_0 = L_0;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_1 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_2 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_1->___m_blocks);
 		uint32_t* L_3 = (uint32_t*)(&L_2->___FixedElementField);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:439>
 		uint32_t* L_4 = V_1;
 		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_4,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:441>
 		V_2 = (uint32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:442>
 		uint32_t* L_6 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_7 = ___0_pResult;
 		int32_t L_8 = L_7->___m_length;
@@ -9637,25 +7184,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Multiply10_m6F3551E63
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:445>
 		uint32_t* L_10 = V_2;
 		int32_t L_11 = ((int32_t)*(L_10));
 		uint64_t L_12 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_11,NULL));
 		int64_t L_13 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)10),NULL));
 		uint64_t L_14 = V_0;
 		V_4 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_multiply((int64_t)L_12, L_13)), (int64_t)L_14));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:446>
 		uint32_t* L_15 = V_2;
 		uint64_t L_16 = V_4;
 		uint64_t L_17 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_18 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_16&(int64_t)L_17)),NULL));
 		*(((int32_t*)L_15)) = ((int32_t)L_18);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:447>
 		uint64_t L_19 = V_4;
 		V_0 = ((int64_t)((uint64_t)L_19>>((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:443>
 		uint32_t* L_20 = V_2;
 		V_2 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_20, 4));
 	}
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:443>
 		uint32_t* L_21 = V_2;
 		uint32_t* L_22 = V_3;
 		if ((!(((uintptr_t)L_21) == ((uintptr_t)L_22))))
@@ -9664,6 +7216,7 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:450>
 		uint64_t L_23 = V_0;
 		if (!L_23)
 		{
@@ -9671,10 +7224,12 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:454>
 		uint32_t* L_24 = V_2;
 		uint64_t L_25 = V_0;
 		uint32_t L_26 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_25,NULL));
 		*(((int32_t*)L_24)) = ((int32_t)L_26);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:455>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_27 = ___0_pResult;
 		int32_t* L_28 = (int32_t*)(&L_27->___m_length);
 		int32_t* L_29 = L_28;
@@ -9686,14 +7241,17 @@ IL_0053:
 	{
 		uintptr_t L_31 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_1 = (uint32_t*)L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:458>
 		return;
 	}
 }
+// Method Definition Index: 90773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 BurstString_g_PowerOf10_Big_m05543D68CE2507D715E8B9AE33AC6106BFD32F27 (int32_t ___0_i, const RuntimeMethod* method) 
 {
 	tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:485>
 		int32_t L_0 = ___0_i;
 		if (L_0)
 		{
@@ -9701,7 +7259,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080EC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:488>
 		(&V_0)->___m_length = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:489>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_1 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_2 = (uint32_t*)(&L_1->___FixedElementField);
 		*(((int32_t*)L_2)) = ((int32_t)100000000);
@@ -9710,6 +7270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080EC
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:491>
 		int32_t L_3 = ___0_i;
 		if ((!(((uint32_t)L_3) == ((uint32_t)1))))
 		{
@@ -9717,10 +7278,13 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:495>
 		(&V_0)->___m_length = 2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:496>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_4 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_5 = (uint32_t*)(&L_4->___FixedElementField);
 		*(((int32_t*)L_5)) = ((int32_t)1874919424);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:497>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_6 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_7 = (uint32_t*)(&L_6->___FixedElementField);
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_7, 4)))) = ((int32_t)2328306);
@@ -9729,6 +7293,7 @@ IL_0022:
 
 IL_0059:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:499>
 		int32_t L_8 = ___0_i;
 		if ((!(((uint32_t)L_8) == ((uint32_t)2))))
 		{
@@ -9736,17 +7301,22 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:503>
 		(&V_0)->___m_length = 4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:504>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_9 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_10 = (uint32_t*)(&L_9->___FixedElementField);
 		*(((int32_t*)L_10)) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:505>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_11 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_12 = (uint32_t*)(&L_11->___FixedElementField);
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_12, 4)))) = ((int32_t)-2052264063);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:506>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_13 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_14 = (uint32_t*)(&L_13->___FixedElementField);
 		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_14, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))))) = ((int32_t)762134875);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:507>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_16 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_17 = (uint32_t*)(&L_16->___FixedElementField);
 		intptr_t L_18 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
@@ -9756,6 +7326,7 @@ IL_0059:
 
 IL_00ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:509>
 		int32_t L_19 = ___0_i;
 		if ((!(((uint32_t)L_19) == ((uint32_t)3))))
 		{
@@ -9763,29 +7334,37 @@ IL_00ba:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:513>
 		(&V_0)->___m_length = 7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:514>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_20 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_21 = (uint32_t*)(&L_20->___FixedElementField);
 		*(((int32_t*)L_21)) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:515>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_22 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_23 = (uint32_t*)(&L_22->___FixedElementField);
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_23, 4)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:516>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_24 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_25 = (uint32_t*)(&L_24->___FixedElementField);
 		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))))) = ((int32_t)-1083564287);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:517>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_27 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_28 = (uint32_t*)(&L_27->___FixedElementField);
 		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))))) = ((int32_t)1849224548);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:518>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_30 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_31 = (uint32_t*)(&L_30->___FixedElementField);
 		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(4,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_32, 4)))))) = ((int32_t)-626550803);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:519>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_33 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_34 = (uint32_t*)(&L_33->___FixedElementField);
 		intptr_t L_35 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(5,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_35, 4)))))) = ((int32_t)-381683212);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:520>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_36 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_37 = (uint32_t*)(&L_36->___FixedElementField);
 		intptr_t L_38 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(6,NULL));
@@ -9795,6 +7374,7 @@ IL_00ba:
 
 IL_015f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:522>
 		int32_t L_39 = ___0_i;
 		if ((!(((uint32_t)L_39) == ((uint32_t)4))))
 		{
@@ -9802,57 +7382,72 @@ IL_015f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:530>
 		(&V_0)->___m_length = ((int32_t)14);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:531>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_40 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_41 = (uint32_t*)(&L_40->___FixedElementField);
 		*(((int32_t*)L_41)) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:532>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_42 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_43 = (uint32_t*)(&L_42->___FixedElementField);
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_43, 4)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:533>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_44 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_45 = (uint32_t*)(&L_44->___FixedElementField);
 		intptr_t L_46 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_45, ((intptr_t)il2cpp_codegen_multiply(L_46, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:534>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_47 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_48 = (uint32_t*)(&L_47->___FixedElementField);
 		intptr_t L_49 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_48, ((intptr_t)il2cpp_codegen_multiply(L_49, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:535>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_50 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_51 = (uint32_t*)(&L_50->___FixedElementField);
 		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(4,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_51, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))))) = ((int32_t)781532673);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:536>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_53 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_54 = (uint32_t*)(&L_53->___FixedElementField);
 		intptr_t L_55 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(5,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_54, ((intptr_t)il2cpp_codegen_multiply(L_55, 4)))))) = ((int32_t)64985353);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:537>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_56 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_57 = (uint32_t*)(&L_56->___FixedElementField);
 		intptr_t L_58 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(6,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_57, ((intptr_t)il2cpp_codegen_multiply(L_58, 4)))))) = ((int32_t)253049085);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:538>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_59 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_60 = (uint32_t*)(&L_59->___FixedElementField);
 		intptr_t L_61 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(7,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(L_61, 4)))))) = ((int32_t)594863151);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:539>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_62 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_63 = (uint32_t*)(&L_62->___FixedElementField);
 		intptr_t L_64 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(8,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(L_64, 4)))))) = ((int32_t)-741345812);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:540>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_65 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_66 = (uint32_t*)(&L_65->___FixedElementField);
 		intptr_t L_67 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)9),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_66, ((intptr_t)il2cpp_codegen_multiply(L_67, 4)))))) = ((int32_t)-1006314488);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:541>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_68 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_69 = (uint32_t*)(&L_68->___FixedElementField);
 		intptr_t L_70 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)10),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_69, ((intptr_t)il2cpp_codegen_multiply(L_70, 4)))))) = ((int32_t)-1127370534);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:542>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_71 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_72 = (uint32_t*)(&L_71->___FixedElementField);
 		intptr_t L_73 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)11),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_72, ((intptr_t)il2cpp_codegen_multiply(L_73, 4)))))) = ((int32_t)-1506574567);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:543>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_74 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_75 = (uint32_t*)(&L_74->___FixedElementField);
 		intptr_t L_76 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)12),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_75, ((intptr_t)il2cpp_codegen_multiply(L_76, 4)))))) = ((int32_t)-383834621);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:544>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_77 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_78 = (uint32_t*)(&L_77->___FixedElementField);
 		intptr_t L_79 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)13),NULL));
@@ -9862,109 +7457,137 @@ IL_015f:
 
 IL_02a3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:558>
 		(&V_0)->___m_length = ((int32_t)27);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:559>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_80 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_81 = (uint32_t*)(&L_80->___FixedElementField);
 		*(((int32_t*)L_81)) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:560>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_82 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_83 = (uint32_t*)(&L_82->___FixedElementField);
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_83, 4)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:561>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_84 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_85 = (uint32_t*)(&L_84->___FixedElementField);
 		intptr_t L_86 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_85, ((intptr_t)il2cpp_codegen_multiply(L_86, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:562>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_87 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_88 = (uint32_t*)(&L_87->___FixedElementField);
 		intptr_t L_89 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_88, ((intptr_t)il2cpp_codegen_multiply(L_89, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:563>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_90 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_91 = (uint32_t*)(&L_90->___FixedElementField);
 		intptr_t L_92 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(4,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_91, ((intptr_t)il2cpp_codegen_multiply(L_92, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:564>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_93 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_94 = (uint32_t*)(&L_93->___FixedElementField);
 		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(5,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_94, ((intptr_t)il2cpp_codegen_multiply(L_95, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:565>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_96 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_97 = (uint32_t*)(&L_96->___FixedElementField);
 		intptr_t L_98 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(6,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_97, ((intptr_t)il2cpp_codegen_multiply(L_98, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:566>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_99 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_100 = (uint32_t*)(&L_99->___FixedElementField);
 		intptr_t L_101 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(7,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_100, ((intptr_t)il2cpp_codegen_multiply(L_101, 4)))))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:567>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_102 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_103 = (uint32_t*)(&L_102->___FixedElementField);
 		intptr_t L_104 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(8,NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_103, ((intptr_t)il2cpp_codegen_multiply(L_104, 4)))))) = ((int32_t)-1741784063);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:568>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_105 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_106 = (uint32_t*)(&L_105->___FixedElementField);
 		intptr_t L_107 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)9),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_106, ((intptr_t)il2cpp_codegen_multiply(L_107, 4)))))) = ((int32_t)-1093433509);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:569>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_108 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_109 = (uint32_t*)(&L_108->___FixedElementField);
 		intptr_t L_110 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)10),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_109, ((intptr_t)il2cpp_codegen_multiply(L_110, 4)))))) = ((int32_t)-656826510);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:570>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_111 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_112 = (uint32_t*)(&L_111->___FixedElementField);
 		intptr_t L_113 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)11),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_112, ((intptr_t)il2cpp_codegen_multiply(L_113, 4)))))) = ((int32_t)303378311);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:571>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_114 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_115 = (uint32_t*)(&L_114->___FixedElementField);
 		intptr_t L_116 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)12),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_115, ((intptr_t)il2cpp_codegen_multiply(L_116, 4)))))) = ((int32_t)1809731782);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:572>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_117 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_118 = (uint32_t*)(&L_117->___FixedElementField);
 		intptr_t L_119 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)13),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_118, ((intptr_t)il2cpp_codegen_multiply(L_119, 4)))))) = ((int32_t)-817205648);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:573>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_120 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_121 = (uint32_t*)(&L_120->___FixedElementField);
 		intptr_t L_122 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)14),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_121, ((intptr_t)il2cpp_codegen_multiply(L_122, 4)))))) = ((int32_t)-711600113);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:574>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_123 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_124 = (uint32_t*)(&L_123->___FixedElementField);
 		intptr_t L_125 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)15),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_124, ((intptr_t)il2cpp_codegen_multiply(L_125, 4)))))) = ((int32_t)649228654);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:575>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_126 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_127 = (uint32_t*)(&L_126->___FixedElementField);
 		intptr_t L_128 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)16),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_127, ((intptr_t)il2cpp_codegen_multiply(L_128, 4)))))) = ((int32_t)-1379506512);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:576>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_129 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_130 = (uint32_t*)(&L_129->___FixedElementField);
 		intptr_t L_131 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)17),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_130, ((intptr_t)il2cpp_codegen_multiply(L_131, 4)))))) = ((int32_t)487929380);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:577>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_132 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_133 = (uint32_t*)(&L_132->___FixedElementField);
 		intptr_t L_134 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)18),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_133, ((intptr_t)il2cpp_codegen_multiply(L_134, 4)))))) = ((int32_t)1011012442);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:578>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_135 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_136 = (uint32_t*)(&L_135->___FixedElementField);
 		intptr_t L_137 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)19),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_136, ((intptr_t)il2cpp_codegen_multiply(L_137, 4)))))) = ((int32_t)1677677582);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:579>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_138 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_139 = (uint32_t*)(&L_138->___FixedElementField);
 		intptr_t L_140 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)20),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_139, ((intptr_t)il2cpp_codegen_multiply(L_140, 4)))))) = ((int32_t)-866815040);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:580>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_141 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_142 = (uint32_t*)(&L_141->___FixedElementField);
 		intptr_t L_143 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)21),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_142, ((intptr_t)il2cpp_codegen_multiply(L_143, 4)))))) = ((int32_t)1710878487);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:581>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_144 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_145 = (uint32_t*)(&L_144->___FixedElementField);
 		intptr_t L_146 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)22),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_145, ((intptr_t)il2cpp_codegen_multiply(L_146, 4)))))) = ((int32_t)1438394610);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:582>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_147 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_148 = (uint32_t*)(&L_147->___FixedElementField);
 		intptr_t L_149 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)23),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_148, ((intptr_t)il2cpp_codegen_multiply(L_149, 4)))))) = ((int32_t)-2133014537);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:583>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_150 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_151 = (uint32_t*)(&L_150->___FixedElementField);
 		intptr_t L_152 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)24),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_151, ((intptr_t)il2cpp_codegen_multiply(L_152, 4)))))) = ((int32_t)-194056740);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:584>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_153 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_154 = (uint32_t*)(&L_153->___FixedElementField);
 		intptr_t L_155 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)25),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_154, ((intptr_t)il2cpp_codegen_multiply(L_155, 4)))))) = ((int32_t)1608314830);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:585>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_156 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&(&V_0)->___m_blocks);
 		uint32_t* L_157 = (uint32_t*)(&L_156->___FixedElementField);
 		intptr_t L_158 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)26),NULL));
@@ -9973,10 +7596,12 @@ IL_02a3:
 
 IL_0503:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:588>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_159 = V_0;
 		return L_159;
 	}
 }
+// Method Definition Index: 90774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Pow10_mA03054009A2CF454BB3C0D1E9F1B6472FB7401A8 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, uint32_t ___1_exponent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9998,12 +7623,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Pow10_mA03054009A2CF4
 	tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 V_7;
 	memset((&V_7), 0, sizeof(V_7));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:600>
 		il2cpp_codegen_initobj((&V_0), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:601>
 		il2cpp_codegen_initobj((&V_1), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:602>
 		V_2 = (&V_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:603>
 		V_3 = (&V_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:606>
 		uint32_t L_0 = ___1_exponent;
 		V_4 = ((int32_t)((int32_t)L_0&7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:607>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_1 = V_2;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_2 = ((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___g_PowerOf10_U32;
@@ -10012,14 +7643,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Pow10_mA03054009A2CF4
 		uint32_t L_4 = L_3;
 		uint32_t L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD(L_1, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:610>
 		uint32_t L_6 = ___1_exponent;
 		___1_exponent = ((int32_t)((uint32_t)L_6>>3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:611>
 		V_5 = 0;
 		goto IL_0071;
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:616>
 		uint32_t L_7 = ___1_exponent;
 		if (!((int32_t)((int32_t)L_7&1)))
 		{
@@ -10027,6 +7661,7 @@ IL_0033:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:619>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_8 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_9 = V_2;
 		int32_t L_10 = V_5;
@@ -10035,12 +7670,15 @@ IL_0033:
 		L_11 = BurstString_g_PowerOf10_Big_m05543D68CE2507D715E8B9AE33AC6106BFD32F27(L_10, NULL);
 		V_7 = L_11;
 		BurstString_BigInt_Multiply_m35A2F6E44C81B11FDD3FCD17C42469FBFB5648F9(L_8, L_9, (&V_7), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:622>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_12 = V_2;
 		V_6 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:623>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_13 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_14 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_15 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_14);
 		*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_13 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:624>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_16 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_17 = V_6;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_18 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_17);
@@ -10049,14 +7687,17 @@ IL_0033:
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:628>
 		int32_t L_19 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:629>
 		uint32_t L_20 = ___1_exponent;
 		___1_exponent = ((int32_t)((uint32_t)L_20>>1));
 	}
 
 IL_0071:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:613>
 		uint32_t L_21 = ___1_exponent;
 		if (L_21)
 		{
@@ -10064,13 +7705,16 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:633>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_22 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_23 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_24 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_23);
 		*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_22 = L_24;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:634>
 		return;
 	}
 }
+// Method Definition Index: 90775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_MultiplyPow10_m62128BDA4DC9C83FC01825C74BE1FE01CF752638 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_input, uint32_t ___2_exponent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10092,12 +7736,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_MultiplyPow10_m62128B
 	tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 V_7;
 	memset((&V_7), 0, sizeof(V_7));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:646>
 		il2cpp_codegen_initobj((&V_0), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:647>
 		il2cpp_codegen_initobj((&V_1), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:648>
 		V_2 = (&V_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:649>
 		V_3 = (&V_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:652>
 		uint32_t L_0 = ___2_exponent;
 		V_4 = ((int32_t)((int32_t)L_0&7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:653>
 		uint32_t L_1 = V_4;
 		if (!L_1)
 		{
@@ -10105,6 +7755,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_MultiplyPow10_m62128B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:655>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_3 = ___1_input;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -10119,6 +7770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_MultiplyPow10_m62128B
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:659>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_8 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_9 = ___1_input;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_10 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_9);
@@ -10127,14 +7779,17 @@ IL_0030:
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:663>
 		uint32_t L_11 = ___2_exponent;
 		___2_exponent = ((int32_t)((uint32_t)L_11>>3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:664>
 		V_5 = 0;
 		goto IL_0084;
 	}
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:670>
 		uint32_t L_12 = ___2_exponent;
 		if (!((int32_t)((int32_t)L_12&1)))
 		{
@@ -10142,6 +7797,7 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:673>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_13 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_14 = V_2;
 		int32_t L_15 = V_5;
@@ -10150,12 +7806,15 @@ IL_0046:
 		L_16 = BurstString_g_PowerOf10_Big_m05543D68CE2507D715E8B9AE33AC6106BFD32F27(L_15, NULL);
 		V_7 = L_16;
 		BurstString_BigInt_Multiply_m35A2F6E44C81B11FDD3FCD17C42469FBFB5648F9(L_13, L_14, (&V_7), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:676>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_17 = V_2;
 		V_6 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:677>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_18 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_19 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_20 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_19);
 		*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_18 = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:678>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_21 = V_3;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_22 = V_6;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_23 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_22);
@@ -10164,14 +7823,17 @@ IL_0046:
 
 IL_0079:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:682>
 		int32_t L_24 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:683>
 		uint32_t L_25 = ___2_exponent;
 		___2_exponent = ((int32_t)((uint32_t)L_25>>1));
 	}
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:667>
 		uint32_t L_26 = ___2_exponent;
 		if (L_26)
 		{
@@ -10179,27 +7841,33 @@ IL_0084:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:687>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_27 = ___0_pResult;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_28 = V_2;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_29 = (*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_28);
 		*(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_27 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:688>
 		return;
 	}
 }
+// Method Definition Index: 90776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, uint32_t ___1_exponent, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	uint32_t V_2 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:695>
 		uint32_t L_0 = ___1_exponent;
 		V_0 = ((int32_t)((int32_t)L_0/((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:698>
 		V_2 = 0;
 		goto IL_0021;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:699>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_1 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_2 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_1->___m_blocks);
 		uint32_t* L_3 = (uint32_t*)(&L_2->___FixedElementField);
@@ -10208,12 +7876,14 @@ IL_0009:
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		intptr_t L_7 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply((int64_t)L_5, L_6)),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_3, L_7)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:698>
 		uint32_t L_8 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add((int32_t)L_8, 1));
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:698>
 		uint32_t L_9 = V_2;
 		uint64_t L_10 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_9,NULL));
 		int32_t L_11 = V_0;
@@ -10224,11 +7894,14 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:701>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_13 = ___0_pResult;
 		int32_t L_14 = V_0;
 		L_13->___m_length = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:703>
 		uint32_t L_15 = ___1_exponent;
 		V_1 = ((int32_t)((int32_t)L_15%((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:704>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_16 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_17 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_16->___m_blocks);
 		uint32_t* L_18 = (uint32_t*)(&L_17->___FixedElementField);
@@ -10238,9 +7911,11 @@ IL_0021:
 		int32_t L_22 = ((int32_t)*(L_21));
 		int32_t L_23 = V_1;
 		*(((int32_t*)L_21)) = ((int32_t)(L_22|((int32_t)(1<<((int32_t)(L_23&((int32_t)31)))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:705>
 		return;
 	}
 }
+// Method Definition Index: 90777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_BigInt_DivideWithRemainder_MaxQuotient9_m7FDF6B0A7B6E523A708B24BD1A9C489B57AC2696 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pDividend, tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___1_divisor, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10266,9 +7941,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_BigInt_DivideWithRemaind
 	uint64_t V_13 = 0;
 	uint64_t V_14 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:734>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_0 = ___1_divisor;
 		int32_t L_1 = L_0->___m_length;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:735>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___0_pDividend;
 		int32_t L_3 = L_2->___m_length;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_4 = ___1_divisor;
@@ -10279,6 +7956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_BigInt_DivideWithRemaind
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:736>
 		return 0;
 	}
 
@@ -10288,6 +7966,7 @@ IL_0017:
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_7 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_6->___m_blocks);
 		uint32_t* L_8 = (uint32_t*)(&L_7->___FixedElementField);
 		V_2 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:738>
 		uint32_t* L_9 = V_2;
 		uintptr_t L_10 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_9,NULL));
 		V_1 = (uint32_t*)L_10;
@@ -10295,24 +7974,31 @@ IL_0017:
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_12 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_11->___m_blocks);
 		uint32_t* L_13 = (uint32_t*)(&L_12->___FixedElementField);
 		V_4 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:739>
 		uint32_t* L_14 = V_4;
 		uintptr_t L_15 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_14,NULL));
 		V_3 = (uint32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:741>
 		uint32_t* L_16 = V_1;
 		V_5 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:742>
 		uint32_t* L_17 = V_3;
 		V_6 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:744>
 		uint32_t* L_18 = V_5;
 		int32_t L_19 = V_0;
 		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
 		V_7 = ((uint32_t*)il2cpp_codegen_subtract((intptr_t)((uint32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))), 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:745>
 		uint32_t* L_21 = V_6;
 		int32_t L_22 = V_0;
 		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:749>
 		int32_t L_24 = ((int32_t)*(((uint32_t*)il2cpp_codegen_subtract((intptr_t)((uint32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4)))), 4))));
 		uint32_t* L_25 = V_7;
 		int32_t L_26 = ((int32_t)*(L_25));
 		V_8 = ((int32_t)((uint32_t)(int32_t)L_24/(uint32_t)(int32_t)((int32_t)il2cpp_codegen_add(L_26, 1))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:753>
 		uint32_t L_27 = V_8;
 		if (!L_27)
 		{
@@ -10320,14 +8006,17 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:756>
 		int64_t L_28 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_9 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:757>
 		int64_t L_29 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_10 = L_29;
 	}
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:760>
 		uint32_t* L_30 = V_5;
 		int32_t L_31 = ((int32_t)*(L_30));
 		uint64_t L_32 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_31,NULL));
@@ -10335,8 +8024,10 @@ IL_0066:
 		uint64_t L_34 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_33,NULL));
 		uint64_t L_35 = V_10;
 		V_11 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_multiply((int64_t)L_32, (int64_t)L_34)), (int64_t)L_35));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:761>
 		uint64_t L_36 = V_11;
 		V_10 = ((int64_t)((uint64_t)L_36>>((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:763>
 		uint32_t* L_37 = V_6;
 		int32_t L_38 = ((int32_t)*(L_37));
 		uint64_t L_39 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_38,NULL));
@@ -10344,18 +8035,23 @@ IL_0066:
 		uint64_t L_41 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint64_t L_42 = V_9;
 		V_12 = ((int64_t)il2cpp_codegen_subtract(((int64_t)il2cpp_codegen_subtract((int64_t)L_39, ((int64_t)((int64_t)L_40&(int64_t)L_41)))), (int64_t)L_42));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:764>
 		uint64_t L_43 = V_12;
 		int64_t L_44 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_9 = ((int64_t)(((int64_t)((uint64_t)L_43>>((int32_t)32)))&L_44));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:766>
 		uint32_t* L_45 = V_6;
 		uint64_t L_46 = V_12;
 		uint64_t L_47 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_48 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_46&(int64_t)L_47)),NULL));
 		*(((int32_t*)L_45)) = ((int32_t)L_48);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:768>
 		uint32_t* L_49 = V_5;
 		V_5 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_49, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:769>
 		uint32_t* L_50 = V_6;
 		V_6 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_50, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:770>
 		uint32_t* L_51 = V_5;
 		uint32_t* L_52 = V_7;
 		if ((!(((uintptr_t)L_51) > ((uintptr_t)L_52))))
@@ -10369,12 +8065,14 @@ IL_0066:
 
 IL_00b0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:774>
 		int32_t L_53 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_53, 1));
 	}
 
 IL_00b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:773>
 		int32_t L_54 = V_0;
 		if ((((int32_t)L_54) <= ((int32_t)0)))
 		{
@@ -10396,6 +8094,7 @@ IL_00b4:
 
 IL_00cd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:776>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_61 = ___0_pDividend;
 		int32_t L_62 = V_0;
 		L_61->___m_length = L_62;
@@ -10403,6 +8102,7 @@ IL_00cd:
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:781>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_63 = ___0_pDividend;
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_64 = ___1_divisor;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -10414,18 +8114,23 @@ IL_00d4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:783>
 		uint32_t L_66 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add((int32_t)L_66, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:786>
 		uint32_t* L_67 = V_1;
 		V_5 = L_67;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:787>
 		uint32_t* L_68 = V_3;
 		V_6 = L_68;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:789>
 		int64_t L_69 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_13 = L_69;
 	}
 
 IL_00ee:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:792>
 		uint32_t* L_70 = V_6;
 		int32_t L_71 = ((int32_t)*(L_70));
 		uint64_t L_72 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_71,NULL));
@@ -10434,18 +8139,23 @@ IL_00ee:
 		uint64_t L_75 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_74,NULL));
 		uint64_t L_76 = V_13;
 		V_14 = ((int64_t)il2cpp_codegen_subtract(((int64_t)il2cpp_codegen_subtract((int64_t)L_72, (int64_t)L_75)), (int64_t)L_76));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:793>
 		uint64_t L_77 = V_14;
 		int64_t L_78 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_13 = ((int64_t)(((int64_t)((uint64_t)L_77>>((int32_t)32)))&L_78));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:795>
 		uint32_t* L_79 = V_6;
 		uint64_t L_80 = V_14;
 		uint64_t L_81 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_82 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_80&(int64_t)L_81)),NULL));
 		*(((int32_t*)L_79)) = ((int32_t)L_82);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:797>
 		uint32_t* L_83 = V_5;
 		V_5 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_83, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:798>
 		uint32_t* L_84 = V_6;
 		V_6 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_84, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:799>
 		uint32_t* L_85 = V_5;
 		uint32_t* L_86 = V_7;
 		if ((!(((uintptr_t)L_85) > ((uintptr_t)L_86))))
@@ -10459,12 +8169,14 @@ IL_00ee:
 
 IL_0123:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:803>
 		int32_t L_87 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_87, 1));
 	}
 
 IL_0127:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:802>
 		int32_t L_88 = V_0;
 		if ((((int32_t)L_88) <= ((int32_t)0)))
 		{
@@ -10486,6 +8198,7 @@ IL_0127:
 
 IL_0140:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:805>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_95 = ___0_pDividend;
 		int32_t L_96 = V_0;
 		L_95->___m_length = L_96;
@@ -10493,10 +8206,12 @@ IL_0140:
 
 IL_0147:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:808>
 		uint32_t L_97 = V_8;
 		return L_97;
 	}
 }
+// Method Definition Index: 90778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2 (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* ___0_pResult, uint32_t ___1_shift, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -10515,13 +8230,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_ShiftLeft_m489C694E21
 	uint32_t V_13 = 0;
 	uint32_t V_14 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:820>
 		uint32_t L_0 = ___1_shift;
 		V_0 = ((int32_t)((int32_t)L_0/((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:821>
 		uint32_t L_1 = ___1_shift;
 		V_1 = ((int32_t)((int32_t)L_1%((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:823>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_2 = ___0_pResult;
 		int32_t L_3 = L_2->___m_length;
 		V_2 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:827>
 		int32_t L_4 = V_1;
 		if (L_4)
 		{
@@ -10529,17 +8248,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_ShiftLeft_m489C694E21
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:828>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_5 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_6 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_5->___m_blocks);
 		uint32_t* L_7 = (uint32_t*)(&L_6->___FixedElementField);
 		V_3 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:830>
 		uint32_t* L_8 = V_3;
 		uintptr_t L_9 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_8,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:832>
 		V_4 = (uint32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:833>
 		uint32_t* L_10 = V_4;
 		int32_t L_11 = V_2;
 		intptr_t L_12 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_11,NULL));
 		V_5 = ((uint32_t*)il2cpp_codegen_subtract((intptr_t)((uint32_t*)il2cpp_codegen_add((intptr_t)L_10, ((intptr_t)il2cpp_codegen_multiply(L_12, 4)))), 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:834>
 		uint32_t* L_13 = V_5;
 		int32_t L_14 = V_0;
 		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_14,NULL));
@@ -10549,18 +8273,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_BigInt_ShiftLeft_m489C694E21
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:839>
 		uint32_t* L_16 = V_6;
 		uint32_t* L_17 = V_5;
 		int32_t L_18 = ((int32_t)*(L_17));
 		*(((int32_t*)L_16)) = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:837>
 		uint32_t* L_19 = V_5;
 		V_5 = ((uint32_t*)il2cpp_codegen_subtract((intptr_t)L_19, 4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:837>
 		uint32_t* L_20 = V_6;
 		V_6 = ((uint32_t*)il2cpp_codegen_subtract((intptr_t)L_20, 4));
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:837>
 		uint32_t* L_21 = V_5;
 		uint32_t* L_22 = V_4;
 		if ((!(((uintptr_t)L_21) < ((uintptr_t)L_22))))
@@ -10571,12 +8299,14 @@ IL_004c:
 	{
 		uintptr_t L_23 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_3 = (uint32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:844>
 		V_7 = 0;
 		goto IL_0075;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:845>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_24 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_25 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_24->___m_blocks);
 		uint32_t* L_26 = (uint32_t*)(&L_25->___FixedElementField);
@@ -10585,12 +8315,14 @@ IL_005a:
 		int64_t L_29 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply((int64_t)L_28, L_29)),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_26, L_30)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:844>
 		uint32_t L_31 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add((int32_t)L_31, 1));
 	}
 
 IL_0075:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:844>
 		uint32_t L_32 = V_7;
 		uint64_t L_33 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_32,NULL));
 		int32_t L_34 = V_0;
@@ -10601,6 +8333,7 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:847>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_36 = ___0_pResult;
 		int32_t* L_37 = (int32_t*)(&L_36->___m_length);
 		int32_t* L_38 = L_37;
@@ -10612,17 +8345,23 @@ IL_0075:
 
 IL_0088:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:852>
 		int32_t L_41 = V_2;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_41, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:853>
 		int32_t L_42 = V_2;
 		int32_t L_43 = V_0;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_42, L_43));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:857>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_44 = ___0_pResult;
 		int32_t L_45 = V_9;
 		L_44->___m_length = ((int32_t)il2cpp_codegen_add(L_45, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:860>
 		int32_t L_46 = V_1;
 		V_10 = ((int32_t)il2cpp_codegen_subtract(((int32_t)32), L_46));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:861>
 		V_11 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:862>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_47 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_48 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_47->___m_blocks);
 		uint32_t* L_49 = (uint32_t*)(&L_48->___FixedElementField);
@@ -10630,6 +8369,7 @@ IL_0088:
 		intptr_t L_51 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_50,NULL));
 		int32_t L_52 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_49, ((intptr_t)il2cpp_codegen_multiply(L_51, 4))))));
 		V_12 = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:863>
 		uint32_t L_53 = V_12;
 		int32_t L_54 = V_10;
 		V_13 = ((int32_t)((uint32_t)L_53>>((int32_t)(L_54&((int32_t)31)))));
@@ -10638,6 +8378,7 @@ IL_0088:
 
 IL_00c5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:866>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_55 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_56 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_55->___m_blocks);
 		uint32_t* L_57 = (uint32_t*)(&L_56->___FixedElementField);
@@ -10646,13 +8387,17 @@ IL_00c5:
 		uint32_t L_60 = V_11;
 		uint32_t L_61 = V_13;
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_57, ((intptr_t)il2cpp_codegen_multiply(L_59, 4)))))) = ((int32_t)((int32_t)L_60|(int32_t)L_61));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:867>
 		uint32_t L_62 = V_12;
 		int32_t L_63 = V_1;
 		V_11 = ((int32_t)((int32_t)L_62<<((int32_t)(L_63&((int32_t)31)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:869>
 		int32_t L_64 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_64, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:870>
 		int32_t L_65 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_subtract(L_65, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:872>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_66 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_67 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_66->___m_blocks);
 		uint32_t* L_68 = (uint32_t*)(&L_67->___FixedElementField);
@@ -10660,6 +8405,7 @@ IL_00c5:
 		intptr_t L_70 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_69,NULL));
 		int32_t L_71 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_68, ((intptr_t)il2cpp_codegen_multiply(L_70, 4))))));
 		V_12 = L_71;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:873>
 		uint32_t L_72 = V_12;
 		int32_t L_73 = V_10;
 		V_13 = ((int32_t)((uint32_t)L_72>>((int32_t)(L_73&((int32_t)31)))));
@@ -10667,6 +8413,7 @@ IL_00c5:
 
 IL_010f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:864>
 		int32_t L_74 = V_8;
 		if ((((int32_t)L_74) > ((int32_t)0)))
 		{
@@ -10674,6 +8421,7 @@ IL_010f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:878>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_75 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_76 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_75->___m_blocks);
 		uint32_t* L_77 = (uint32_t*)(&L_76->___FixedElementField);
@@ -10682,6 +8430,7 @@ IL_010f:
 		uint32_t L_80 = V_11;
 		uint32_t L_81 = V_13;
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_77, ((intptr_t)il2cpp_codegen_multiply(L_79, 4)))))) = ((int32_t)((int32_t)L_80|(int32_t)L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:879>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_82 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_83 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_82->___m_blocks);
 		uint32_t* L_84 = (uint32_t*)(&L_83->___FixedElementField);
@@ -10690,12 +8439,14 @@ IL_010f:
 		uint32_t L_87 = V_12;
 		int32_t L_88 = V_1;
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_84, ((intptr_t)il2cpp_codegen_multiply(L_86, 4)))))) = ((int32_t)((int32_t)L_87<<((int32_t)(L_88&((int32_t)31)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:882>
 		V_14 = 0;
 		goto IL_0166;
 	}
 
 IL_014b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:883>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_89 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_90 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_89->___m_blocks);
 		uint32_t* L_91 = (uint32_t*)(&L_90->___FixedElementField);
@@ -10704,12 +8455,14 @@ IL_014b:
 		int64_t L_94 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply((int64_t)L_93, L_94)),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_91, L_95)))) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:882>
 		uint32_t L_96 = V_14;
 		V_14 = ((int32_t)il2cpp_codegen_add((int32_t)L_96, 1));
 	}
 
 IL_0166:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:882>
 		uint32_t L_97 = V_14;
 		uint64_t L_98 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_97,NULL));
 		int32_t L_99 = V_0;
@@ -10720,6 +8473,7 @@ IL_0166:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:886>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_101 = ___0_pResult;
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_102 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&L_101->___m_blocks);
 		uint32_t* L_103 = (uint32_t*)(&L_102->___FixedElementField);
@@ -10733,6 +8487,7 @@ IL_0166:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:887>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_108 = ___0_pResult;
 		int32_t* L_109 = (int32_t*)(&L_108->___m_length);
 		int32_t* L_110 = L_109;
@@ -10742,9 +8497,11 @@ IL_0166:
 
 IL_0192:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:889>
 		return;
 	}
 }
+// Method Definition Index: 90779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_Dragon4_m091C133A17E5B21A9EB2DBC20622F8E5086A6EA3 (uint64_t ___0_mantissa, int32_t ___1_exponent, uint32_t ___2_mantissaHighBitIdx, bool ___3_hasUnequalMargins, int32_t ___4_cutoffMode, int32_t ___5_cutoffNumber, uint8_t* ___6_pOutBuffer, uint32_t ___7_bufferSize, int32_t* ___8_pOutExponent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10786,8 +8543,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_Dragon4_m091C133A17E5B21
 	tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 V_20;
 	memset((&V_20), 0, sizeof(V_20));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:930>
 		uint8_t* L_0 = ___6_pOutBuffer;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:935>
 		uint64_t L_1 = ___0_mantissa;
 		if (L_1)
 		{
@@ -10795,19 +8554,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BurstString_Dragon4_m091C133A17E5B21
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:937>
 		uint8_t* L_2 = V_0;
 		*(((int8_t*)L_2)) = ((int8_t)((int32_t)48));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:938>
 		int32_t* L_3 = ___8_pOutExponent;
 		*(L_3) = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:939>
 		return 1;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:945>
 		il2cpp_codegen_initobj((&V_1), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:947>
 		il2cpp_codegen_initobj((&V_2), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:948>
 		il2cpp_codegen_initobj((&V_3), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:955>
 		il2cpp_codegen_initobj((&V_5), sizeof(tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:957>
 		bool L_4 = ___3_hasUnequalMargins;
 		if (!L_4)
 		{
@@ -10815,6 +8582,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:960>
 		int32_t L_5 = ___1_exponent;
 		if ((((int32_t)L_5) <= ((int32_t)0)))
 		{
@@ -10822,15 +8590,20 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:969>
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		uint64_t L_7 = ___0_mantissa;
 		tBigInt_SetU64_mB70CDB2548ACA6D34813DBB052981C2543B3E04F((&V_2), ((int64_t)il2cpp_codegen_multiply(L_6, (int64_t)L_7)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:970>
 		int32_t L_8 = ___1_exponent;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2((&V_2), L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:973>
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD((&V_1), 4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:976>
 		int32_t L_9 = ___1_exponent;
 		BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20((&V_3), L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:979>
 		int32_t L_10 = ___1_exponent;
 		BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20((&V_5), ((int32_t)il2cpp_codegen_add(L_10, 1)), NULL);
 		goto IL_008c;
@@ -10838,18 +8611,23 @@ IL_0010:
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:987>
 		int64_t L_11 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		uint64_t L_12 = ___0_mantissa;
 		tBigInt_SetU64_mB70CDB2548ACA6D34813DBB052981C2543B3E04F((&V_2), ((int64_t)il2cpp_codegen_multiply(L_11, (int64_t)L_12)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:990>
 		int32_t L_13 = ___1_exponent;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20((&V_1), ((int32_t)il2cpp_codegen_add(((-L_13)), 2)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:993>
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD((&V_3), 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:996>
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD((&V_5), 2, NULL);
 	}
 
 IL_008c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1000>
 		uintptr_t L_14 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_5),NULL));
 		V_4 = (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_14;
 		goto IL_00df;
@@ -10857,6 +8635,7 @@ IL_008c:
 
 IL_0093:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1005>
 		int32_t L_15 = ___1_exponent;
 		if ((((int32_t)L_15) <= ((int32_t)0)))
 		{
@@ -10864,13 +8643,17 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1014>
 		int64_t L_16 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(2,NULL));
 		uint64_t L_17 = ___0_mantissa;
 		tBigInt_SetU64_mB70CDB2548ACA6D34813DBB052981C2543B3E04F((&V_2), ((int64_t)il2cpp_codegen_multiply(L_16, (int64_t)L_17)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1015>
 		int32_t L_18 = ___1_exponent;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2((&V_2), L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1018>
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD((&V_1), 2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1021>
 		int32_t L_19 = ___1_exponent;
 		BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20((&V_3), L_19, NULL);
 		goto IL_00da;
@@ -10878,31 +8661,39 @@ IL_0093:
 
 IL_00bc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1029>
 		int64_t L_20 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(2,NULL));
 		uint64_t L_21 = ___0_mantissa;
 		tBigInt_SetU64_mB70CDB2548ACA6D34813DBB052981C2543B3E04F((&V_2), ((int64_t)il2cpp_codegen_multiply(L_20, (int64_t)L_21)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1032>
 		int32_t L_22 = ___1_exponent;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Pow2_mE7E1C022FA22D59386F72FDAF14C867627009F20((&V_1), ((int32_t)il2cpp_codegen_add(((-L_22)), 1)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1035>
 		tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD((&V_3), 1, NULL);
 	}
 
 IL_00da:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1039>
 		uintptr_t L_23 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_3),NULL));
 		V_4 = (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_23;
 	}
 
 IL_00df:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1058>
 		uint32_t L_24 = ___2_mantissaHighBitIdx;
 		int32_t L_25 = ___1_exponent;
 		double L_26 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add((int32_t)L_24, L_25)),NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1059>
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_27;
 		L_27 = ceil(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_multiply(L_26, (0.3010299956639812))), (0.68999999999999995))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1060>
 		int32_t L_28 = (il2cpp_codegen_conv<int32_t,double,double,false,false>(L_27,NULL));
 		V_6 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1067>
 		int32_t L_29 = ___4_cutoffMode;
 		if ((!(((uint32_t)L_29) == ((uint32_t)2))))
 		{
@@ -10918,12 +8709,14 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1069>
 		int32_t L_32 = ___5_cutoffNumber;
 		V_6 = ((int32_t)il2cpp_codegen_add(((-L_32)), 1));
 	}
 
 IL_0112:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1073>
 		int32_t L_33 = V_6;
 		if ((((int32_t)L_33) <= ((int32_t)0)))
 		{
@@ -10931,9 +8724,11 @@ IL_0112:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1077>
 		int32_t L_34 = V_6;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_MultiplyPow10_m62128BDA4DC9C83FC01825C74BE1FE01CF752638((&V_13), (&V_1), L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1078>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_35 = V_13;
 		V_1 = L_35;
 		goto IL_0162;
@@ -10941,6 +8736,7 @@ IL_0112:
 
 IL_0127:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1080>
 		int32_t L_36 = V_6;
 		if ((((int32_t)L_36) >= ((int32_t)0)))
 		{
@@ -10948,15 +8744,21 @@ IL_0127:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1085>
 		int32_t L_37 = V_6;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Pow10_mA03054009A2CF454BB3C0D1E9F1B6472FB7401A8((&V_14), ((-L_37)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1088>
 		BurstString_BigInt_Multiply_m35A2F6E44C81B11FDD3FCD17C42469FBFB5648F9((&V_15), (&V_2), (&V_14), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1089>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_38 = V_15;
 		V_2 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1091>
 		BurstString_BigInt_Multiply_m35A2F6E44C81B11FDD3FCD17C42469FBFB5648F9((&V_15), (&V_3), (&V_14), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1092>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666 L_39 = V_15;
 		V_3 = L_39;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1094>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_40 = V_4;
 		uintptr_t L_41 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_3),NULL));
 		if ((((intptr_t)L_40) == ((intptr_t)L_41)))
@@ -10965,6 +8767,7 @@ IL_0127:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1095>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_42 = V_4;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply2_m5B20533EC78BBECD044C1235B96284A39CD3D963((tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_42, (&V_3), NULL);
@@ -10972,6 +8775,7 @@ IL_0127:
 
 IL_0162:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1099>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_43;
 		L_43 = BurstString_BigInt_Compare_m51FF09779D622DBD964086F559738DF85288EB28((&V_2), (&V_1), NULL);
@@ -10981,6 +8785,7 @@ IL_0162:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1104>
 		int32_t L_44 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 		goto IL_0194;
@@ -10988,9 +8793,12 @@ IL_0162:
 
 IL_0176:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1110>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD((&V_2), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1111>
 		BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD((&V_3), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1112>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_45 = V_4;
 		uintptr_t L_46 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_3),NULL));
 		if ((((intptr_t)L_45) == ((intptr_t)L_46)))
@@ -10999,6 +8807,7 @@ IL_0176:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1113>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_47 = V_4;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply2_m5B20533EC78BBECD044C1235B96284A39CD3D963((tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_47, (&V_3), NULL);
@@ -11006,9 +8815,11 @@ IL_0176:
 
 IL_0194:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1118>
 		int32_t L_48 = V_6;
 		uint32_t L_49 = ___7_bufferSize;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_48, (int32_t)L_49));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1120>
 		int32_t L_50 = ___5_cutoffNumber;
 		if ((((int32_t)L_50) == ((int32_t)(-1))))
 		{
@@ -11039,9 +8850,11 @@ IL_0194:
 
 IL_01b5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1131>
 		int32_t L_52 = V_6;
 		int32_t L_53 = ___5_cutoffNumber;
 		V_16 = ((int32_t)il2cpp_codegen_subtract(L_52, L_53));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1132>
 		int32_t L_54 = V_16;
 		int32_t L_55 = V_7;
 		if ((((int32_t)L_54) <= ((int32_t)L_55)))
@@ -11050,15 +8863,19 @@ IL_01b5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1133>
 		int32_t L_56 = V_16;
 		V_7 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1135>
 		goto IL_01d7;
 	}
 
 IL_01c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1140>
 		int32_t L_57 = ___5_cutoffNumber;
 		V_17 = ((-L_57));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1141>
 		int32_t L_58 = V_17;
 		int32_t L_59 = V_7;
 		if ((((int32_t)L_58) <= ((int32_t)L_59)))
@@ -11067,20 +8884,24 @@ IL_01c8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1142>
 		int32_t L_60 = V_17;
 		V_7 = L_60;
 	}
 
 IL_01d7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1149>
 		int32_t* L_61 = ___8_pOutExponent;
 		int32_t L_62 = V_6;
 		*(L_61) = ((int32_t)il2cpp_codegen_subtract(L_62, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1159>
 		int32_t L_63;
 		L_63 = tBigInt_GetLength_m9CF9FA5B315E8FAD667F8CD49C46F5247E91AEEE_inline((&V_1), NULL);
 		uint32_t L_64;
 		L_64 = tBigInt_GetBlock_mEEA4E3FA63A0811DD4A756FF6E60ABC5B4F9FFBE((&V_1), ((int32_t)il2cpp_codegen_subtract(L_63, 1)), NULL);
 		V_8 = L_64;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1160>
 		uint32_t L_65 = V_8;
 		if ((!(((uint32_t)L_65) >= ((uint32_t)8))))
 		{
@@ -11097,19 +8918,25 @@ IL_01d7:
 
 IL_01fe:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1168>
 		uint32_t L_67 = V_8;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_68;
 		L_68 = BurstString_LogBase2_m2F319D1D37390348D8304E3DEBBD4530FC8871B0(L_67, NULL);
 		V_18 = L_68;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1170>
 		uint32_t L_69 = V_18;
 		V_19 = ((int32_t)((uint32_t)(int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)59), (int32_t)L_69))%(uint32_t)(int32_t)((int32_t)32)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1172>
 		uint32_t L_70 = V_19;
 		BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2((&V_1), L_70, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1173>
 		uint32_t L_71 = V_19;
 		BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2((&V_2), L_71, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1174>
 		uint32_t L_72 = V_19;
 		BurstString_BigInt_ShiftLeft_m489C694E212F5314D8B5B69E36984836FD9328A2((&V_3), L_72, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1175>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_73 = V_4;
 		uintptr_t L_74 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_3),NULL));
 		if ((((intptr_t)L_73) == ((intptr_t)L_74)))
@@ -11118,6 +8945,7 @@ IL_01fe:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1176>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_75 = V_4;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply2_m5B20533EC78BBECD044C1235B96284A39CD3D963((tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_75, (&V_3), NULL);
@@ -11125,6 +8953,7 @@ IL_01fe:
 
 IL_023c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1185>
 		int32_t L_76 = ___4_cutoffMode;
 		if (!L_76)
 		{
@@ -11141,20 +8970,26 @@ IL_023c:
 
 IL_0245:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1192>
 		int32_t L_78 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_78, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1195>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_79;
 		L_79 = BurstString_BigInt_DivideWithRemainder_MaxQuotient9_m7FDF6B0A7B6E523A708B24BD1A9C489B57AC2696((&V_2), (&V_1), NULL);
 		V_11 = L_79;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1200>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_80 = V_4;
 		BurstString_BigInt_Add_mF652852521D74DAB4F1AC5D011EA2C00CB99A7EA((&V_20), (&V_2), (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_80, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1204>
 		int32_t L_81;
 		L_81 = BurstString_BigInt_Compare_m51FF09779D622DBD964086F559738DF85288EB28((&V_2), (&V_3), NULL);
 		V_9 = (bool)((((int32_t)L_81) < ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1205>
 		int32_t L_82;
 		L_82 = BurstString_BigInt_Compare_m51FF09779D622DBD964086F559738DF85288EB28((&V_20), (&V_1), NULL);
 		V_10 = (bool)((((int32_t)L_82) > ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1206>
 		bool L_83 = V_9;
 		bool L_84 = V_10;
 		int32_t L_85 = V_6;
@@ -11165,15 +9000,20 @@ IL_0245:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1210>
 		uint8_t* L_87 = V_0;
 		uint32_t L_88 = V_11;
 		uint8_t L_89 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(((int32_t)48), (int32_t)L_88)),NULL));
 		*(((int8_t*)L_87)) = ((int8_t)L_89);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1211>
 		uint8_t* L_90 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_90, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1214>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD((&V_2), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1215>
 		BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD((&V_3), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1216>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_91 = V_4;
 		uintptr_t L_92 = (il2cpp_codegen_conv<uintptr_t,tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*,intptr_t,false,false>((&V_3),NULL));
 		if ((((intptr_t)L_91) == ((intptr_t)L_92)))
@@ -11182,6 +9022,7 @@ IL_0245:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1217>
 		tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* L_93 = V_4;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply2_m5B20533EC78BBECD044C1235B96284A39CD3D963((tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666*)L_93, (&V_3), NULL);
@@ -11190,18 +9031,23 @@ IL_0245:
 
 IL_02b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1225>
 		V_9 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1226>
 		V_10 = (bool)0;
 	}
 
 IL_02bd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1230>
 		int32_t L_94 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_94, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1233>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_95;
 		L_95 = BurstString_BigInt_DivideWithRemainder_MaxQuotient9_m7FDF6B0A7B6E523A708B24BD1A9C489B57AC2696((&V_2), (&V_1), NULL);
 		V_11 = L_95;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1236>
 		bool L_96;
 		L_96 = tBigInt_IsZero_mAC36C0DBF9226593F546E3D5941507796262C3CA((&V_2), NULL);
 		int32_t L_97 = V_6;
@@ -11212,12 +9058,15 @@ IL_02bd:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1240>
 		uint8_t* L_99 = V_0;
 		uint32_t L_100 = V_11;
 		uint8_t L_101 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(((int32_t)48), (int32_t)L_100)),NULL));
 		*(((int8_t*)L_99)) = ((int8_t)L_101);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1241>
 		uint8_t* L_102 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_102, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1244>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply10_m6F3551E6309E09E3B00078890D95F2A007F124CD((&V_2), NULL);
 		goto IL_02bd;
@@ -11225,8 +9074,10 @@ IL_02bd:
 
 IL_02f3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1250>
 		bool L_103 = V_9;
 		V_12 = L_103;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1253>
 		bool L_104 = V_9;
 		bool L_105 = V_10;
 		if ((!(((uint32_t)L_104) == ((uint32_t)L_105))))
@@ -11235,24 +9086,30 @@ IL_02f3:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1260>
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_BigInt_Multiply2_m29F699BF3248269DB8FEEDC89CA57C1FFEBB95B5((&V_2), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1261>
 		int32_t L_106;
 		L_106 = BurstString_BigInt_Compare_m51FF09779D622DBD964086F559738DF85288EB28((&V_2), (&V_1), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1262>
 		int32_t L_107 = L_106;
 		V_12 = (bool)((((int32_t)L_107) < ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1265>
 		if (L_107)
 		{
 			goto IL_031e;
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1266>
 		uint32_t L_108 = V_11;
 		V_12 = (bool)((((int32_t)((int32_t)((int32_t)L_108&1))) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_031e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1270>
 		bool L_109 = V_12;
 		if (!L_109)
 		{
@@ -11260,10 +9117,12 @@ IL_031e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1272>
 		uint8_t* L_110 = V_0;
 		uint32_t L_111 = V_11;
 		uint8_t L_112 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(((int32_t)48), (int32_t)L_111)),NULL));
 		*(((int8_t*)L_110)) = ((int8_t)L_112);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1273>
 		uint8_t* L_113 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_113, 1));
 		goto IL_0372;
@@ -11271,6 +9130,7 @@ IL_031e:
 
 IL_0330:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1278>
 		uint32_t L_114 = V_11;
 		if ((!(((uint32_t)L_114) == ((uint32_t)((int32_t)9)))))
 		{
@@ -11280,6 +9140,7 @@ IL_0330:
 
 IL_0336:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1284>
 		uint8_t* L_115 = V_0;
 		uint8_t* L_116 = ___6_pOutBuffer;
 		if ((!(((uintptr_t)L_115) == ((uintptr_t)L_116))))
@@ -11288,21 +9149,27 @@ IL_0336:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1287>
 		uint8_t* L_117 = V_0;
 		*(((int8_t*)L_117)) = ((int8_t)((int32_t)49));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1288>
 		uint8_t* L_118 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_118, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1289>
 		int32_t* L_119 = ___8_pOutExponent;
 		int32_t* L_120 = ___8_pOutExponent;
 		int32_t L_121 = *(L_120);
 		*(L_119) = ((int32_t)il2cpp_codegen_add(L_121, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1290>
 		goto IL_0372;
 	}
 
 IL_034d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1293>
 		uint8_t* L_122 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_subtract((intptr_t)L_122, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1294>
 		uint8_t* L_123 = V_0;
 		int32_t L_124 = ((int32_t)*(L_123));
 		if ((((int32_t)L_124) == ((int32_t)((int32_t)57))))
@@ -11311,35 +9178,43 @@ IL_034d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1297>
 		uint8_t* L_125 = V_0;
 		uint8_t* L_126 = L_125;
 		int32_t L_127 = ((int32_t)*(L_126));
 		uint8_t L_128 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(L_127, 1)),NULL));
 		*(((int8_t*)L_126)) = ((int8_t)L_128);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1298>
 		uint8_t* L_129 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_129, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1299>
 		goto IL_0372;
 	}
 
 IL_0364:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1306>
 		uint8_t* L_130 = V_0;
 		uint32_t L_131 = V_11;
 		uint8_t L_132 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)48), (int32_t)L_131)), 1)),NULL));
 		*(((int8_t*)L_130)) = ((int8_t)L_132);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1307>
 		uint8_t* L_133 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_133, 1));
 	}
 
 IL_0372:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1312>
 		uint8_t* L_134 = V_0;
 		uint8_t* L_135 = ___6_pOutBuffer;
 		int64_t L_136 = (il2cpp_codegen_conv<int64_t,uint8_t*,intptr_t,false,false>(((uint8_t*)((intptr_t)((uint8_t*)il2cpp_codegen_subtract((intptr_t)L_134, (intptr_t)L_135))/1)),NULL));
 		uint32_t L_137 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(L_136,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1314>
 		return L_137;
 	}
 }
+// Method Definition Index: 90780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatInfinityNaN_m324356348BA55FAC5C833820C942963C5CA8BEA6 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, uint64_t ___3_mantissa, bool ___4_isNegative, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___5_formatOptions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11356,6 +9231,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString_FormatInfinityNaN_m324356348
 	int32_t V_4 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1693>
 		uint64_t L_0 = ___3_mantissa;
 		if (!L_0)
 		{
@@ -11376,9 +9252,11 @@ IL_0006:
 IL_000d:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1694>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_2 = ___5_formatOptions;
 		int8_t L_3 = L_2.___AlignAndSize;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1697>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -11393,11 +9271,13 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1697>
 		return;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1700>
 		uint64_t L_10 = ___3_mantissa;
 		if (L_10)
 		{
@@ -11405,6 +9285,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1702>
 		bool L_11 = ___4_isNegative;
 		if (!L_11)
 		{
@@ -11412,6 +9293,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1704>
 		int32_t* L_12 = ___1_destIndex;
 		int32_t L_13 = *(L_12);
 		int32_t L_14 = ___2_destLength;
@@ -11421,11 +9303,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1704>
 		return;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1705>
 		uint8_t* L_15 = ___0_dest;
 		int32_t* L_16 = ___1_destIndex;
 		int32_t* L_17 = ___1_destIndex;
@@ -11439,12 +9323,14 @@ IL_0030:
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1708>
 		V_3 = 0;
 		goto IL_005f;
 	}
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1710>
 		int32_t* L_21 = ___1_destIndex;
 		int32_t L_22 = *(L_21);
 		int32_t L_23 = ___2_destLength;
@@ -11454,11 +9340,13 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1710>
 		return;
 	}
 
 IL_0048:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1711>
 		uint8_t* L_24 = ___0_dest;
 		int32_t* L_25 = ___1_destIndex;
 		int32_t* L_26 = ___1_destIndex;
@@ -11474,12 +9362,14 @@ IL_0048:
 		int32_t L_32 = L_31;
 		uint8_t L_33 = (L_30)->GetAt(static_cast<il2cpp_array_size_t>(L_32));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_24, L_29)))) = ((int8_t)L_33);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1708>
 		int32_t L_34 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1708>
 		int32_t L_35 = V_3;
 		if ((((int32_t)L_35) < ((int32_t)8)))
 		{
@@ -11492,12 +9382,14 @@ IL_005f:
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1716>
 		V_4 = 0;
 		goto IL_008a;
 	}
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1718>
 		int32_t* L_36 = ___1_destIndex;
 		int32_t L_37 = *(L_36);
 		int32_t L_38 = ___2_destLength;
@@ -11507,11 +9399,13 @@ IL_006a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1718>
 		return;
 	}
 
 IL_0070:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1719>
 		uint8_t* L_39 = ___0_dest;
 		int32_t* L_40 = ___1_destIndex;
 		int32_t* L_41 = ___1_destIndex;
@@ -11527,12 +9421,14 @@ IL_0070:
 		int32_t L_47 = L_46;
 		uint8_t L_48 = (L_45)->GetAt(static_cast<il2cpp_array_size_t>(L_47));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_39, L_44)))) = ((int8_t)L_48);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1716>
 		int32_t L_49 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_008a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1716>
 		int32_t L_50 = V_4;
 		if ((((int32_t)L_50) < ((int32_t)3)))
 		{
@@ -11542,6 +9438,7 @@ IL_008a:
 
 IL_008f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1724>
 		uint8_t* L_51 = ___0_dest;
 		int32_t* L_52 = ___1_destIndex;
 		int32_t L_53 = ___2_destLength;
@@ -11550,9 +9447,11 @@ IL_008f:
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_56;
 		L_56 = BurstString_AlignRight_m09C1074FFBBD1B87C86CA0F6F12A9230C96DB712(L_51, L_52, L_53, L_54, L_55, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1725>
 		return;
 	}
 }
+// Method Definition Index: 90781
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertFloatToString_mAE985C11AB2384510261E959CD5F267AF19E088D (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, float ___3_value, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___4_formatOptions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11582,15 +9481,20 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertFloa
 	int32_t G_B6_0 = 0;
 	int32_t G_B11_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1765>
 		il2cpp_codegen_initobj((&V_0), sizeof(tFloatUnion32_t6A4A5EBD771045CFEDBFD3F71EFF400FFABEB20D));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1766>
 		float L_0 = ___3_value;
 		(&V_0)->___m_floatingPoint = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1767>
 		uint32_t L_1;
 		L_1 = tFloatUnion32_GetExponent_m3AAEFA1D21C5717F966030AEFC15063525AF42E9((&V_0), NULL);
 		V_1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1768>
 		uint32_t L_2;
 		L_2 = tFloatUnion32_GetMantissa_m1CEA25E915CB7F02D0A515723DCAA9132F4F75CD((&V_0), NULL);
 		V_2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1771>
 		uint32_t L_3 = V_1;
 		if ((!(((uint32_t)L_3) == ((uint32_t)((int32_t)255)))))
 		{
@@ -11598,6 +9502,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertFloa
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1773>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -11613,6 +9518,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertFloa
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1783>
 		uint32_t L_11 = V_1;
 		if (!L_11)
 		{
@@ -11620,14 +9526,18 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1794>
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)8388608),NULL));
 		uint32_t L_13 = V_2;
 		uint64_t L_14 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_13,NULL));
 		uint32_t L_15 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)(L_12|(int64_t)L_14)),NULL));
 		V_3 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1795>
 		uint32_t L_16 = V_1;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract((int32_t)L_16, ((int32_t)127))), ((int32_t)23)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1796>
 		V_5 = ((int32_t)23);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1797>
 		uint32_t L_17 = V_1;
 		if ((((int32_t)L_17) == ((int32_t)1)))
 		{
@@ -11653,19 +9563,24 @@ IL_0062:
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1810>
 		uint32_t L_19 = V_2;
 		V_3 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1811>
 		V_4 = ((int32_t)-149);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1812>
 		uint32_t L_20 = V_3;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_21;
 		L_21 = BurstString_LogBase2_m2F319D1D37390348D8304E3DEBBD4530FC8871B0(L_20, NULL);
 		V_5 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1813>
 		V_6 = (bool)0;
 	}
 
 IL_007a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1816>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_22 = ___4_formatOptions;
 		uint8_t L_23 = L_22.___Specifier;
 		if (!L_23)
@@ -11688,11 +9603,13 @@ IL_008c:
 IL_008d:
 	{
 		V_7 = G_B11_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1817>
 		int32_t L_26 = V_7;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_27;
 		L_27 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)10), ((int32_t)il2cpp_codegen_add(L_26, 1)), NULL);
 		V_8 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1819>
 		int32_t L_28 = V_8;
 		uintptr_t L_29 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(L_28,NULL));
 		uintptr_t L_30 = L_29;
@@ -11707,11 +9624,13 @@ IL_008d:
 			memset(L_31, 0, L_30);
 		}
 		V_9 = (uint8_t*)L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1821>
 		uint8_t* L_32 = V_9;
 		int32_t L_33 = V_8;
 		bool L_34;
 		L_34 = tFloatUnion32_IsNegative_m93A3A3E68562946329E3409AA850BA29AACA6F91((&V_0), NULL);
 		NumberBuffer__ctor_mC6C15EBB2ACB2878357EF1E3F851F3E78BDA3960((&V_10), 1, L_32, L_33, (-1), L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1823>
 		uint32_t L_35 = V_3;
 		uint64_t L_36 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_35,NULL));
 		int32_t L_37 = V_4;
@@ -11724,14 +9643,18 @@ IL_008d:
 		uint32_t L_43;
 		L_43 = BurstString_Dragon4_m091C133A17E5B21A9EB2DBC20622F8E5086A6EA3(L_36, L_37, L_38, L_39, 1, L_40, L_41, ((int32_t)il2cpp_codegen_subtract(L_42, 1)), (&V_12), NULL);
 		V_11 = L_43;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1833>
 		uint8_t* L_44 = V_9;
 		uint32_t L_45 = V_11;
 		uintptr_t L_46 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_45,NULL));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_44, (intptr_t)L_46)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1834>
 		uint32_t L_47 = V_11;
 		(&V_10)->___DigitsCount = (int32_t)L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1835>
 		int32_t L_48 = V_12;
 		(&V_10)->___Scale = ((int32_t)il2cpp_codegen_add(L_48, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1837>
 		int32_t L_49 = V_7;
 		if ((!(((uint32_t)L_49) == ((uint32_t)(-1)))))
 		{
@@ -11739,6 +9662,7 @@ IL_008d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1846>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441 L_50 = V_10;
 		int32_t L_51 = L_50.___DigitsCount;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -11749,6 +9673,7 @@ IL_008d:
 
 IL_0102:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1849>
 		uint8_t* L_53 = ___0_dest;
 		int32_t* L_54 = ___1_destIndex;
 		int32_t L_55 = ___2_destLength;
@@ -11756,9 +9681,11 @@ IL_0102:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_57 = ___4_formatOptions;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatNumber_m6C8D8E03586FCB9F31E36AFA63E054967F7BFC55(L_53, L_54, L_55, (&V_10), L_56, L_57, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1851>
 		return;
 	}
 }
+// Method Definition Index: 90782
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertDoubleToString_mEB2CBC122A76752E9FCA3F8AD8CA898E5761EBE1 (uint8_t* ___0_dest, int32_t* ___1_destIndex, int32_t ___2_destLength, double ___3_value, FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 ___4_formatOptions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11788,15 +9715,20 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertDoub
 	int32_t G_B6_0 = 0;
 	int32_t G_B11_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1865>
 		il2cpp_codegen_initobj((&V_0), sizeof(tFloatUnion64_tA7225EDB3329B2675933FD7846A30A1F1F349D76));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1866>
 		double L_0 = ___3_value;
 		(&V_0)->___m_floatingPoint = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1867>
 		uint32_t L_1;
 		L_1 = tFloatUnion64_GetExponent_mCC698D7208E9D37AC0E1E62637F30B2064CF89E0((&V_0), NULL);
 		V_1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1868>
 		uint64_t L_2;
 		L_2 = tFloatUnion64_GetMantissa_m791F84BAA61B441557571CE0777ABDA4F41560C7((&V_0), NULL);
 		V_2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1871>
 		uint32_t L_3 = V_1;
 		if ((!(((uint32_t)L_3) == ((uint32_t)((int32_t)2047)))))
 		{
@@ -11804,6 +9736,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertDoub
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1873>
 		uint8_t* L_4 = ___0_dest;
 		int32_t* L_5 = ___1_destIndex;
 		int32_t L_6 = ___2_destLength;
@@ -11818,6 +9751,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void BurstString_ConvertDoub
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1884>
 		uint32_t L_10 = V_1;
 		if (!L_10)
 		{
@@ -11825,11 +9759,15 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1895>
 		uint64_t L_11 = V_2;
 		V_3 = ((int64_t)(((int64_t)4503599627370496LL)|(int64_t)L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1896>
 		uint32_t L_12 = V_1;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract((int32_t)L_12, ((int32_t)1023))), ((int32_t)52)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1897>
 		V_5 = ((int32_t)52);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1898>
 		uint32_t L_13 = V_1;
 		if ((((int32_t)L_13) == ((int32_t)1)))
 		{
@@ -11856,20 +9794,25 @@ IL_0066:
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1911>
 		uint64_t L_16 = V_2;
 		V_3 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1912>
 		V_4 = ((int32_t)-1074);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1913>
 		uint64_t L_17 = V_3;
 		uint32_t L_18 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_17,NULL));
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_19;
 		L_19 = BurstString_LogBase2_m2F319D1D37390348D8304E3DEBBD4530FC8871B0(L_18, NULL);
 		V_5 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1914>
 		V_6 = (bool)0;
 	}
 
 IL_007f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1917>
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_20 = ___4_formatOptions;
 		uint8_t L_21 = L_20.___Specifier;
 		if (!L_21)
@@ -11892,11 +9835,13 @@ IL_0091:
 IL_0092:
 	{
 		V_7 = G_B11_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1918>
 		int32_t L_24 = V_7;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_25;
 		L_25 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)18), ((int32_t)il2cpp_codegen_add(L_24, 1)), NULL);
 		V_8 = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1920>
 		int32_t L_26 = V_8;
 		uintptr_t L_27 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(L_26,NULL));
 		uintptr_t L_28 = L_27;
@@ -11911,11 +9856,13 @@ IL_0092:
 			memset(L_29, 0, L_28);
 		}
 		V_9 = (uint8_t*)L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1922>
 		uint8_t* L_30 = V_9;
 		int32_t L_31 = V_8;
 		bool L_32;
 		L_32 = tFloatUnion64_IsNegative_m8993D4E9E29452CC44946CA1E109974C920702CD((&V_0), NULL);
 		NumberBuffer__ctor_mC6C15EBB2ACB2878357EF1E3F851F3E78BDA3960((&V_10), 1, L_30, L_31, (-1), L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1924>
 		uint64_t L_33 = V_3;
 		int32_t L_34 = V_4;
 		uint32_t L_35 = V_5;
@@ -11927,14 +9874,18 @@ IL_0092:
 		uint32_t L_40;
 		L_40 = BurstString_Dragon4_m091C133A17E5B21A9EB2DBC20622F8E5086A6EA3(L_33, L_34, L_35, L_36, 1, L_37, L_38, ((int32_t)il2cpp_codegen_subtract(L_39, 1)), (&V_12), NULL);
 		V_11 = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1933>
 		uint8_t* L_41 = V_9;
 		uint32_t L_42 = V_11;
 		uintptr_t L_43 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_42,NULL));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_41, (intptr_t)L_43)))) = ((int8_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1934>
 		uint32_t L_44 = V_11;
 		(&V_10)->___DigitsCount = (int32_t)L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1935>
 		int32_t L_45 = V_12;
 		(&V_10)->___Scale = ((int32_t)il2cpp_codegen_add(L_45, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1938>
 		int32_t L_46 = V_7;
 		if ((!(((uint32_t)L_46) == ((uint32_t)(-1)))))
 		{
@@ -11942,6 +9893,7 @@ IL_0092:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1947>
 		NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441 L_47 = V_10;
 		int32_t L_48 = L_47.___DigitsCount;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -11952,6 +9904,7 @@ IL_0092:
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1950>
 		uint8_t* L_50 = ___0_dest;
 		int32_t* L_51 = ___1_destIndex;
 		int32_t L_52 = ___2_destLength;
@@ -11959,9 +9912,11 @@ IL_0106:
 		FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18 L_54 = ___4_formatOptions;
 		CHECKED_LOCAL_INIT(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticInit,(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstString_FormatNumber_m6C8D8E03586FCB9F31E36AFA63E054967F7BFC55(L_50, L_51, L_52, (&V_10), L_53, L_54, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1952>
 		return;
 	}
 }
+// Method Definition Index: 90783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString__cctor_m636725A2FB7B2025023B601F39A8208F952A0375 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11978,30 +9933,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstString__cctor_m636725A2FB7B2025023B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:586>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_0 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)1);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1 = L_0;
 		NullCheck(L_1);
 		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (Il2CppChar)((int32_t)58));
 		((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___SplitByColon = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___SplitByColon), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:51>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)256));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = L_2;
 		Il2CppFieldRvaData L_4 = {U3CPrivateImplementationDetailsU3E_tD8EBCEC13C7BE50B02F5DEB27FF31F67DB439523_StaticFields____07DB995E8ED2CFB0AB71EBA69F3A3EC07D5C6AC10C0C64F33E94ED2949B348AA_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D256_t2F059CDE66879491232692D95A3D1F1CC6AC8217)};
 		il2cpp_codegen_runtime_helpers_initialize_array(L_3, L_4);
 		((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___logTable), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:462>
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_5 = (UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA*)(UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA*)SZArrayNew(UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA_il2cpp_TypeInfo_var, (uint32_t)8);
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_6 = L_5;
 		Il2CppFieldRvaData L_7 = {U3CPrivateImplementationDetailsU3E_tD8EBCEC13C7BE50B02F5DEB27FF31F67DB439523_StaticFields____C69994AC61B52FBCEA582D6CCCD595C12E00BDB18F0C6F593FB6B393CAEDB08C_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D32_tA97B7CA441E8AEDCD9F92D4A8C638C449A1ADEBE)};
 		il2cpp_codegen_runtime_helpers_initialize_array(L_6, L_7);
 		((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___g_PowerOf10_U32 = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___g_PowerOf10_U32), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1671>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)8);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = L_8;
 		Il2CppFieldRvaData L_10 = {U3CPrivateImplementationDetailsU3E_tD8EBCEC13C7BE50B02F5DEB27FF31F67DB439523_StaticFields____D0067CAD9A63E0813759A2BB841051CA73570C0DA2E08E840A8EB45DB6A7A010_RVAStorage, sizeof(int64_t)};
 		il2cpp_codegen_runtime_helpers_initialize_array(L_9, L_10);
 		((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___InfinityString = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&((BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_StaticFields*)il2cpp_codegen_static_fields_for(BurstString_t7CAFF75B4DCFED6F041EB72DF140A7F05737EB67_il2cpp_TypeInfo_var))->___InfinityString), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1683>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)3);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = L_11;
 		Il2CppFieldRvaData L_13 = {U3CPrivateImplementationDetailsU3E_tD8EBCEC13C7BE50B02F5DEB27FF31F67DB439523_StaticFields____D5B592C05DC25B5032553F1B27F4139BE95E881F73DB33B02B05AB20C3F9981E_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D3_t645ACEC6D3386F4061F03D61C7248557EA49769D)};
@@ -12081,25 +10041,34 @@ IL2CPP_EXTERN_C void NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441_mars
 IL2CPP_EXTERN_C void NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441_marshal_com_cleanup(NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 90784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NumberBuffer__ctor_mC6C15EBB2ACB2878357EF1E3F851F3E78BDA3960 (NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* __this, int32_t ___0_kind, uint8_t* ___1_buffer, int32_t ___2_digitsCount, int32_t ___3_scale, bool ___4_isNegative, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:937>
 		int32_t L_0 = ___0_kind;
 		__this->___Kind = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:938>
 		uint8_t* L_1 = ___1_buffer;
 		__this->____buffer = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:939>
 		int32_t L_2 = ___2_digitsCount;
 		__this->___DigitsCount = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:940>
 		int32_t L_3 = ___3_scale;
 		__this->___Scale = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:941>
 		bool L_4 = ___4_isNegative;
 		__this->___IsNegative = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:942>
 		return;
 	}
 }
+// Method Definition Index: 90785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t* NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC (NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:952>
 		uint8_t* L_0 = __this->____buffer;
 		return L_0;
 	}
@@ -12170,31 +10139,42 @@ IL2CPP_EXTERN_C void FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18_mar
 IL2CPP_EXTERN_C void FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18_marshal_com_cleanup(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 90786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FormatOptions__ctor_m2B3F2187A54E5310ADA5F9A4AD63E19A07FF63CD (FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18* __this, uint8_t ___0_kind, int8_t ___1_alignAndSize, uint8_t ___2_specifier, bool ___3_lowercase, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:986>
 		il2cpp_codegen_initobj(__this, sizeof(FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:988>
 		uint8_t L_0 = ___0_kind;
 		__this->___Kind = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:989>
 		int8_t L_1 = ___1_alignAndSize;
 		__this->___AlignAndSize = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:990>
 		uint8_t L_2 = ___2_specifier;
 		__this->___Specifier = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:991>
 		bool L_3 = ___3_lowercase;
 		__this->___Lowercase = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:992>
 		return;
 	}
 }
+// Method Definition Index: 90787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FormatOptions_get_Uppercase_mDDD90EE5E418C418782FCB436E5B0FB786703E90 (FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:999>
 		bool L_0 = __this->___Lowercase;
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 90788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FormatOptions_GetBase_m2AC486A4073138DFEBECB692B0C0949C4B75D16A (FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:1018>
 		uint8_t L_0 = __this->___Kind;
 		if ((!(((uint32_t)L_0) == ((uint32_t)3))))
 		{
@@ -12202,14 +10182,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FormatOptions_GetBase_m2AC486A4073138
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:1021>
 		return ((int32_t)16);
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:1023>
 		return ((int32_t)10);
 	}
 }
+// Method Definition Index: 90789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FormatOptions_ToString_mBD55E8FD75446A8D2A0D16CEA04658E898508E99 (FormatOptions_t1B0FD52C3F9BF255D34816426421BE268C734A18* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12225,6 +10208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FormatOptions_ToString_mBD55E8FD754
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:1029>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)8);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		NullCheck(L_1);
@@ -12292,16 +10276,20 @@ IL2CPP_EXTERN_C  String_t* FormatOptions_ToString_mBD55E8FD75446A8D2A0D16CEA0465
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t tBigInt_GetLength_m9CF9FA5B315E8FAD667F8CD49C46F5247E91AEEE (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:120>
 		int32_t L_0 = __this->___m_length;
 		return L_0;
 	}
 }
+// Method Definition Index: 90791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tBigInt_GetBlock_mEEA4E3FA63A0811DD4A756FF6E60ABC5B4F9FFBE (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, int32_t ___0_idx, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:121>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_0 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&__this->___m_blocks);
 		uint32_t* L_1 = (uint32_t*)(&L_0->___FixedElementField);
 		int32_t L_2 = ___0_idx;
@@ -12310,16 +10298,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tBigInt_GetBlock_mEEA4E3FA63A0811DD4
 		return L_4;
 	}
 }
+// Method Definition Index: 90792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tBigInt_IsZero_mAC36C0DBF9226593F546E3D5941507796262C3CA (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:125>
 		int32_t L_0 = __this->___m_length;
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 90793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tBigInt_SetU64_mB70CDB2548ACA6D34813DBB052981C2543B3E04F (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, uint64_t ___0_val, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:130>
 		uint64_t L_0 = ___0_val;
 		uint64_t L_1 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		if ((!(((uint64_t)L_0) > ((uint64_t)L_1))))
@@ -12328,24 +10320,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tBigInt_SetU64_mB70CDB2548ACA6D34813DBB0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:132>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_2 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&__this->___m_blocks);
 		uint32_t* L_3 = (uint32_t*)(&L_2->___FixedElementField);
 		uint64_t L_4 = ___0_val;
 		uint64_t L_5 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_6 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_4&(int64_t)L_5)),NULL));
 		*(((int32_t*)L_3)) = ((int32_t)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:133>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_7 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&__this->___m_blocks);
 		uint32_t* L_8 = (uint32_t*)(&L_7->___FixedElementField);
 		uint64_t L_9 = ___0_val;
 		uint64_t L_10 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_11 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)(((int64_t)((uint64_t)L_9>>((int32_t)32)))&(int64_t)L_10)),NULL));
 		*(((int32_t*)((uint32_t*)il2cpp_codegen_add((intptr_t)L_8, 4)))) = ((int32_t)L_11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:134>
 		__this->___m_length = 2;
 		return;
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:136>
 		uint64_t L_12 = ___0_val;
 		if (!L_12)
 		{
@@ -12353,25 +10349,31 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:138>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_13 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&__this->___m_blocks);
 		uint32_t* L_14 = (uint32_t*)(&L_13->___FixedElementField);
 		uint64_t L_15 = ___0_val;
 		uint64_t L_16 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>((-1),NULL));
 		uint32_t L_17 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((int64_t)L_15&(int64_t)L_16)),NULL));
 		*(((int32_t*)L_14)) = ((int32_t)L_17);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:139>
 		__this->___m_length = 1;
 		return;
 	}
 
 IL_0050:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:143>
 		__this->___m_length = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:145>
 		return;
 	}
 }
+// Method Definition Index: 90794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tBigInt_SetU32_m4D9602134447021404805AC0A997A21434FC72BD (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, uint32_t ___0_val, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:149>
 		uint32_t L_0 = ___0_val;
 		if (!L_0)
 		{
@@ -12379,10 +10381,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tBigInt_SetU32_m4D9602134447021404805AC0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:151>
 		U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983* L_1 = (U3Cm_blocksU3Ee__FixedBuffer_tB0B53B2E0FFA88A65564D265C5BAA18B5A355983*)(&__this->___m_blocks);
 		uint32_t* L_2 = (uint32_t*)(&L_1->___FixedElementField);
 		uint32_t L_3 = ___0_val;
 		*(((int32_t*)L_2)) = ((int32_t)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:152>
 		uint32_t L_4 = ___0_val;
 		__this->___m_length = ((!(((uint32_t)L_4) <= ((uint32_t)0)))? 1 : 0);
 		return;
@@ -12390,7 +10394,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tBigInt_SetU32_m4D9602134447021404805AC0
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:156>
 		__this->___m_length = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:158>
 		return;
 	}
 }
@@ -12418,23 +10424,29 @@ IL_001b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tFloatUnion32_IsNegative_m93A3A3E68562946329E3409AA850BA29AACA6F91 (tFloatUnion32_t6A4A5EBD771045CFEDBFD3F71EFF400FFABEB20D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1334>
 		uint32_t L_0 = __this->___m_integer;
 		return (bool)((!(((uint32_t)((int32_t)((uint32_t)L_0>>((int32_t)31)))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
+// Method Definition Index: 90796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tFloatUnion32_GetExponent_m3AAEFA1D21C5717F966030AEFC15063525AF42E9 (tFloatUnion32_t6A4A5EBD771045CFEDBFD3F71EFF400FFABEB20D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1335>
 		uint32_t L_0 = __this->___m_integer;
 		return ((int32_t)(((int32_t)((uint32_t)L_0>>((int32_t)23)))&((int32_t)255)));
 	}
 }
+// Method Definition Index: 90797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tFloatUnion32_GetMantissa_m1CEA25E915CB7F02D0A515723DCAA9132F4F75CD (tFloatUnion32_t6A4A5EBD771045CFEDBFD3F71EFF400FFABEB20D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1336>
 		uint32_t L_0 = __this->___m_integer;
 		return ((int32_t)((int32_t)L_0&((int32_t)8388607)));
 	}
@@ -12447,26 +10459,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tFloatUnion32_GetMantissa_m1CEA25E91
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tFloatUnion64_IsNegative_m8993D4E9E29452CC44946CA1E109974C920702CD (tFloatUnion64_tA7225EDB3329B2675933FD7846A30A1F1F349D76* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1354>
 		uint64_t L_0 = __this->___m_integer;
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((!(((uint64_t)((int64_t)((uint64_t)L_0>>((int32_t)63)))) <= ((uint64_t)L_1)))? 1 : 0);
 	}
 }
+// Method Definition Index: 90799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t tFloatUnion64_GetExponent_mCC698D7208E9D37AC0E1E62637F30B2064CF89E0 (tFloatUnion64_tA7225EDB3329B2675933FD7846A30A1F1F349D76* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1355>
 		uint64_t L_0 = __this->___m_integer;
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)2047),NULL));
 		uint32_t L_2 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)(((int64_t)((uint64_t)L_0>>((int32_t)52)))&L_1)),NULL));
 		return L_2;
 	}
 }
+// Method Definition Index: 90800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t tFloatUnion64_GetMantissa_m791F84BAA61B441557571CE0777ABDA4F41560C7 (tFloatUnion64_tA7225EDB3329B2675933FD7846A30A1F1F349D76* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:1356>
 		uint64_t L_0 = __this->___m_integer;
 		return ((int64_t)((int64_t)L_0&((int64_t)4503599627370495LL)));
 	}
@@ -12479,10 +10497,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t tFloatUnion64_GetMantissa_m791F84BAA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoAliasAttribute__ctor_mFAA441ED853C3E680E170BBF453813EC0997E5B4 (NoAliasAttribute_tA6B3273581849169EB24BB76241C4333E322F848* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
 		return;
 	}
 }
@@ -12494,15 +10514,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoAliasAttribute__ctor_mFAA441ED853C3E68
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* SharedStatic_GetOrCreateSharedStaticInternal_m1D96ADDAFC11B4DB2675D0BB40AFC77B0875A3E4 (int64_t ___0_getHashCode64, int64_t ___1_getSubHashCode64, uint32_t ___2_sizeOf, uint32_t ___3_alignment, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/SharedStatic.cs:216>
 		int64_t L_0 = ___0_getHashCode64;
 		int64_t L_1 = ___1_getSubHashCode64;
 		uint32_t L_2 = ___2_sizeOf;
 		uint32_t L_3 = ___3_alignment;
 		void* L_4;
 		L_4 = BurstCompilerService_GetOrCreateSharedMemory_m6117DFC1C8F155C5F690A7465BDC0F76CC494699(L_0, L_1, L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/SharedStatic.cs:223>
 		return L_4;
 	}
 }
@@ -12514,58 +10537,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* SharedStatic_GetOrCreateSharedStaticInt
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t Common_umul128_mAEFB6E0B1DE44FC63B94F53537CC7E3238EFE8E8 (uint64_t ___0_x, uint64_t ___1_y, uint64_t* ___2_high, const RuntimeMethod* method) 
-{
-	uint64_t V_0 = 0;
-	uint64_t V_1 = 0;
-	uint64_t V_2 = 0;
-	uint64_t V_3 = 0;
-	uint64_t V_4 = 0;
-	uint64_t V_5 = 0;
-	uint64_t V_6 = 0;
-	uint64_t V_7 = 0;
-	uint64_t V_8 = 0;
-	{
-		uint64_t L_0 = ___0_x;
-		uint32_t L_1 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_0,NULL));
-		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_1,NULL));
-		V_0 = L_2;
-		uint64_t L_3 = ___0_x;
-		uint64_t L_4 = ___1_y;
-		uint32_t L_5 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_4,NULL));
-		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_5,NULL));
-		V_1 = L_6;
-		uint64_t L_7 = ___1_y;
-		V_2 = ((int64_t)((uint64_t)L_7>>((int32_t)32)));
-		int64_t L_8 = ((int64_t)((uint64_t)L_3>>((int32_t)32)));
-		uint64_t L_9 = V_2;
-		V_3 = ((int64_t)il2cpp_codegen_multiply(L_8, (int64_t)L_9));
-		uint64_t L_10 = V_1;
-		V_4 = ((int64_t)il2cpp_codegen_multiply(L_8, (int64_t)L_10));
-		uint64_t L_11 = V_2;
-		uint64_t L_12 = V_0;
-		V_5 = ((int64_t)il2cpp_codegen_multiply((int64_t)L_11, (int64_t)L_12));
-		uint64_t L_13 = V_0;
-		uint64_t L_14 = V_1;
-		uint64_t L_15 = V_4;
-		uint32_t L_16 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_15,NULL));
-		uint64_t L_17 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_16,NULL));
-		V_6 = L_17;
-		V_7 = ((int64_t)((uint64_t)((int64_t)il2cpp_codegen_multiply((int64_t)L_13, (int64_t)L_14))>>((int32_t)32)));
-		uint64_t L_18 = V_4;
-		V_8 = ((int64_t)((uint64_t)L_18>>((int32_t)32)));
-		uint64_t* L_19 = ___2_high;
-		uint64_t L_20 = V_3;
-		uint64_t L_21 = V_8;
-		uint64_t L_22 = V_7;
-		uint64_t L_23 = V_6;
-		uint64_t L_24 = V_5;
-		*(((int64_t*)L_19)) = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_20, (int64_t)L_21)), ((int64_t)((uint64_t)((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_22, (int64_t)L_23)), (int64_t)L_24))>>((int32_t)32)))));
-		uint64_t L_25 = ___0_x;
-		uint64_t L_26 = ___1_y;
-		return ((int64_t)il2cpp_codegen_multiply((int64_t)L_25, (int64_t)L_26));
-	}
-}
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -12574,657 +10545,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t Common_umul128_mAEFB6E0B1DE44FC63B94
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363 (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___0_rhs, const RuntimeMethod* method) 
-{
-	{
-		uint16_t L_0 = __this->___value;
-		f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 L_1 = ___0_rhs;
-		uint16_t L_2 = L_1.___value;
-		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
-	}
-}
-IL2CPP_EXTERN_C  bool f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363_AdjustorThunk (RuntimeObject* __this, f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___0_rhs, const RuntimeMethod* method)
-{
-	f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* _thisAdjusted;
-	_thisAdjusted = il2cpp_codegen_get_raw_data<f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782>(__this);
-	bool _returnValue;
-	_returnValue = f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363_inline(_thisAdjusted, ___0_rhs, method);
-	return _returnValue;
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool f16_Equals_mCD714A7455678A0E0F3029F8F31235228E624395 (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		RuntimeObject* L_0 = ___0_o;
-		bool L_1;
-		L_1 = f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363_inline(__this, ((*(f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782*)UnBox(L_0, f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782_il2cpp_TypeInfo_var))), NULL);
-		return L_1;
-	}
-}
-IL2CPP_EXTERN_C  bool f16_Equals_mCD714A7455678A0E0F3029F8F31235228E624395_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_o, const RuntimeMethod* method)
-{
-	f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* _thisAdjusted;
-	_thisAdjusted = il2cpp_codegen_get_raw_data<f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782>(__this);
-	bool _returnValue;
-	_returnValue = f16_Equals_mCD714A7455678A0E0F3029F8F31235228E624395(_thisAdjusted, ___0_o, method);
-	return _returnValue;
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t f16_GetHashCode_mC6EBC1EE55501C0D1C1B55AAE958EF62F0DC8C20 (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, const RuntimeMethod* method) 
-{
-	{
-		uint16_t L_0 = __this->___value;
-		return (int32_t)L_0;
-	}
-}
-IL2CPP_EXTERN_C  int32_t f16_GetHashCode_mC6EBC1EE55501C0D1C1B55AAE958EF62F0DC8C20_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* _thisAdjusted;
-	_thisAdjusted = il2cpp_codegen_get_raw_data<f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782>(__this);
-	int32_t _returnValue;
-	_returnValue = f16_GetHashCode_mC6EBC1EE55501C0D1C1B55AAE958EF62F0DC8C20_inline(_thisAdjusted, method);
-	return _returnValue;
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void v256__ctor_m09EDD6D5B594A80414E162C79E69DC32F1F68C27 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468* __this, int32_t ___0_v, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	{
-		il2cpp_codegen_initobj(__this, sizeof(v256_t7F250724DA89D2748DD296CC0B685A05B041E468));
-		int32_t L_0 = ___0_v;
-		int32_t L_1 = L_0;
-		V_0 = L_1;
-		__this->___SInt7 = L_1;
-		int32_t L_2 = V_0;
-		int32_t L_3 = L_2;
-		V_0 = L_3;
-		__this->___SInt6 = L_3;
-		int32_t L_4 = V_0;
-		int32_t L_5 = L_4;
-		V_0 = L_5;
-		__this->___SInt5 = L_5;
-		int32_t L_6 = V_0;
-		int32_t L_7 = L_6;
-		V_0 = L_7;
-		__this->___SInt4 = L_7;
-		int32_t L_8 = V_0;
-		int32_t L_9 = L_8;
-		V_0 = L_9;
-		__this->___SInt3 = L_9;
-		int32_t L_10 = V_0;
-		int32_t L_11 = L_10;
-		V_0 = L_11;
-		__this->___SInt2 = L_11;
-		int32_t L_12 = V_0;
-		int32_t L_13 = L_12;
-		V_0 = L_13;
-		__this->___SInt1 = L_13;
-		int32_t L_14 = V_0;
-		__this->___SInt0 = L_14;
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468* __this, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_lo, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_hi, const RuntimeMethod* method) 
-{
-	{
-		il2cpp_codegen_initobj(__this, sizeof(v256_t7F250724DA89D2748DD296CC0B685A05B041E468));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_0 = ___0_lo;
-		__this->___Lo128 = L_0;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = ___1_hi;
-		__this->___Hi128 = L_1;
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx_mm256_load_ps_m3B3736E3D5B73E5EA1BB6B41DF40776A287DFA03 (void* ___0_ptr, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = ___0_ptr;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_1 = (*(v256_t7F250724DA89D2748DD296CC0B685A05B041E468*)L_0);
-		return L_1;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Avx_mm256_store_ps_m37756B4468F1732E1935F080E7F1F50FCB47F826 (void* ___0_ptr, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_val, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = ___0_ptr;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_1 = ___1_val;
-		*(v256_t7F250724DA89D2748DD296CC0B685A05B041E468*)L_0 = L_1;
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx_mm256_loadu_si256_mE48F88DCFA97B8D2C2A54F2CB38A477F693EEBEC (void* ___0_ptr, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = ___0_ptr;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_1;
-		L_1 = Avx_mm256_load_ps_m3B3736E3D5B73E5EA1BB6B41DF40776A287DFA03(L_0, NULL);
-		return L_1;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Avx_mm256_storeu_si256_m84866646CE3C2151BC06D36FE7C5419FBC8EBF27 (void* ___0_ptr, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_v, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = ___0_ptr;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_1 = ___1_v;
-		Avx_mm256_store_ps_m37756B4468F1732E1935F080E7F1F50FCB47F826(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx_mm256_set1_epi32_mF2A4D93469A6BDB745AEAE1F69ED5B553521D124 (int32_t ___0_a, const RuntimeMethod* method) 
-{
-	{
-		int32_t L_0 = ___0_a;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		v256__ctor_m09EDD6D5B594A80414E162C79E69DC32F1F68C27((&L_1), L_0, NULL);
-		return L_1;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Avx2_get_IsAvx2Supported_m7A0C96E6B44CBD0AF809B7DC971844A406C21157 (const RuntimeMethod* method) 
-{
-	{
-		return (bool)0;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_xor_si256_m3F0F111D7B11BBFCC418D17D7AFDDCDB1C1D52B8 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_b, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_2 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3 = L_2.___Lo128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_4;
-		L_4 = Sse2_xor_si128_m71A5473AE7B37C7FC2F39AD8A4AEB59E00FA261C(L_1, L_3, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_5 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = L_5.___Hi128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_7 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_8 = L_7.___Hi128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_9;
-		L_9 = Sse2_xor_si128_m71A5473AE7B37C7FC2F39AD8A4AEB59E00FA261C(L_6, L_8, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_10;
-		memset((&L_10), 0, sizeof(L_10));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_10), L_4, L_9, NULL);
-		return L_10;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_add_epi64_m02C34D1E658B15051CEA4C76F0D37D4F1D2448BC (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_b, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_2 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3 = L_2.___Lo128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_4;
-		L_4 = Sse2_add_epi64_m933B5BB403BC3F8C87A181E82BFB84BE54DADFD8(L_1, L_3, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_5 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = L_5.___Hi128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_7 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_8 = L_7.___Hi128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_9;
-		L_9 = Sse2_add_epi64_m933B5BB403BC3F8C87A181E82BFB84BE54DADFD8(L_6, L_8, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_10;
-		memset((&L_10), 0, sizeof(L_10));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_10), L_4, L_9, NULL);
-		return L_10;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_mul_epu32_mA8B061C05792351F4496DBB16B7978765DAC8B25 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___1_b, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_2 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3 = L_2.___Lo128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_4;
-		L_4 = Sse2_mul_epu32_mD1D7E061EBB05CA4709403A35241F524EDFD0EC1(L_1, L_3, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_5 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = L_5.___Hi128;
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_7 = ___1_b;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_8 = L_7.___Hi128;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_9;
-		L_9 = Sse2_mul_epu32_mD1D7E061EBB05CA4709403A35241F524EDFD0EC1(L_6, L_8, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_10;
-		memset((&L_10), 0, sizeof(L_10));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_10), L_4, L_9, NULL);
-		return L_10;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_slli_epi64_m34F362F713ABCA0DE1BD0BB202BA632BA7B8A7D4 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		int32_t L_2 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3;
-		L_3 = Sse2_slli_epi64_m5D8306E7D319B0967DC6B094250E6EA269619C30(L_1, L_2, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_4 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_5 = L_4.___Hi128;
-		int32_t L_6 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_7;
-		L_7 = Sse2_slli_epi64_m5D8306E7D319B0967DC6B094250E6EA269619C30(L_5, L_6, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_8;
-		memset((&L_8), 0, sizeof(L_8));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_8), L_3, L_7, NULL);
-		return L_8;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_srli_epi64_mA731126EDF1905D2BBB8CC96DA8B96CBC1FC42BE (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		int32_t L_2 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3;
-		L_3 = Sse2_srli_epi64_m2F0E67DEF8DD4F887F5B49860D00C873756F2709(L_1, L_2, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_4 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_5 = L_4.___Hi128;
-		int32_t L_6 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_7;
-		L_7 = Sse2_srli_epi64_m2F0E67DEF8DD4F887F5B49860D00C873756F2709(L_5, L_6, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_8;
-		memset((&L_8), 0, sizeof(L_8));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_8), L_3, L_7, NULL);
-		return L_8;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v256_t7F250724DA89D2748DD296CC0B685A05B041E468 Avx2_mm256_shuffle_epi32_m5E2CEFE294FBCCFDEFDD2D473B1704B53DC0D879 (v256_t7F250724DA89D2748DD296CC0B685A05B041E468 ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	{
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_0 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_1 = L_0.___Lo128;
-		int32_t L_2 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3;
-		L_3 = Sse2_shuffle_epi32_m7A4849A4B2D4552C8CFE78EDC823D430FC3C3779(L_1, L_2, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_4 = ___0_a;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_5 = L_4.___Hi128;
-		int32_t L_6 = ___1_imm8;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_7;
-		L_7 = Sse2_shuffle_epi32_m7A4849A4B2D4552C8CFE78EDC823D430FC3C3779(L_5, L_6, NULL);
-		v256_t7F250724DA89D2748DD296CC0B685A05B041E468 L_8;
-		memset((&L_8), 0, sizeof(L_8));
-		v256__ctor_mB6FCBFF8F902E94BCB1918BC0EC083B4E859B1D6((&L_8), L_3, L_7, NULL);
-		return L_8;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Sse_SHUFFLE_m99C237819877DA8668FD1DD8BFD18F103F4C2705 (int32_t ___0_d, int32_t ___1_c, int32_t ___2_b, int32_t ___3_a, const RuntimeMethod* method) 
-{
-	{
-		int32_t L_0 = ___3_a;
-		int32_t L_1 = ___2_b;
-		int32_t L_2 = ___1_c;
-		int32_t L_3 = ___0_d;
-		return ((int32_t)(((int32_t)(((int32_t)(((int32_t)(L_0&3))|((int32_t)(((int32_t)(L_1&3))<<2))))|((int32_t)(((int32_t)(L_2&3))<<4))))|((int32_t)(((int32_t)(L_3&3))<<6))));
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_add_epi64_m933B5BB403BC3F8C87A181E82BFB84BE54DADFD8 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) 
-{
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_0 = ___0_a;
-		int64_t L_1 = L_0.___SLong0;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_2 = ___1_b;
-		int64_t L_3 = L_2.___SLong0;
-		(&V_0)->___SLong0 = ((int64_t)il2cpp_codegen_add(L_1, L_3));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_4 = ___0_a;
-		int64_t L_5 = L_4.___SLong1;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = ___1_b;
-		int64_t L_7 = L_6.___SLong1;
-		(&V_0)->___SLong1 = ((int64_t)il2cpp_codegen_add(L_5, L_7));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_8 = V_0;
-		return L_8;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_mul_epu32_mD1D7E061EBB05CA4709403A35241F524EDFD0EC1 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) 
-{
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_0 = ___0_a;
-		uint32_t L_1 = L_0.___UInt0;
-		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_1,NULL));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_3 = ___1_b;
-		uint32_t L_4 = L_3.___UInt0;
-		uint64_t L_5 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_4,NULL));
-		(&V_0)->___ULong0 = ((int64_t)il2cpp_codegen_multiply((int64_t)L_2, (int64_t)L_5));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = ___0_a;
-		uint32_t L_7 = L_6.___UInt2;
-		uint64_t L_8 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_7,NULL));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_9 = ___1_b;
-		uint32_t L_10 = L_9.___UInt2;
-		uint64_t L_11 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_10,NULL));
-		(&V_0)->___ULong1 = ((int64_t)il2cpp_codegen_multiply((int64_t)L_8, (int64_t)L_11));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_12 = V_0;
-		return L_12;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_slli_epi64_m5D8306E7D319B0967DC6B094250E6EA269619C30 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
-	uint64_t* V_2 = NULL;
-	uint64_t* V_3 = NULL;
-	int32_t V_4 = 0;
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD));
-		int32_t L_0 = ___1_imm8;
-		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		int32_t L_1;
-		L_1 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(((int32_t)(L_0&((int32_t)255))), ((int32_t)64), NULL);
-		V_1 = L_1;
-		uint64_t* L_2 = (uint64_t*)(&(&V_0)->___ULong0);
-		uintptr_t L_3 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>(L_2,NULL));
-		V_2 = (uint64_t*)L_3;
-		uint64_t* L_4 = (uint64_t*)(&(&___0_a)->___ULong0);
-		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>(L_4,NULL));
-		V_3 = (uint64_t*)L_5;
-		V_4 = 0;
-		goto IL_005a;
-	}
-
-IL_002e:
-	{
-		int32_t L_6 = V_1;
-		if ((((int32_t)L_6) <= ((int32_t)((int32_t)63))))
-		{
-			goto IL_003f;
-		}
-	}
-	{
-		uint64_t* L_7 = V_2;
-		int32_t L_8 = V_4;
-		intptr_t L_9 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_8,NULL));
-		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
-		*(((int64_t*)((uint64_t*)il2cpp_codegen_add((intptr_t)L_7, ((intptr_t)il2cpp_codegen_multiply(L_9, 8)))))) = L_10;
-		goto IL_0054;
-	}
-
-IL_003f:
-	{
-		uint64_t* L_11 = V_2;
-		int32_t L_12 = V_4;
-		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
-		uint64_t* L_14 = V_3;
-		int32_t L_15 = V_4;
-		intptr_t L_16 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_15,NULL));
-		int64_t L_17 = *(((int64_t*)((uint64_t*)il2cpp_codegen_add((intptr_t)L_14, ((intptr_t)il2cpp_codegen_multiply(L_16, 8))))));
-		int32_t L_18 = V_1;
-		*(((int64_t*)((uint64_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 8)))))) = ((int64_t)(L_17<<((int32_t)(L_18&((int32_t)63)))));
-	}
-
-IL_0054:
-	{
-		int32_t L_19 = V_4;
-		V_4 = ((int32_t)il2cpp_codegen_add(L_19, 1));
-	}
-
-IL_005a:
-	{
-		int32_t L_20 = V_4;
-		if ((((int32_t)L_20) <= ((int32_t)1)))
-		{
-			goto IL_002e;
-		}
-	}
-	{
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_21 = V_0;
-		return L_21;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_srli_epi64_m2F0E67DEF8DD4F887F5B49860D00C873756F2709 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	int32_t V_0 = 0;
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	uint64_t* V_2 = NULL;
-	int32_t V_3 = 0;
-	{
-		int32_t L_0 = ___1_imm8;
-		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		int32_t L_1;
-		L_1 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(((int32_t)(L_0&((int32_t)255))), ((int32_t)64), NULL);
-		V_0 = L_1;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_2 = ___0_a;
-		V_1 = L_2;
-		uint64_t* L_3 = (uint64_t*)(&(&V_1)->___ULong0);
-		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>(L_3,NULL));
-		V_2 = (uint64_t*)L_4;
-		int32_t L_5 = V_0;
-		if ((((int32_t)L_5) <= ((int32_t)0)))
-		{
-			goto IL_0047;
-		}
-	}
-	{
-		int32_t L_6 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		V_3 = 0;
-		goto IL_0043;
-	}
-
-IL_0026:
-	{
-		uint64_t* L_7 = V_2;
-		int32_t L_8 = V_3;
-		intptr_t L_9 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_8,NULL));
-		uint64_t* L_10 = ((uint64_t*)il2cpp_codegen_add((intptr_t)L_7, ((intptr_t)il2cpp_codegen_multiply(L_9, 8))));
-		int64_t L_11 = *(((int64_t*)L_10));
-		*(((int64_t*)L_10)) = ((int64_t)((uint64_t)L_11>>1));
-		uint64_t* L_12 = V_2;
-		int32_t L_13 = V_3;
-		intptr_t L_14 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_13,NULL));
-		uint64_t* L_15 = ((uint64_t*)il2cpp_codegen_add((intptr_t)L_12, ((intptr_t)il2cpp_codegen_multiply(L_14, 8))));
-		int64_t L_16 = *(((int64_t*)L_15));
-		int32_t L_17 = V_0;
-		*(((int64_t*)L_15)) = ((int64_t)((uint64_t)L_16>>((int32_t)(L_17&((int32_t)63)))));
-		int32_t L_18 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_18, 1));
-	}
-
-IL_0043:
-	{
-		int32_t L_19 = V_3;
-		if ((((int32_t)L_19) <= ((int32_t)1)))
-		{
-			goto IL_0026;
-		}
-	}
-
-IL_0047:
-	{
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_20 = V_1;
-		return L_20;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_xor_si128_m71A5473AE7B37C7FC2F39AD8A4AEB59E00FA261C (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___1_b, const RuntimeMethod* method) 
-{
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_0 = ___0_a;
-		uint64_t L_1 = L_0.___ULong0;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_2 = ___1_b;
-		uint64_t L_3 = L_2.___ULong0;
-		(&V_0)->___ULong0 = ((int64_t)((int64_t)L_1^(int64_t)L_3));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_4 = ___0_a;
-		uint64_t L_5 = L_4.___ULong1;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_6 = ___1_b;
-		uint64_t L_7 = L_6.___ULong1;
-		(&V_0)->___ULong1 = ((int64_t)((int64_t)L_5^(int64_t)L_7));
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_8 = V_0;
-		return L_8;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD Sse2_shuffle_epi32_m7A4849A4B2D4552C8CFE78EDC823D430FC3C3779 (v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD ___0_a, int32_t ___1_imm8, const RuntimeMethod* method) 
-{
-	v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	uint32_t* V_1 = NULL;
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD));
-		uint32_t* L_0 = (uint32_t*)(&(&V_0)->___UInt0);
-		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_0,NULL));
-		uint32_t* L_2 = (uint32_t*)(&(&___0_a)->___UInt0);
-		uintptr_t L_3 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_2,NULL));
-		V_1 = (uint32_t*)L_3;
-		uintptr_t L_4 = L_1;
-		uint32_t* L_5 = V_1;
-		int32_t L_6 = ___1_imm8;
-		intptr_t L_7 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)(L_6&3)),NULL));
-		int32_t L_8 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_5, ((intptr_t)il2cpp_codegen_multiply(L_7, 4))))));
-		*(((int32_t*)L_4)) = L_8;
-		uintptr_t L_9 = L_4;
-		uint32_t* L_10 = V_1;
-		int32_t L_11 = ___1_imm8;
-		intptr_t L_12 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(L_11>>2))&3)),NULL));
-		int32_t L_13 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_10, ((intptr_t)il2cpp_codegen_multiply(L_12, 4))))));
-		*(((int32_t*)((intptr_t)il2cpp_codegen_add((intptr_t)L_9, 4)))) = L_13;
-		uintptr_t L_14 = L_9;
-		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
-		uint32_t* L_16 = V_1;
-		int32_t L_17 = ___1_imm8;
-		intptr_t L_18 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(L_17>>4))&3)),NULL));
-		int32_t L_19 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_16, ((intptr_t)il2cpp_codegen_multiply(L_18, 4))))));
-		*(((int32_t*)((intptr_t)il2cpp_codegen_add((intptr_t)L_14, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))))) = L_19;
-		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
-		uint32_t* L_21 = V_1;
-		int32_t L_22 = ___1_imm8;
-		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(L_22>>6))&3)),NULL));
-		int32_t L_24 = ((int32_t)*(((uint32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))));
-		*(((int32_t*)((intptr_t)il2cpp_codegen_add((intptr_t)L_14, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))))) = L_24;
-		v128_t9C1D5D6969431C2CD6ADDC9948F91184286889DD L_25 = V_0;
-		return L_25;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
+// Method Definition Index: 90812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssumeRangeAttribute__ctor_mEC9645C33FFF52210F5A4C116B283FBC30BBE47F (AssumeRangeAttribute_t621CBFA21A43879C5E5BFAD7D55FACB4CE0285FE* __this, int32_t ___0_min, int32_t ___1_max, const RuntimeMethod* method) 
 {
 	{
-		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/CompilerServices/AssumeRangeAttribute.cs:22>
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/CompilerServices/AssumeRangeAttribute.cs:22>
 		return;
 	}
 }
@@ -13236,23 +10563,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssumeRangeAttribute__ctor_mEC9645C33FFF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980 (const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980_ftn) ();
 	static BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980_ftn)il2cpp_codegen_resolve_icall ("Unity.Burst.LowLevel.BurstCompilerService::ReloadAssemblySearchPathsForBurstInternal()");
 	_il2cpp_icall_func();
 }
+// Method Definition Index: 90814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_ClearCacheBetweenCodeLoads_mCC019A1FC10DEDF30E83165A175C144C50987097 (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:21>
 		BurstCompilerService_ReloadAssemblySearchPathsForBurstInternal_m810E3DBBBDEBFFABAAFE19B8AC58AD1D2B124980(NULL);
 		return;
 	}
 }
+// Method Definition Index: 90815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstCompilerService_CompileAsyncDelegateMethod_mBA2CC9173C2B5D5E7A34F82D45FFA8ED8D044BCC (RuntimeObject* ___0_delegateMethod, String_t* ___1_compilerOptions, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Il2CppChar* V_1 = NULL;
@@ -13326,8 +10659,10 @@ IL_0039:
 		return L_11;
 	}
 }
+// Method Definition Index: 90816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompilerService_GetAsyncCompiledAsyncDelegateMethod_m01D6DED81167EEDAB3E556388CE397DCE9889B1E (int32_t ___0_userID, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void* (*BurstCompilerService_GetAsyncCompiledAsyncDelegateMethod_m01D6DED81167EEDAB3E556388CE397DCE9889B1E_ftn) (int32_t);
 	static BurstCompilerService_GetAsyncCompiledAsyncDelegateMethod_m01D6DED81167EEDAB3E556388CE397DCE9889B1E_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -13335,8 +10670,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompilerService_GetAsyncCompiledAs
 	void* icallRetVal = _il2cpp_icall_func(___0_userID);
 	return icallRetVal;
 }
+// Method Definition Index: 90817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompilerService_GetOrCreateSharedMemory_m6117DFC1C8F155C5F690A7465BDC0F76CC494699 (int64_t ___0_keyLow, int64_t ___1_keyHigh, uint32_t ___2_size_of, uint32_t ___3_alignment, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void* (*BurstCompilerService_GetOrCreateSharedMemory_m6117DFC1C8F155C5F690A7465BDC0F76CC494699_ftn) (int64_t, int64_t, uint32_t, uint32_t);
 	static BurstCompilerService_GetOrCreateSharedMemory_m6117DFC1C8F155C5F690A7465BDC0F76CC494699_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -13344,25 +10681,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* BurstCompilerService_GetOrCreateSharedM
 	void* icallRetVal = _il2cpp_icall_func(___0_keyLow, ___1_keyHigh, ___2_size_of, ___3_alignment);
 	return icallRetVal;
 }
+// Method Definition Index: 90818
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C (bool ___0_enabled, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C_ftn) (bool);
+	static BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (BurstCompilerService_SetCompilationEnabled_mEE56884EDC9614D862A74DBD021414D2EC8E921C_ftn)il2cpp_codegen_resolve_icall ("Unity.Burst.LowLevel.BurstCompilerService::SetCompilationEnabled(System.Boolean)");
+	_il2cpp_icall_func(___0_enabled);
+}
+// Method Definition Index: 90819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Log_m239CB5D912F4EAAE5EC7AE8EB353675FCEE4051E (void* ___0_userData, int32_t ___1_logType, uint8_t* ___2_message, uint8_t* ___3_filename, int32_t ___4_lineNumber, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*BurstCompilerService_Log_m239CB5D912F4EAAE5EC7AE8EB353675FCEE4051E_ftn) (void*, int32_t, uint8_t*, uint8_t*, int32_t);
 	static BurstCompilerService_Log_m239CB5D912F4EAAE5EC7AE8EB353675FCEE4051E_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (BurstCompilerService_Log_m239CB5D912F4EAAE5EC7AE8EB353675FCEE4051E_ftn)il2cpp_codegen_resolve_icall ("Unity.Burst.LowLevel.BurstCompilerService::Log(System.Void*,Unity.Burst.LowLevel.BurstCompilerService/BurstLogType,System.Byte*,System.Byte*,System.Int32)");
 	_il2cpp_icall_func(___0_userData, ___1_logType, ___2_message, ___3_filename, ___4_lineNumber);
 }
+// Method Definition Index: 90820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_RuntimeLog_m6AF51F93F64B2888F5A8F28DDCA81723CF2D0B2B (void* ___0_userData, int32_t ___1_logType, uint8_t* ___2_message, uint8_t* ___3_filename, int32_t ___4_lineNumber, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*BurstCompilerService_RuntimeLog_m6AF51F93F64B2888F5A8F28DDCA81723CF2D0B2B_ftn) (void*, int32_t, uint8_t*, uint8_t*, int32_t);
 	static BurstCompilerService_RuntimeLog_m6AF51F93F64B2888F5A8F28DDCA81723CF2D0B2B_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (BurstCompilerService_RuntimeLog_m6AF51F93F64B2888F5A8F28DDCA81723CF2D0B2B_ftn)il2cpp_codegen_resolve_icall ("Unity.Burst.LowLevel.BurstCompilerService::RuntimeLog(System.Void*,Unity.Burst.LowLevel.BurstCompilerService/BurstLogType,System.Byte*,System.Byte*,System.Int32)");
 	_il2cpp_icall_func(___0_userData, ___1_logType, ___2_message, ___3_filename, ___4_lineNumber);
 }
+// Method Definition Index: 90821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MethodInfo_t* BurstCompilerService_GetMethodInfoForDelegate_m5690BEC3CA60D272C9E234E43922F9599935776A (Delegate_t* ___0_targetMethod, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:74>
 		Delegate_t* L_0 = ___0_targetMethod;
 		NullCheck(L_0);
 		MethodInfo_t* L_1;
@@ -13370,17 +10723,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MethodInfo_t* BurstCompilerService_GetMethodI
 		return L_1;
 	}
 }
+// Method Definition Index: 90822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeReset_m6044082DE39FED6374E246EC8AC9C3807AB7F38E (RuntimeObject* ___0_instance, MethodInfo_t* ___1_methodHandlePtr, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:80>
 		MethodInfo_t* L_0 = ___1_methodHandlePtr;
 		RuntimeObject* L_1 = ___0_instance;
-		NullCheck(L_0);
+		NullCheck((MethodBase_t*)L_0);
 		RuntimeObject* L_2;
-		L_2 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_0, L_1, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, NULL);
+		L_2 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826((MethodBase_t*)L_0, L_1, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:81>
 		return;
 	}
 }
+// Method Definition Index: 90823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeCompileInternal_m0851B497E8BD2E545013356D3756A327CDC97B08 (RuntimeObject* ___0_instance, MethodInfo_t* ___1_methodHandlePtr, String_t* ___2_fullMethodName, String_t* ___3_assemblyPaths, intptr_t ___4_userdata, int32_t ___5_dumpFlags, intptr_t ___6_compilerCallbackPointer, intptr_t ___7_logCallBack, String_t* ___8_compilerFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13390,6 +10747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeCompileIntern
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:96>
 		MethodInfo_t* L_0 = ___1_methodHandlePtr;
 		RuntimeObject* L_1 = ___0_instance;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
@@ -13436,12 +10794,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeCompileIntern
 		NullCheck(L_23);
 		ArrayElementTypeCheck (L_23, L_24);
 		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_24);
-		NullCheck(L_0);
+		NullCheck((MethodBase_t*)L_0);
 		RuntimeObject* L_25;
-		L_25 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_0, L_1, L_23, NULL);
+		L_25 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826((MethodBase_t*)L_0, L_1, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:108>
 		return;
 	}
 }
+// Method Definition Index: 90824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeSetNativeGetExternalFunctionPointer_m64FF7B2972C37CA81F9C42F2B20A4BEB42D519C4 (RuntimeObject* ___0_instance, MethodInfo_t* ___1_methodHandlePtr, intptr_t ___2_externalFunctionCallback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13451,6 +10811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeSetNativeGetE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:116>
 		MethodInfo_t* L_0 = ___1_methodHandlePtr;
 		RuntimeObject* L_1 = ___0_instance;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
@@ -13461,12 +10822,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_InvokeSetNativeGetE
 		NullCheck(L_3);
 		ArrayElementTypeCheck (L_3, L_6);
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_6);
-		NullCheck(L_0);
+		NullCheck((MethodBase_t*)L_0);
 		RuntimeObject* L_7;
-		L_7 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_0, L_1, L_3, NULL);
+		L_7 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826((MethodBase_t*)L_0, L_1, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:122>
 		return;
 	}
 }
+// Method Definition Index: 90825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BurstCompilerService_InvokeExtractCompilerFlags_mA63A5D14DD3C710EA3BCA840AC16C036E7F1D8FC (Delegate_t* ___0_extractCompilerFlagsDelegate, intptr_t ___1_jobTypeHandle, bool* ___2_didGetFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13479,12 +10842,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BurstCompilerService_InvokeExtractC
 	Type_t* V_1 = NULL;
 	String_t* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:130>
 		Delegate_t* L_0 = ___0_extractCompilerFlagsDelegate;
 		V_0 = ((ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15*)CastclassSealed((RuntimeObject*)L_0, ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:132>
 		intptr_t L_1 = ___1_jobTypeHandle;
 		Type_t* L_2;
 		L_2 = SystemReflectionMarshalling_UnmarshalSystemType_mF33F046FC09763F6F9006B5902DC086AD310EC5B(L_1, NULL);
 		V_1 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:134>
 		bool* L_3 = ___2_didGetFlags;
 		ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15* L_4 = V_0;
 		Type_t* L_5 = V_1;
@@ -13492,10 +10858,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BurstCompilerService_InvokeExtractC
 		bool L_6;
 		L_6 = ExtractCompilerFlags_Invoke_mE790ED3E3B463A4EF1F31A3F30E7B1523269EABF_inline(L_4, L_5, (&V_2), NULL);
 		*(((int8_t*)L_3)) = ((int8_t)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerService.bindings.cs:135>
 		String_t* L_7 = V_2;
 		return L_7;
 	}
 }
+// Method Definition Index: 90826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Unity_Burst_LowLevel_BurstCompilerService_ClearCacheBetweenCodeLoads_RegisterLifecycleMethod_mE4BF757540209DBE791A47B5BC64F613673EE725 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13517,6 +10885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Unity_Burst_LowLeve
 	Assembly_t* G_B1_2 = NULL;
 	Type_t* G_B1_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.LifecycleAttributes.LifecycleAttributesCodeGenerator/Unity.Burst.LowLevel.BurstCompilerService.lifecycle.generated.cs:8>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ClearCacheBetweenCodeLoadsAttribute_t219BC0720849DBA38E2EE521E635E4B4190C7D56_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_1;
@@ -13526,7 +10895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Unity_Burst_LowLeve
 		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
 		NullCheck(L_3);
 		Assembly_t* L_4;
-		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(27, L_3);
+		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(28, L_3);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = ((U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3EO_t5526C8E2D4142008AC3F1997DD3A2E2623274A8B_il2cpp_TypeInfo_var))->___U3C0U3E__ClearCacheBetweenCodeLoads;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = L_5;
 		if (L_6)
@@ -13557,11 +10926,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCompilerService_Unity_Burst_LowLeve
 IL_0039:
 	{
 		LifecycleMethodRegistration_Register_mBB010D57CE5CE9C837B35F645C980574B54BA72D(G_B2_3, G_B2_2, G_B2_1, G_B2_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/artifacts/iOS/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.LifecycleAttributes.LifecycleAttributesCodeGenerator/Unity.Burst.LowLevel.BurstCompilerService.lifecycle.generated.cs:13>
 		return;
 	}
 }
+// Method Definition Index: 90827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BurstCompilerService_CompileAsyncDelegateMethod_Injected_m2903A77B2581D6063738EA9D298562EF1129E639 (RuntimeObject* ___0_delegateMethod, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_compilerOptions, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef int32_t (*BurstCompilerService_CompileAsyncDelegateMethod_Injected_m2903A77B2581D6063738EA9D298562EF1129E639_ftn) (RuntimeObject*, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*);
 	static BurstCompilerService_CompileAsyncDelegateMethod_Injected_m2903A77B2581D6063738EA9D298562EF1129E639_ftn _il2cpp_icall_func;
 	if (!_il2cpp_icall_func)
@@ -13621,8 +10993,10 @@ bool ExtractCompilerFlags_Invoke_mE790ED3E3B463A4EF1F31A3F30E7B1523269EABF_OpenG
 	NullCheck(___0_jobType);
 	return GenericInterfaceFuncInvoker1< bool, String_t** >::Invoke(method, ___0_jobType, ___1_flags);
 }
+// Method Definition Index: 90828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExtractCompilerFlags__ctor_m9A3B046A39A1E2A71D73003742C4741CA328B252 (ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -13678,8 +11052,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExtractCompilerFlags__ctor_m9A3B046A39A1
 	}
 	__this->___extra_arg = (intptr_t)ExtractCompilerFlags_Invoke_mE790ED3E3B463A4EF1F31A3F30E7B1523269EABF_Multicast;
 }
+// Method Definition Index: 90829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ExtractCompilerFlags_Invoke_mE790ED3E3B463A4EF1F31A3F30E7B1523269EABF (ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15* __this, Type_t* ___0_jobType, String_t** ___1_flags, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Type_t*, String_t**, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_jobType, ___1_flags, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
@@ -13707,13 +11083,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ExtractCompilerFlags_Invoke_mE790ED3E3B4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 90830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstUnsafeUtility_MemCpy_m2AC37FF2F833B5D0941CF54DA8FBFFB2FCEC5D04 (void* ___0_destination, void* ___1_source, int64_t ___2_size, const RuntimeMethod* method) 
 {
 	uint8_t* V_0 = NULL;
 	int64_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:13>
 		void* L_0 = ___0_destination;
 		V_0 = (uint8_t*)L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:14>
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_1 = L_1;
 		goto IL_0016;
@@ -13721,6 +11100,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstUnsafeUtility_MemCpy_m2AC37FF2F833B
 
 IL_0007:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:16>
 		uint8_t* L_2 = V_0;
 		int64_t L_3 = V_1;
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(L_3,NULL));
@@ -13729,6 +11109,7 @@ IL_0007:
 		intptr_t L_7 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(L_6,NULL));
 		int32_t L_8 = ((int32_t)*(((uint8_t*)((void*)il2cpp_codegen_add((intptr_t)L_5, L_7)))));
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_2, L_4)))) = ((int8_t)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:14>
 		int64_t L_9 = V_1;
 		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_1 = ((int64_t)il2cpp_codegen_add(L_9, L_10));
@@ -13736,6 +11117,7 @@ IL_0007:
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:14>
 		int64_t L_11 = V_1;
 		int64_t L_12 = ___2_size;
 		if ((((int64_t)L_11) < ((int64_t)L_12)))
@@ -13744,6 +11126,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/Unsafe/BurstUnsafeUtility.cs:18>
 		return;
 	}
 }
@@ -13782,97 +11165,103 @@ IL_0016:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 90697
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_FloatMode_mD3DFDBBBE47A2E177F2D0764CD8F4F594B224047_inline (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:121>
 		int32_t L_0 = ___0_value;
 		__this->___U3CFloatModeU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 90698
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_FloatPrecision_m51910AF7BA7B527BF0B12F5634B5C187B384EC25_inline (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:130>
 		int32_t L_0 = ___0_value;
 		__this->___U3CFloatPrecisionU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 90721
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_EnableBurstCompilation_m84315C6A223375A16B0322C4F1290F8A730C3868_inline (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:389>
 		bool L_0 = __this->____enableBurstCompilation;
 		return L_0;
 	}
 }
+// Method Definition Index: 90720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BurstCompilerOptions_get_IsGlobal_m04F0F92F718D2835251288A790AE8E1F497652AA_inline (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:374>
 		bool L_0 = __this->___U3CIsGlobalU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 90702
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BurstCompileAttribute_set_Options_m0210E524B7FE44CDD4A4030AFE0BB4586B9E39A9_inline (BurstCompileAttribute_tC5073AAD2F6466A5EEBC9DA4A66628F2480B8735* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompileAttribute.cs:201>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___0_value;
 		__this->___U3COptionsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3COptionsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 90724
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* BurstCompilerOptions_get_OptionsChanged_m8BB1CE7D1D6C0C6065DDDC65BF6EC28E31828BE0_inline (BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstCompilerOptions.cs:577>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___U3COptionsChangedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 874
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 698
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____stringLength;
 		return L_0;
 	}
 }
+// Method Definition Index: 90785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t* NumberBuffer_GetDigitsPointer_mEDF101B1FB7FD3D152E0A82195BD44DDB7A5E4AC_inline (NumberBuffer_t7BDF928D6FCD007863C8FEF0DEA8A1FFA23D9441* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.cs:952>
 		uint8_t* L_0 = __this->____buffer;
 		return L_0;
 	}
 }
+// Method Definition Index: 90790
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t tBigInt_GetLength_m9CF9FA5B315E8FAD667F8CD49C46F5247E91AEEE_inline (tBigInt_t716EDB9C078807DEFB1F75E2540F6B7080ECC666* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/BurstString.Float.cs:120>
 		int32_t L_0 = __this->___m_length;
 		return L_0;
 	}
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool f16_Equals_m57F80FB9FC916922D2D1345F5C1D71838AF8A363_inline (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 ___0_rhs, const RuntimeMethod* method) 
-{
-	{
-		uint16_t L_0 = __this->___value;
-		f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782 L_1 = ___0_rhs;
-		uint16_t L_2 = L_1.___value;
-		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t f16_GetHashCode_mC6EBC1EE55501C0D1C1B55AAE958EF62F0DC8C20_inline (f16_tBF2C115B3511EC8DC2FF578FA9643608236D1782* __this, const RuntimeMethod* method) 
-{
-	{
-		uint16_t L_0 = __this->___value;
-		return (int32_t)L_0;
-	}
-}
+// Method Definition Index: 92518
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalEmptyOrNullString_mA7E06E9C8BEF97EC745F7DE392C854F5F5B49999_inline (String_t* ___0_s, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_managedSpanWrapper, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:13>
 		String_t* L_0 = ___0_s;
 		if (L_0)
 		{
@@ -13880,13 +11269,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:15>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_1 = ___1_managedSpanWrapper;
 		il2cpp_codegen_initobj(L_1, sizeof(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:16>
 		return (bool)1;
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:18>
 		String_t* L_2 = ___0_s;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -13897,6 +11289,7 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:21>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_4 = ___1_managedSpanWrapper;
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uintptr_t L_6;
@@ -13907,16 +11300,20 @@ IL_000c:
 		memset((&L_8), 0, sizeof(L_8));
 		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF((&L_8), L_7, 0, NULL);
 		*(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*)L_4 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:22>
 		return (bool)1;
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:24>
 		return (bool)0;
 	}
 }
+// Method Definition Index: 2143
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 MemoryExtensions_AsSpan_m0EB07912D71097A8B05F586158966837F5C3DB38_inline (String_t* ___0_text, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13948,20 +11345,26 @@ IL_000d:
 		return L_6;
 	}
 }
+// Method Definition Index: 90829
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ExtractCompilerFlags_Invoke_mE790ED3E3B463A4EF1F31A3F30E7B1523269EABF_inline (ExtractCompilerFlags_t333DBAE08CBB33A87F3CDEB4F5876B8A0277CE15* __this, Type_t* ___0_jobType, String_t** ___1_flags, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Type_t*, String_t**, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_jobType, ___1_flags, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 2375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ReadOnlySpan_1_get_Length_m4430960CA0D0458B1A1106DD246CA9AB746B5DB2_fshared_inline (ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____length;
 		return L_0;
 	}
 }
+// Method Definition Index: 2365
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mFA6EE52BCF39100AE30C79E73F0F972182D0CA2A_fshared_inline (ReadOnlySpan_1_tC416A5627E04F69CA2947A2A13F0A1DF096CABAC* __this, Il2CppFullySharedGenericAny* ___0_ptr, int32_t ___1_length, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Il2CppFullySharedGenericAny* L_0 = ___0_ptr;
 		ByReference_1_t607C1F3BC28B0E21B969461CDB0720FB01A82141 L_1;

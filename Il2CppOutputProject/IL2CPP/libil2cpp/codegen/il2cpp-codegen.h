@@ -11,6 +11,9 @@
 #if !MONO_NET_BCL
 #include "icalls/mscorlib/System.Threading/Interlocked.h"
 #endif
+#if IL2CPP_CODE_COVERAGE
+#include "os/Atomic.h"
+#endif
 #include "vm-utils/VmThreadUtils.h"
 #include "vm-utils/Debugger.h"
 #include "vm-utils/Finally.h"
@@ -56,6 +59,12 @@ typedef Il2CppStringBuilder RuntimeStringBuilder;
 
 template<typename T>
 using no_infer = typename std::common_type<T>::type;
+
+// The smaller of a native alignment and a #pragma pack size, for an alignas in a generated type definition.
+constexpr size_t il2cpp_codegen_min_alignment(size_t alignment, size_t packingSize)
+{
+    return alignment < packingSize ? alignment : packingSize;
+}
 
 #if IL2CPP_ENABLE_WRITE_BARRIERS
 void Il2CppCodeGenWriteBarrier(void** targetAddress, void* object);
@@ -756,6 +765,7 @@ inline RuntimeClass* il2cpp_codegen_object_class(RuntimeObject* obj)
 // OpCode.IsInst
 
 RuntimeObject* IsInst(RuntimeObject *obj, RuntimeClass* targetType);
+RuntimeObject* CastClassIsInst(RuntimeObject *obj, RuntimeClass* targetType);
 
 inline RuntimeObject* IsInstSealed(RuntimeObject *obj, RuntimeClass* targetType)
 {
@@ -792,7 +802,7 @@ inline RuntimeObject* Castclass(RuntimeObject *obj, RuntimeClass* targetType)
     if (!obj)
         return NULL;
 
-    RuntimeObject* result = IsInst(obj, targetType);
+    RuntimeObject* result = CastClassIsInst(obj, targetType);
     if (result)
         return result;
 
@@ -1028,8 +1038,9 @@ inline RuntimeClass* InitializedTypeInfo(RuntimeClass* klass)
 
 inline const Il2CppRGCTXData* il2cpp_codegen_method_rgctx(const MethodInfo* method)
 {
-    IL2CPP_ASSERT(method->rgctx_data != NULL);
-    return method->rgctx_data;
+    const Il2CppRGCTXData* rgctx_data = il2cpp::os::Atomic::LoadPointerRelaxed(&method->rgctx_data);
+    IL2CPP_ASSERT(rgctx_data != NULL);
+    return rgctx_data;
 }
 
 inline const Il2CppRGCTXData* il2cpp_codegen_initialized_method_rgctx(const MethodInfo* method)
@@ -1039,8 +1050,9 @@ inline const Il2CppRGCTXData* il2cpp_codegen_initialized_method_rgctx(const Meth
 
 inline const Il2CppRGCTXData* il2cpp_codegen_class_rgctx(const MethodInfo* method)
 {
-    IL2CPP_ASSERT(method->klass->rgctx_data != NULL);
-    return method->klass->rgctx_data;
+    const Il2CppRGCTXData* rgctx_data = il2cpp::os::Atomic::LoadPointerRelaxed(&method->klass->rgctx_data);
+    IL2CPP_ASSERT(rgctx_data != NULL);
+    return rgctx_data;
 }
 
 inline const Il2CppRGCTXData* il2cpp_codegen_initialized_class_rgctx(const MethodInfo* method)
@@ -1296,7 +1308,7 @@ inline size_t il2cpp_rgctx_offset(const Il2CppRGCTXData* rgctxVar, int32_t index
 inline bool il2cpp_rgctx_is_initialized(const RuntimeMethod* method)
 {
     IL2CPP_ASSERT(method->is_inflated);
-    return method->rgctx_data != NULL;
+    return il2cpp::os::Atomic::LoadPointerRelaxed(&method->rgctx_data) != NULL;
 }
 
 inline void il2cpp_rgctx_method_init(const RuntimeMethod* method)
@@ -1937,6 +1949,18 @@ inline void il2cpp_codegen_check_sequence_point_exit(Il2CppSequencePointExecutio
     il2cpp::utils::Debugger::CheckSequencePointExit(executionContext, seqPoint);
 #endif
 }
+
+#if IL2CPP_CODE_COVERAGE
+void il2cpp_codegen_code_coverage_ensure_sequence_point_hits_allocated(const MethodInfo* method, int32_t count);
+
+inline void il2cpp_codegen_code_coverage_sequence_point_hit(const MethodInfo* method, int32_t localIndex)
+{
+    IL2CPP_ASSERT(method != nullptr);
+    IL2CPP_ASSERT(method->sequencePointHits != nullptr);
+    il2cpp::os::Atomic::Increment64Relaxed(&method->sequencePointHits[localIndex]);
+}
+
+#endif
 
 inline void il2cpp_codegen_check_pause_point()
 {

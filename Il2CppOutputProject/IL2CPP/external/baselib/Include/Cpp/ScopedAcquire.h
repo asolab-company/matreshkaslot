@@ -54,6 +54,27 @@ namespace baselib
             return ScopedRelease<T>(&synchronizationObject);
         }
 
+        // Call Acquire only if condition is true, and return an object that calls Release
+        // on its destruction only if it acquired.
+        //
+        // For call sites where the need for mutual exclusion is data dependent, and the
+        // alternative would be a bare Acquire/Release pair that cannot use scope guards.
+        //
+        // Example usage:
+        //  {
+        //      auto scope = AcquireScopedIf(lock, sharedStateIsInUse);
+        //      enteredCriticalSection++;
+        //  }
+        template<class T>
+        COMPILER_WARN_UNUSED_RESULT
+        FORCE_INLINE ScopedRelease<T> AcquireScopedIf(T& synchronizationObject, const bool condition, const uint32_t maxSpinCount = 0)
+        {
+            if (!condition)
+                return ScopedRelease<T>(nullptr);
+            synchronizationObject.Acquire(maxSpinCount);
+            return ScopedRelease<T>(&synchronizationObject);
+        }
+
         // Call TryAcquire and return an object that calls Release on its destruction.
         // The returned object will be flagged unsuccessful and not call Release if TryAcquire failed.
         //

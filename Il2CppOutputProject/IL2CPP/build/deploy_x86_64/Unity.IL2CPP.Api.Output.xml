@@ -201,6 +201,7 @@
               EnableDebugger
               EnableDeepProfiler
               EnableAnalytics
+              EnableCodeCoverage
             
             </summary>
         </member>
@@ -239,6 +240,11 @@
         <member name="P:Unity.IL2CPP.Api.Output.Analytics.Il2CppDataTable.option_enable_debugger">
             <summary>
             Whether or not support for the managed debugger was enabled
+            </summary>
+        </member>
+        <member name="P:Unity.IL2CPP.Api.Output.Analytics.Il2CppDataTable.option_enable_code_coverage">
+            <summary>
+            Whether or not code coverage support was enabled
             </summary>
         </member>
         <member name="P:Unity.IL2CPP.Api.Output.Analytics.Il2CppDataTable.option_generate_usym_file">

@@ -260,10 +260,12 @@ namespace baselib
             // This is a lock-less operation, internally invoking atomic operations.
             // If there are other threads currently accessing the allocator the results of `block_stat` memory, size and capacity functions are approximations.
             // This method is intended for memory profiling, debugging and statistics.
+            // If `include_empty_blocks` is true, reserved-but-unused blocks (committed/resident, no live allocations) are also reported with
+            // `size()` == 0 and `capacity()` > 0. By default they are omitted (only blocks with live allocations are reported).
             //
-            // \returns Number of active blocks, i.e. the valid size of `block_stat`.
+            // \returns Number of reported blocks, i.e. the valid size of `block_stat`.
             template<class Allocator>
-            static uint32_t block_stats(const Allocator& allocator, block_stat block_stat[]) { return Impl::block_stats(allocator, block_stat); }
+            static uint32_t block_stats(const Allocator& allocator, block_stat block_stat[], bool include_empty_blocks = false) { return Impl::block_stats(allocator, block_stat, include_empty_blocks); }
 
             // Set the generation id for currently active and subsequent blocks used by `allocator`.
             // Default (initial) value is zero. Valid range is 0-255.

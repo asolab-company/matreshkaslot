@@ -6,6 +6,9 @@
 
 #include <CoreFoundation/CoreFoundation.h>
 
+#include "UnityInternalInterface.h"
+#include "UnityInternalGraphicsInterface.h"
+
 #include "UnityForwardDecls.h"
 #include "UnityRendering.h"
 
@@ -100,28 +103,7 @@ private:
 
 UnityOrientationOptions UnityGetOrientationOptions();
 
-int     UnityReportResizeView(unsigned w, unsigned h, unsigned /*ScreenOrientation*/ contentOrientation);   // returns ScreenOrientation
-
-// player settings
-
-int     UnityDisableDepthAndStencilBuffers(void);
 int     UnityUseAnimatedAutorotation(void) __attribute__((deprecated("Not supported by iOS since version 16")));
-int     UnityGetDesiredMSAASampleCount(int defaultSampleCount);
-int     UnityGetSRGBRequested(void);
-int     UnityGetWideColorRequested(void);
-void    UnitySetEDRValues(float maxEDRValue, float currentEDRValue);
-void    UnitySetHDRMode(int hdrMode);
-int     UnityGetHDRModeRequested(void);
-int     UnityGetAccelerometerFrequency(void);
-int     UnityGetUseCustomAppBackgroundBehavior(void);
-int     UnityMetalFramebufferOnly(void);
-int     UnityMetalMemorylessDepth(void);
-int     UnityPreserveFramebufferAlpha(void);
-
-// native events
-
-void    UnityInvalidateDisplayDataCache(void* screen);
-void    UnityUpdateDisplayListCache(void** screens, int screenCount);
 
 // profiler
 
@@ -129,14 +111,6 @@ void*   UnityCreateProfilerCounter(const char*);
 void    UnityDestroyProfilerCounter(void*);
 void    UnityStartProfilerCounter(void*);
 void    UnityEndProfilerCounter(void*);
-
-
-// AVCapture
-
-void    UnityReportAVCapturePermission(void* userData);
-void    UnityDidCaptureVideoFrame(intptr_t tex, void* udata);
-
-// logging override
 
 #ifdef __cplusplus
 } // extern "C"
@@ -179,61 +153,19 @@ extern "C" {
 #endif
 
 // UnityAppController+Rendering.mm
-void            UnityGfxInitedCallback(void);
-void            UnityFramerateChangeCallback(int targetFPS);
-void            UnitySelectRenderingAPI(void);
 int             UnitySelectedRenderingAPI(void);
-int             UnityShouldRunInBackground(void);
 
 NSBundle*           UnityGetMetalBundle(void);
-MTLDeviceRef        UnityGetMetalDevice(void);
-MTLCommandQueueRef  UnityGetMetalCommandQueue(void);
-int UnityCommandQueueMaxCommandBufferCountMTL(void);
 
 // deprecated, soon to be removed
 MTLCommandQueueRef  UnityGetMetalDrawableCommandQueue(void);
 
-int             UnityIsWideColorSupported(void);
-
-
-// Unity/AVCapture.mm
-int             UnityGetAVCapturePermission(int captureTypes);
-void            UnityRequestAVCapturePermission(int captureTypes, void* userData);
-
-// Unity/CameraCapture.mm
-void            UnityEnumVideoCaptureDevices(void* udata, void(*callback)(void* udata, const char* name, int frontFacing, int autoFocusPointSupported, int kind, const int* resolutions, int resCount));
-void*           UnityInitCameraCapture(int device, int w, int h, int fps, int isDepth, void* udata);
-void            UnityStartCameraCapture(void* capture);
-void            UnityPauseCameraCapture(void* capture);
-void            UnityStopCameraCapture(void* capture);
-void            UnityCameraCaptureExtents(void* capture, int* w, int* h);
-void            UnityCameraCaptureReadToMemory(void* capture, void* dst, int w, int h);
-int             UnityCameraCaptureVideoRotationDeg(void* capture);
-int             UnityCameraCaptureVerticallyMirrored(void* capture);
-int             UnityCameraCaptureSetAutoFocusPoint(void* capture, float x, float y);
-
-// Unity/DisplayManager.mm
-void            UnityDestroyUnityRenderSurfaces(void);
 
 // Unity/Filesystem.mm
 void            UnitySetDataBundleDirWithBundleId(const char * bundleId);
 
 // Unity/FullScreenVideoPlayer.mm
-int             UnityIsFullScreenPlaying(void);
-void            TryResumeFullScreenVideo(void);
-
-//Apple TV Remote
-int         UnityGetAppleTVRemoteAllowExitToMenu(void);
-void        UnitySetAppleTVRemoteAllowExitToMenu(int val);
-int         UnityGetAppleTVRemoteAllowRotation(void);
-void        UnitySetAppleTVRemoteAllowRotation(int val);
-int         UnityGetAppleTVRemoteReportAbsoluteDpadValues(void);
-void        UnitySetAppleTVRemoteReportAbsoluteDpadValues(int val);
-int         UnityGetAppleTVRemoteTouchesEnabled(void);
-void        UnitySetAppleTVRemoteTouchesEnabled(int val);
-
-// Runtime analytics
-void UnitySendEmbeddedLaunchEvent(int launchType); // Tracks events when application is launched from native host app (Unity as a Library)
+void            TryResumeFullScreenVideo(void); // used internally by UnityAppController
 
 #ifdef __cplusplus
 } // extern "C"

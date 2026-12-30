@@ -1241,19 +1241,25 @@ IL2CPP_EXTERN_C void STDCALL LPMRewardedAdDelegateDestroy(intptr_t);
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Config_get_IosConfig_m3E534AF0898776C30BEECFB7C9629F5C842B0E36 (Config_tA2B8A04DD090C71782221DB9E2857FBA62D502A2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:173>
 		intptr_t L_0 = __this->___U3CIosConfigU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 84577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Config__ctor_mB0EC833A210854D7673D6DA4945563FC2E9ED6C5 (Config_tA2B8A04DD090C71782221DB9E2857FBA62D502A2* __this, intptr_t ___0_iosConfig, const RuntimeMethod* method) 
 {
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:175>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:177>
 		intptr_t L_0 = ___0_iosConfig;
 		__this->___U3CIosConfigU3Ek__BackingField = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:178>
 		return;
 	}
 }
@@ -1265,16 +1271,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Config__ctor_mB0EC833A210854D7673D6DA494
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder_SetBidFloor_mA745AAEDE893BC4F8FC6D972C44C507821E11428 (Builder_t87CA9E9117BB4C7330A107439ACD9BDB10D42D4B* __this, double ___0_bidFloor, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:186>
 		intptr_t L_0 = __this->___m_Builder;
 		double L_1 = ___0_bidFloor;
 		intptr_t L_2;
 		L_2 = Builder_RewardedConfigBuilderSetBidFloor_m4C50FB3A074A8B72E5FCA698F44B21181958F19D(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:187>
 		return;
 	}
 }
+// Method Definition Index: 84579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Builder_Build_mF05563F4074C316A848078E7F787CADE88127BCD (Builder_t87CA9E9117BB4C7330A107439ACD9BDB10D42D4B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1284,45 +1294,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Builder_Build_mF05563F4074C316
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:191>
 		intptr_t L_0 = __this->___m_Builder;
 		intptr_t L_1;
 		L_1 = Builder_RewardedConfigBuilderBuild_m59D48FF2DC160C2B9281F2FCD5DA41D484169E07(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:192>
 		Config_tA2B8A04DD090C71782221DB9E2857FBA62D502A2* L_2 = (Config_tA2B8A04DD090C71782221DB9E2857FBA62D502A2*)il2cpp_codegen_object_new(Config_tA2B8A04DD090C71782221DB9E2857FBA62D502A2_il2cpp_TypeInfo_var);
 		Config__ctor_mB0EC833A210854D7673D6DA4945563FC2E9ED6C5(L_2, L_1, NULL);
-		return L_2;
+		return (RuntimeObject*)L_2;
 	}
 }
+// Method Definition Index: 84580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Builder_RewardedAdCreateConfigBuilder_mE00711C0E2B19C8C90319ACF0C71B770862B6D08 (const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef intptr_t (STDCALL *PInvokeFunc) ();
 
 	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(LPMRewardedAdCreateConfigBuilder)();
 
 	return returnValue;
 }
+// Method Definition Index: 84581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Builder_RewardedConfigBuilderSetBidFloor_m4C50FB3A074A8B72E5FCA698F44B21181958F19D (intptr_t ___0_builder, double ___1_bidFloor, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef intptr_t (STDCALL *PInvokeFunc) (intptr_t, double);
 
 	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(LPMRewardedAdConfigBuilderSetBidFloor)(___0_builder, ___1_bidFloor);
 
 	return returnValue;
 }
+// Method Definition Index: 84582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Builder_RewardedConfigBuilderBuild_m59D48FF2DC160C2B9281F2FCD5DA41D484169E07 (intptr_t ___0_builder, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef intptr_t (STDCALL *PInvokeFunc) (intptr_t);
 
 	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(LPMRewardedAdConfigBuilderBuild)(___0_builder);
 
 	return returnValue;
 }
+// Method Definition Index: 84583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder__ctor_mE3EF69D5AEA673535312507688DE9C112D7BBBD8 (Builder_t87CA9E9117BB4C7330A107439ACD9BDB10D42D4B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:182>
 		intptr_t L_0;
 		L_0 = Builder_RewardedAdCreateConfigBuilder_mE00711C0E2B19C8C90319ACF0C71B770862B6D08(NULL);
 		__this->___m_Builder = L_0;
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
@@ -1334,13 +1354,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Builder__ctor_mE3EF69D5AEA67353531250768
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0__ctor_m11EA4D2F059BAF68943756DCA63A1F2DBAB01484 (U3CU3Ec__DisplayClass41_0_tDCCFAD245575D6B68A8E6377F8C913A02C9211CE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0_U3CInvokeLoadedEventU3Eb__0_m97EDF0A0FAF2D7438E56ED025D58A49475822740 (U3CU3Ec__DisplayClass41_0_tDCCFAD245575D6B68A8E6377F8C913A02C9211CE* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1352,6 +1375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0_U3CInvokeLoade
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B2_0 = NULL;
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:82>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* L_1 = L_0->___OnAdLoaded;
@@ -1385,13 +1409,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass42_0__ctor_m38E516DC9EBEA8E84DF67FF999FE0CB4F28014E4 (U3CU3Ec__DisplayClass42_0_tAEE7AEF84FF2C673D74B1AF57AC72DD676F2BEF0* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass42_0_U3CInvokeFailedLoadEventU3Eb__0_mAB74359045D9CB849EA7149C2965B91E381887D3 (U3CU3Ec__DisplayClass42_0_tAEE7AEF84FF2C673D74B1AF57AC72DD676F2BEF0* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1403,6 +1430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass42_0_U3CInvokeFaile
 	Action_1_t669C289E06E007B934A102211BCA71D7C07FF833* G_B2_0 = NULL;
 	Action_1_t669C289E06E007B934A102211BCA71D7C07FF833* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:87>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t669C289E06E007B934A102211BCA71D7C07FF833* L_1 = L_0->___OnAdLoadFailed;
@@ -1436,13 +1464,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass43_0__ctor_mA40710D1D520801EE47EE19C50DA96C12F6AE415 (U3CU3Ec__DisplayClass43_0_tB10E10330C4A9154EC076E3F5C5945AF422B8D35* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass43_0_U3CInvokeDisplayedEventU3Eb__0_mA52738AB8FC4F311A707B1D9ED9342CDB702CC37 (U3CU3Ec__DisplayClass43_0_tB10E10330C4A9154EC076E3F5C5945AF422B8D35* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1454,6 +1485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass43_0_U3CInvokeDispl
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B2_0 = NULL;
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:92>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* L_1 = L_0->___OnAdDisplayed;
@@ -1487,13 +1519,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass44_0__ctor_mD8E788E7DEB7E9282909F28B0A7EFD38164976FA (U3CU3Ec__DisplayClass44_0_t96AC63EE080D3A5E948C219E36B83E9270FC64AB* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass44_0_U3CInvokeFailedDisplayEventU3Eb__0_mCFFBBCE0F82A00DEC04768DBA22F3ED62C690480 (U3CU3Ec__DisplayClass44_0_t96AC63EE080D3A5E948C219E36B83E9270FC64AB* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1506,6 +1541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass44_0_U3CInvokeFaile
 	Action_2_t83495858169B338F263F91E428DBFFFDC7C9D5F0* G_B2_0 = NULL;
 	Action_2_t83495858169B338F263F91E428DBFFFDC7C9D5F0* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:97>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_2_t83495858169B338F263F91E428DBFFFDC7C9D5F0* L_1 = L_0->___OnAdDisplayFailed;
@@ -1542,13 +1578,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0__ctor_m815F5B385AE17B5131F86D9474C134DEFE132853 (U3CU3Ec__DisplayClass45_0_t2100DACF80C8B447FA02824A589736630703E9B3* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0_U3CInvokeRewardedEventU3Eb__0_m5F53B002899267E946954380484934E869AE4222 (U3CU3Ec__DisplayClass45_0_t2100DACF80C8B447FA02824A589736630703E9B3* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1561,6 +1600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0_U3CInvokeRewar
 	Action_2_t37D2AE9E595B9F6463D72DC7C4497CA7E7BF6EBB* G_B2_0 = NULL;
 	Action_2_t37D2AE9E595B9F6463D72DC7C4497CA7E7BF6EBB* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:102>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_2_t37D2AE9E595B9F6463D72DC7C4497CA7E7BF6EBB* L_1 = L_0->___OnAdRewarded;
@@ -1598,13 +1638,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0__ctor_m2C6AC3A5986E8DF846026D3373376D7EEA1DFFBC (U3CU3Ec__DisplayClass46_0_tFAF5EB9D99055EE1813DCEB43E63286C6E35E64F* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CInvokeClickedEventU3Eb__0_mF8FA4057CF29637B8003580B4ECE7CF77BFF2CA3 (U3CU3Ec__DisplayClass46_0_tFAF5EB9D99055EE1813DCEB43E63286C6E35E64F* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1616,6 +1659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CInvokeClick
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B2_0 = NULL;
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:107>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* L_1 = L_0->___OnAdClicked;
@@ -1649,13 +1693,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass47_0__ctor_m6FCAE215C9E0D3681F7720347980DE396D6CAD4D (U3CU3Ec__DisplayClass47_0_tE41C2282ACDE0FD6A637012458BA986471B3427E* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass47_0_U3CInvokeClosedEventU3Eb__0_m80783F6B9CC1E8D883C48DC24579253975AEB156 (U3CU3Ec__DisplayClass47_0_tE41C2282ACDE0FD6A637012458BA986471B3427E* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1667,6 +1714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass47_0_U3CInvokeClose
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B2_0 = NULL;
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:112>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* L_1 = L_0->___OnAdClosed;
@@ -1700,13 +1748,16 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass48_0__ctor_mB904D44540672CBBAA44F59B42E3DD0C58681787 (U3CU3Ec__DisplayClass48_0_t945267E7EEE3491EA821DABAAD55D66E52DB6AF7* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 84599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass48_0_U3CInvokeOnAdInfoChangedEventU3Eb__0_m1394EB0637A68D661FFD88EF952077B72CE6D291 (U3CU3Ec__DisplayClass48_0_t945267E7EEE3491EA821DABAAD55D66E52DB6AF7* __this, RuntimeObject* ___0__, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1718,6 +1769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass48_0_U3CInvokeOnAdI
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B2_0 = NULL;
 	Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAd.cs:117>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		Action_1_t976D3BDA475CC63812B53036FDA3A497E14B1926* L_1 = L_0->___OnAdInfoChanged;
@@ -1837,6 +1889,7 @@ extern "C" void DEFAULT_CALL ReversePInvokeWrapper_IosRewardedAdListener_AdInfoC
 	IosRewardedAdListener_AdInfoChanged_m94553AF821B4E508520D7DB10600782365401F33(___0_ptr, ____1_adInfoJson_unmarshaled, NULL);
 
 }
+// Method Definition Index: 84600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener__ctor_mFB7D89253BB8CDB8DEB9746F337F2FAE5B6F25EE (IosRewardedAdListener_t89F7B858EDDF3AD244338AD5125D8E5B2A080F5B* __this, IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* ___0_rewardedAd, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1863,44 +1916,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener__ctor_mFB7D89253BB
 	}
 	CHECKED_LOCAL(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:10>
 		DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* L_0 = (DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18*)il2cpp_codegen_object_new(DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18_il2cpp_TypeInfo_var);
 		DidLoadAdWithAdInfo__ctor_m5BB65A69540C9C3ED8A20B819A22392A0692F6B8(L_0, NULL, (intptr_t)((void*)IosRewardedAdListener_Loaded_m0028441B117D76D8AFD7BBC907D9ADC6B8B307F6_RuntimeMethod_var), NULL);
 		__this->___k_LoadSuccessCallback = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_LoadSuccessCallback), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:11>
 		DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* L_1 = (DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5*)il2cpp_codegen_object_new(DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5_il2cpp_TypeInfo_var);
 		DidFailToLoadAdWithAdUnitId__ctor_mD2E1FC3E631DBEEBB74B3BB7071B7C65557BEAC2(L_1, NULL, (intptr_t)((void*)IosRewardedAdListener_LoadFailed_m70472C2F1BC1CBB2DF82BCD5EE7B5E2F9CE246E2_RuntimeMethod_var), NULL);
 		__this->___k_FailedToLoadCallback = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_FailedToLoadCallback), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:12>
 		DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* L_2 = (DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25*)il2cpp_codegen_object_new(DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25_il2cpp_TypeInfo_var);
 		DidDisplayWithAdInfo__ctor_m8AC4F246DEC488C9B99865C7BB10CE71429859D9(L_2, NULL, (intptr_t)((void*)IosRewardedAdListener_Displayed_m98DCBBEBCED7A47704A9E2FD1193C60057FAC5FC_RuntimeMethod_var), NULL);
 		__this->___k_DisplayedCallback = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_DisplayedCallback), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:13>
 		DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* L_3 = (DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5*)il2cpp_codegen_object_new(DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5_il2cpp_TypeInfo_var);
 		DidFailToDisplayWithAdInfo__ctor_mC75DD31A931051C3E4EF8E4A06B62A0D88F04EAD(L_3, NULL, (intptr_t)((void*)IosRewardedAdListener_DisplayFailed_mE4E22E2146284486F2382EE8433FC31949D7B1A6_RuntimeMethod_var), NULL);
 		__this->___k_DisplayFailedCallback = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_DisplayFailedCallback), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:14>
 		DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* L_4 = (DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8*)il2cpp_codegen_object_new(DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8_il2cpp_TypeInfo_var);
 		DidAdRewardedWithAdInfo__ctor_m6D37D7AB7A96393EA36C53071A4904E6F3B1B278(L_4, NULL, (intptr_t)((void*)IosRewardedAdListener_Rewarded_m9581395A71F23DEEAE99E0B1EB559D3E119394E7_RuntimeMethod_var), NULL);
 		__this->___k_RewardedCallback = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_RewardedCallback), (void*)L_4);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:15>
 		DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* L_5 = (DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40*)il2cpp_codegen_object_new(DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40_il2cpp_TypeInfo_var);
 		DidClickWithAdInfo__ctor_mA2DF37C697384E5A0C0133ACA96F9CB7C781E000(L_5, NULL, (intptr_t)((void*)IosRewardedAdListener_Clicked_m038357D2DDC4AA7856570A97ADDFEA4A9520980E_RuntimeMethod_var), NULL);
 		__this->___k_ClickedCallback = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_ClickedCallback), (void*)L_5);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:16>
 		DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* L_6 = (DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920*)il2cpp_codegen_object_new(DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920_il2cpp_TypeInfo_var);
 		DidCloseWithAdInfo__ctor_m523F7E39B80D65E97213EF2CDAB32C4653C3D437(L_6, NULL, (intptr_t)((void*)IosRewardedAdListener_Closed_m2E3491D534828318354067FAED6C51FEB161F7F1_RuntimeMethod_var), NULL);
 		__this->___k_ClosedCallback = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_ClosedCallback), (void*)L_6);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:17>
 		DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* L_7 = (DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225*)il2cpp_codegen_object_new(DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225_il2cpp_TypeInfo_var);
 		DidChangeAdInfo__ctor_m45F9BEB953ABBD851A9138621DA246943C7886A8(L_7, NULL, (intptr_t)((void*)IosRewardedAdListener_AdInfoChanged_m94553AF821B4E508520D7DB10600782365401F33_RuntimeMethod_var), NULL);
 		__this->___k_AdInfoChangedCallback = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_AdInfoChangedCallback), (void*)L_7);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:20>
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		IosNativeObject__ctor_m32C168966B4E9C03CF5A67D59CA176A871977A81(__this, (bool)1, NULL);
+		IosNativeObject__ctor_m32C168966B4E9C03CF5A67D59CA176A871977A81((IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D*)__this, (bool)1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:22>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_8 = ___0_rewardedAd;
-		NullCheck(L_8);
+		NullCheck((IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D*)L_8);
 		intptr_t L_9;
-		L_9 = IosNativeObject_get_NativePtr_m23E72BCC7563A340C6F6F7F83B933D50202476CD_inline(L_8, NULL);
+		L_9 = IosNativeObject_get_NativePtr_m23E72BCC7563A340C6F6F7F83B933D50202476CD_inline((IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D*)L_8, NULL);
 		DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* L_10 = __this->___k_LoadSuccessCallback;
 		DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* L_11 = __this->___k_FailedToLoadCallback;
 		DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* L_12 = __this->___k_DisplayedCallback;
@@ -1911,15 +1974,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener__ctor_mFB7D89253BB
 		DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* L_17 = __this->___k_AdInfoChangedCallback;
 		intptr_t L_18;
 		L_18 = IosRewardedAdListener_LPMRewardedAdDelegateCreate_mA342257D8248531D24AF59316C2530F1B918132A(L_9, L_10, L_11, L_12, L_13, L_14, L_15, L_16, L_17, NULL);
-		IosNativeObject_set_NativePtr_mC6977DFC0352680BF675588DCA7C5B6B5E8F394B(__this, L_18, NULL);
+		NullCheck((IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D*)__this);
+		IosNativeObject_set_NativePtr_mC6977DFC0352680BF675588DCA7C5B6B5E8F394B((IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D*)__this, L_18, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:23>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_19 = ___0_rewardedAd;
 		__this->____mRewardedAd = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____mRewardedAd), (void*)L_19);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:24>
 		return;
 	}
 }
+// Method Definition Index: 84601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t IosRewardedAdListener_LPMRewardedAdDelegateCreate_mA342257D8248531D24AF59316C2530F1B918132A (intptr_t ___0_rewardedAd, DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* ___1_loadSuccess, DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* ___2_loadFailed, DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* ___3_displayed, DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* ___4_displayFailed, DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* ___5_rewarded, DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* ___6_clicked, DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* ___7_closed, DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* ___8_adInfoChanged, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef intptr_t (STDCALL *PInvokeFunc) (intptr_t, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
 
 	Il2CppMethodPointer ____1_loadSuccess_marshaled = NULL;
@@ -1950,13 +2018,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t IosRewardedAdListener_LPMRewardedAdD
 
 	return returnValue;
 }
+// Method Definition Index: 84602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_LPMRewardedAdDelegateDestroy_m02BB349BA41443405798E4931B1E69DEDE5C16B1 (intptr_t ___0_delegatePtr, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (STDCALL *PInvokeFunc) (intptr_t);
 
 	reinterpret_cast<PInvokeFunc>(LPMRewardedAdDelegateDestroy)(___0_delegatePtr);
 
 }
+// Method Definition Index: 84603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Loaded_m0028441B117D76D8AFD7BBC907D9ADC6B8B307F6 (intptr_t ___0_ptr, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1970,10 +2041,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Loaded_m0028441B11
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:51>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:52>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -1991,9 +2064,11 @@ IL_000b:
 		String_t* L_3 = ___1_adInfoJson;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeLoadedEvent_m47E84852C3199BB196EABDDCF6B7C08C179527CA(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:53>
 		return;
 	}
 }
+// Method Definition Index: 84604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_LoadFailed_m70472C2F1BC1CBB2DF82BCD5EE7B5E2F9CE246E2 (intptr_t ___0_ptr, String_t* ___1_errorPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2007,10 +2082,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_LoadFailed_m70472C
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:58>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:59>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2028,9 +2105,11 @@ IL_000b:
 		String_t* L_3 = ___1_errorPtr;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeFailedLoadEvent_m623E33D328BE9A16D3789C6CF764F91EE248A650(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:60>
 		return;
 	}
 }
+// Method Definition Index: 84605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Displayed_m98DCBBEBCED7A47704A9E2FD1193C60057FAC5FC (intptr_t ___0_ptr, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2044,10 +2123,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Displayed_m98DCBBE
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:65>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:66>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2065,9 +2146,11 @@ IL_000b:
 		String_t* L_3 = ___1_adInfoJson;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeDisplayedEvent_mC4D4F264D818ABD961A0D7C4EB97F79E11F2391C(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:67>
 		return;
 	}
 }
+// Method Definition Index: 84606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_DisplayFailed_mE4E22E2146284486F2382EE8433FC31949D7B1A6 (intptr_t ___0_ptr, String_t* ___1_adInfoJson, String_t* ___2_errorPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2081,10 +2164,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_DisplayFailed_mE4E
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:72>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:73>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2103,9 +2188,11 @@ IL_000b:
 		String_t* L_4 = ___2_errorPtr;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeFailedDisplayEvent_mD92595D6878073A92B2B9F51643338B25B6BF699(G_B2_0, L_3, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:74>
 		return;
 	}
 }
+// Method Definition Index: 84607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Rewarded_m9581395A71F23DEEAE99E0B1EB559D3E119394E7 (intptr_t ___0_ptr, String_t* ___1_adInfoJson, String_t* ___2_rewardName, int32_t ___3_rewardAmount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2119,10 +2206,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Rewarded_m9581395A
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:79>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:80>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2142,9 +2231,11 @@ IL_000b:
 		int32_t L_5 = ___3_rewardAmount;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeRewardedEvent_m799F176503538A9E61E52AC74EC46D33C05739E4(G_B2_0, L_3, L_4, L_5, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:81>
 		return;
 	}
 }
+// Method Definition Index: 84608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Clicked_m038357D2DDC4AA7856570A97ADDFEA4A9520980E (intptr_t ___0_ptr, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2158,10 +2249,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Clicked_m038357D2D
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:86>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:87>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2179,9 +2272,11 @@ IL_000b:
 		String_t* L_3 = ___1_adInfoJson;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeClickedEvent_m22F75CFB3D1BB0CF5BD87D0CB8D5B873680D341D(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:88>
 		return;
 	}
 }
+// Method Definition Index: 84609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Closed_m2E3491D534828318354067FAED6C51FEB161F7F1 (intptr_t ___0_ptr, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2195,10 +2290,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_Closed_m2E3491D534
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:93>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:94>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2216,9 +2313,11 @@ IL_000b:
 		String_t* L_3 = ___1_adInfoJson;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeClosedEvent_mC33DDC44857F0397D755267E1395285FF314B97C(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:95>
 		return;
 	}
 }
+// Method Definition Index: 84610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_AdInfoChanged_m94553AF821B4E508520D7DB10600782365401F33 (intptr_t ___0_ptr, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2232,10 +2331,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IosRewardedAdListener_AdInfoChanged_m945
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B2_0 = NULL;
 	IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:100>
 		intptr_t L_0 = ___0_ptr;
 		CHECKED_LOCAL_INIT(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_StaticInit,(IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_1;
 		L_1 = IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F(L_0, IosNativeObject_Get_TisIosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543_m7A0E870B39DAF606859307D9531A60745D1A246F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:101>
 		IosRewardedAd_t0D01FB247A0EDB3F5EB3AB45686000719F53B543* L_2 = L_1;
 		if (L_2)
 		{
@@ -2253,6 +2354,7 @@ IL_000b:
 		String_t* L_3 = ___1_adInfoJson;
 		NullCheck(G_B2_0);
 		IosRewardedAd_InvokeOnAdInfoChangedEvent_m0AF1E0F863B5CD938860888741462E4667832A13(G_B2_0, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosRewardedAdListener.cs:102>
 		return;
 	}
 }
@@ -2293,8 +2395,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidLoadAdWithAdInfo_t5327BA8BC03E0B
 	____1_adInfoJson_marshaled = NULL;
 
 }
+// Method Definition Index: 84611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidLoadAdWithAdInfo__ctor_m5BB65A69540C9C3ED8A20B819A22392A0692F6B8 (DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2326,20 +2430,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidLoadAdWithAdInfo__ctor_m5BB65A69540C9
 	}
 	__this->___extra_arg = (intptr_t)DidLoadAdWithAdInfo_Invoke_m4E3E83CF7F474FCB91E7AB26CB8DC0962E9DC69F_Multicast;
 }
+// Method Definition Index: 84612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidLoadAdWithAdInfo_Invoke_m4E3E83CF7F474FCB91E7AB26CB8DC0962E9DC69F (DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidLoadAdWithAdInfo_BeginInvoke_mC51DA5D1C052773AFDC402469F1886B77F81A457 (DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidLoadAdWithAdInfo_EndInvoke_m216986D3BEF22BD5A00A0DC3A98F40B058DA5D16 (DidLoadAdWithAdInfo_t5327BA8BC03E0B79ABABF91A44F6EEA2D4C92A18* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2379,8 +2489,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidFailToLoadAdWithAdUnitId_t2E93BE
 	____1_errorPtr_marshaled = NULL;
 
 }
+// Method Definition Index: 84615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToLoadAdWithAdUnitId__ctor_mD2E1FC3E631DBEEBB74B3BB7071B7C65557BEAC2 (DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2412,20 +2524,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToLoadAdWithAdUnitId__ctor_mD2E1F
 	}
 	__this->___extra_arg = (intptr_t)DidFailToLoadAdWithAdUnitId_Invoke_mC6C5C45A03BC77EF6990E387D7A65127810B884A_Multicast;
 }
+// Method Definition Index: 84616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToLoadAdWithAdUnitId_Invoke_mC6C5C45A03BC77EF6990E387D7A65127810B884A (DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* __this, intptr_t ___0_rewardedAd, String_t* ___1_errorPtr, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_errorPtr, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidFailToLoadAdWithAdUnitId_BeginInvoke_m5DA0DEB3CD2874AE42E0AC92B1746736C489DAE6 (DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* __this, intptr_t ___0_rewardedAd, String_t* ___1_errorPtr, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_errorPtr;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToLoadAdWithAdUnitId_EndInvoke_mAB8140C47EE939A538DD1E9EBE8E85F43BB6F5AE (DidFailToLoadAdWithAdUnitId_t2E93BE94017D373FC8E3A76FFDD1AFAA3345ACC5* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2465,8 +2583,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidDisplayWithAdInfo_t8B01776736588
 	____1_adInfoJson_marshaled = NULL;
 
 }
+// Method Definition Index: 84619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidDisplayWithAdInfo__ctor_m8AC4F246DEC488C9B99865C7BB10CE71429859D9 (DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2498,20 +2618,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidDisplayWithAdInfo__ctor_m8AC4F246DEC4
 	}
 	__this->___extra_arg = (intptr_t)DidDisplayWithAdInfo_Invoke_m83867FCAE5912283D485CFEAF8A7A048822BE643_Multicast;
 }
+// Method Definition Index: 84620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidDisplayWithAdInfo_Invoke_m83867FCAE5912283D485CFEAF8A7A048822BE643 (DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidDisplayWithAdInfo_BeginInvoke_mC268F2CF3F36669DA4169641FC8FEE962843328B (DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidDisplayWithAdInfo_EndInvoke_mD687B45B3D5B54C0670E375DC4403D4A8FACA774 (DidDisplayWithAdInfo_t8B0177673658824ED577E047AB80B3B59959FD25* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2557,8 +2683,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidFailToDisplayWithAdInfo_tAD0DE9D
 	____2_errorPtr_marshaled = NULL;
 
 }
+// Method Definition Index: 84623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToDisplayWithAdInfo__ctor_mC75DD31A931051C3E4EF8E4A06B62A0D88F04EAD (DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2590,21 +2718,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToDisplayWithAdInfo__ctor_mC75DD3
 	}
 	__this->___extra_arg = (intptr_t)DidFailToDisplayWithAdInfo_Invoke_m6F0F7EFBC56E775D9252DF0CFA1113FE6EB3F769_Multicast;
 }
+// Method Definition Index: 84624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToDisplayWithAdInfo_Invoke_m6F0F7EFBC56E775D9252DF0CFA1113FE6EB3F769 (DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, String_t* ___2_errorPtr, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, ___2_errorPtr, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidFailToDisplayWithAdInfo_BeginInvoke_mCB083BF1567CA45775E676D3FEC0FF58A13D10C5 (DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, String_t* ___2_errorPtr, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_callback, RuntimeObject* ___4_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[4] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	__d_args[2] = ___2_errorPtr;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_callback, (RuntimeObject*)___4_object);
 }
+// Method Definition Index: 84626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidFailToDisplayWithAdInfo_EndInvoke_m4D355AB1310F9A8F6B5ABD4DE2C7FE8198C70EDB (DidFailToDisplayWithAdInfo_tAD0DE9DBF3BB4A3C3D6F2AB53B2539280255C4C5* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2650,8 +2784,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidAdRewardedWithAdInfo_tF01E4D2F02
 	____2_rewardName_marshaled = NULL;
 
 }
+// Method Definition Index: 84627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidAdRewardedWithAdInfo__ctor_m6D37D7AB7A96393EA36C53071A4904E6F3B1B278 (DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2683,13 +2819,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidAdRewardedWithAdInfo__ctor_m6D37D7AB7
 	}
 	__this->___extra_arg = (intptr_t)DidAdRewardedWithAdInfo_Invoke_mA6C5A4EF6102761DADA1B7A0FBFE963E436C3E7F_Multicast;
 }
+// Method Definition Index: 84628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidAdRewardedWithAdInfo_Invoke_mA6C5A4EF6102761DADA1B7A0FBFE963E436C3E7F (DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, String_t* ___2_rewardName, int32_t ___3_rewardAmount, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, String_t*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, ___2_rewardName, ___3_rewardAmount, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidAdRewardedWithAdInfo_BeginInvoke_m8F44FA04F6D4703598185BCF7D057983683CCB2C (DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, String_t* ___2_rewardName, int32_t ___3_rewardAmount, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_callback, RuntimeObject* ___5_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[5] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
@@ -2697,8 +2837,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidAdRewardedWithAdInfo_BeginI
 	__d_args[3] = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &___3_rewardAmount);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_callback, (RuntimeObject*)___5_object);
 }
+// Method Definition Index: 84630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidAdRewardedWithAdInfo_EndInvoke_m017BEEBC06A580442CB6794A3B3F2F363CCC4781 (DidAdRewardedWithAdInfo_tF01E4D2F02E0948B7FE0DB6611F480935CA549D8* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2738,8 +2880,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidClickWithAdInfo_t695836905C192E5
 	____1_adInfoJson_marshaled = NULL;
 
 }
+// Method Definition Index: 84631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidClickWithAdInfo__ctor_mA2DF37C697384E5A0C0133ACA96F9CB7C781E000 (DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2771,20 +2915,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidClickWithAdInfo__ctor_mA2DF37C697384E
 	}
 	__this->___extra_arg = (intptr_t)DidClickWithAdInfo_Invoke_m3B57C8D6F0AA86B73A947257A6CD54BAC89DDF07_Multicast;
 }
+// Method Definition Index: 84632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidClickWithAdInfo_Invoke_m3B57C8D6F0AA86B73A947257A6CD54BAC89DDF07 (DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidClickWithAdInfo_BeginInvoke_mC01C3921D29A978A7DB5E6EA97A1C21AA0882127 (DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidClickWithAdInfo_EndInvoke_m3EE73BE1D0FD5E5465A0D3AEE76EF4188CF748B5 (DidClickWithAdInfo_t695836905C192E5ABC1DB9B2B9FA67109FEADA40* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2824,8 +2974,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidCloseWithAdInfo_t3B70FF302CA74A3
 	____1_adInfoJson_marshaled = NULL;
 
 }
+// Method Definition Index: 84635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidCloseWithAdInfo__ctor_m523F7E39B80D65E97213EF2CDAB32C4653C3D437 (DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2857,20 +3009,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidCloseWithAdInfo__ctor_m523F7E39B80D65
 	}
 	__this->___extra_arg = (intptr_t)DidCloseWithAdInfo_Invoke_m68A6646FAA06CEA324C9DC499C8C35660E388254_Multicast;
 }
+// Method Definition Index: 84636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidCloseWithAdInfo_Invoke_m68A6646FAA06CEA324C9DC499C8C35660E388254 (DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidCloseWithAdInfo_BeginInvoke_m20AB7E35ED0EB7F3D53B150671404279BA4304D4 (DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidCloseWithAdInfo_EndInvoke_mF31A8860E474596887D1DCCC58760F037B9F37F1 (DidCloseWithAdInfo_t3B70FF302CA74A3A4A41616D24E3BB67FE254920* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2910,8 +3068,10 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_DidChangeAdInfo_t6B29559FBC3CA2BDD4
 	____1_adInfoJson_marshaled = NULL;
 
 }
+// Method Definition Index: 84639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidChangeAdInfo__ctor_m45F9BEB953ABBD851A9138621DA246943C7886A8 (DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -2943,20 +3103,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidChangeAdInfo__ctor_m45F9BEB953ABBD851
 	}
 	__this->___extra_arg = (intptr_t)DidChangeAdInfo_Invoke_m5335A78CDD0B9C11DF9CAFE625522E0D65F961FF_Multicast;
 }
+// Method Definition Index: 84640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidChangeAdInfo_Invoke_m5335A78CDD0B9C11DF9CAFE625522E0D65F961FF (DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_rewardedAd, ___1_adInfoJson, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 84641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DidChangeAdInfo_BeginInvoke_m8AAC29B2B774361D43F7F58C41C7189AFF3BD31B (DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* __this, intptr_t ___0_rewardedAd, String_t* ___1_adInfoJson, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	void *__d_args[3] = {0};
 	__d_args[0] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___0_rewardedAd);
 	__d_args[1] = ___1_adInfoJson;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
+// Method Definition Index: 84642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidChangeAdInfo_EndInvoke_m43AF5E6CA7100EEA8F60318C692300BFD9D1B3A4 (DidChangeAdInfo_t6B29559FBC3CA2BDD41EF192E57C1321A40DF225* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
 }
 #ifdef __clang__
@@ -2975,6 +3141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DidChangeAdInfo_EndInvoke_m43AF5E6CA7100
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer_Initialize_m3F55AEAD6453AF8EC5249C52965D365CB8B71FED (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2985,12 +3152,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer_Initialize_m3F5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:10>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_0;
 		L_0 = Resources_Load_TisLevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9_m79DB5520C2EC84DAB199E6A8C6F140A89A137FBB(_stringLiteralD7C139A8102B610879C67BDDACE5B1EA7EB38B21, Resources_Load_TisLevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9_m79DB5520C2EC84DAB199E6A8C6F140A89A137FBB_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:11>
 		LevelPlayAutoInitializer_InitializeWithSettings_mB3ABD47EB5D7DBA4760987629F113B62F6985A2C(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:12>
 		return;
 	}
 }
+// Method Definition Index: 84644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer_InitializeWithSettings_mB3ABD47EB5D7DBA4760987629F113B62F6985A2C (LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* ___0_developerSettings, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3012,26 +3183,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer_InitializeWithS
 	String_t* G_B8_0 = NULL;
 	String_t* G_B8_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:16>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_0 = ___0_developerSettings;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
-		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
 			goto IL_000a;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:16>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:17>
 		V_0 = (String_t*)NULL;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:22>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_2 = ___0_developerSettings;
 		NullCheck(L_2);
 		String_t* L_3 = L_2->___IOSAppKey;
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:33>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_4 = ___0_developerSettings;
 		NullCheck(L_4);
 		bool L_5 = L_4->___EnableIronsourceSDKInitAPI;
@@ -3041,6 +3217,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:35>
 		String_t* L_6 = V_0;
 		bool L_7;
 		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
@@ -3050,12 +3227,14 @@ IL_000a:
 		}
 	}
 	{
-		LevelPlayLogger_LogWarning_m9A529FD03EA9B835AA617B7AC73415631E054F59(_stringLiteralAD6EBEA20821D47BC16F5CA08DC984B4AF7C553C, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:37>
+		LevelPlayLogger_LogWarning_m9A529FD03EA9B835AA617B7AC73415631E054F59((RuntimeObject*)_stringLiteralAD6EBEA20821D47BC16F5CA08DC984B4AF7C553C, NULL);
 		goto IL_0062;
 	}
 
 IL_002f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:41>
 		CHECKED_LOCAL_INIT(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticInit,(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_8 = ((LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticFields*)il2cpp_codegen_static_fields_for(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var))->___PluginVersion;
 		String_t* L_9 = ((LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticFields*)il2cpp_codegen_static_fields_for(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var))->___PluginVersion;
@@ -3088,12 +3267,14 @@ IL_0051:
 		CHECKED_LOCAL_INIT(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticInit,(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticFields*)il2cpp_codegen_static_fields_for(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var))->___PluginVersion = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&((LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticFields*)il2cpp_codegen_static_fields_for(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var))->___PluginVersion), (void*)L_11);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:42>
 		String_t* L_12 = V_0;
 		LevelPlay_Init_mE93F933018125ACA1BA0A7385A2099CFBD1FA46E(L_12, (String_t*)NULL, NULL);
 	}
 
 IL_0062:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:46>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_13 = ___0_developerSettings;
 		NullCheck(L_13);
 		bool L_14 = L_13->___EnableAdapterDebug;
@@ -3103,12 +3284,14 @@ IL_0062:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:48>
 		CHECKED_LOCAL_INIT(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticInit,(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LevelPlay_SetAdaptersDebug_mD27E23BB6E5A29897DCD1D262F667C38529097E8((bool)1, NULL);
 	}
 
 IL_0070:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:51>
 		LevelPlayMediationSettings_t810EB4BF3290539E8C12460CCD7905EC5B6CF4D9* L_15 = ___0_developerSettings;
 		NullCheck(L_15);
 		bool L_16 = L_15->___EnableIntegrationHelper;
@@ -3118,19 +3301,23 @@ IL_0070:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:53>
 		CHECKED_LOCAL_INIT(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_StaticInit,(LevelPlay_t0AE0FE23B6C6C7B9FFE58376B5C3B8F85154BD71_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LevelPlay_ValidateIntegration_m099CA631FA230B3C9EAE2F9D005808746D51916E(NULL);
 	}
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayAutoInitializer.cs:55>
 		return;
 	}
 }
+// Method Definition Index: 84645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer__ctor_m1A1AADBA4F50C6706F6882C57A1B59ED343DEABA (LevelPlayAutoInitializer_t47CEDC433BB1A413DE88BD56E01CF680FE6E488E* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
 }
@@ -3142,9 +3329,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayAutoInitializer__ctor_m1A1AADBA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LevelPlayJson_Deserialize_m22A3D0079A2451D547F374AF5EB0151F7480CBAA (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:17>
 		String_t* L_0 = ___0_json;
 		if (L_0)
 		{
@@ -3152,20 +3341,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LevelPlayJson_Deserialize_m22A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:19>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:21>
 		String_t* L_1 = ___0_json;
 		RuntimeObject* L_2;
 		L_2 = Parser_Parse_m0A7DD9E05BB87E0E0D1489A0688B966603FD19DA(L_1, NULL);
 		return L_2;
 	}
 }
+// Method Definition Index: 84647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelPlayJson_Serialize_m2D97D3461E756DEAE103595CA797F59831925CB3 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:383>
 		RuntimeObject* L_0 = ___0_obj;
 		String_t* L_1;
 		L_1 = Serializer_Serialize_m9C802EA3614C3BE1A75647522B9341A7D8BC666E(L_0, NULL);
@@ -3180,6 +3373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelPlayJson_Serialize_m2D97D3461E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_mF02374646800FFDE899E8757B208ADAA5DADFB6F (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, String_t* ___0_jsonString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3189,15 +3383,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_mF02374646800FFDE899E8757B2
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:48>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:50>
 		String_t* L_0 = ___0_jsonString;
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)il2cpp_codegen_object_new(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var);
 		StringReader__ctor_m72556EC1062F49E05CF41B0825AC7FA2DB2A81C0(L_1, L_0, NULL);
 		__this->___json = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___json), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:51>
 		return;
 	}
 }
+// Method Definition Index: 84649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m0A7DD9E05BB87E0E0D1489A0688B966603FD19DA (String_t* ___0_jsonString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3210,6 +3408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m0A7DD9E05BB87E0E
 	Parser_t97333897DA444E01263E5652A700379E07EDEBC4* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:55>
 		String_t* L_0 = ___0_jsonString;
 		bool L_1;
 		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
@@ -3219,11 +3418,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m0A7DD9E05BB87E0E
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:57>
 		return NULL;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:60>
 		String_t* L_2 = ___0_jsonString;
 		Parser_t97333897DA444E01263E5652A700379E07EDEBC4* L_3 = (Parser_t97333897DA444E01263E5652A700379E07EDEBC4*)il2cpp_codegen_object_new(Parser_t97333897DA444E01263E5652A700379E07EDEBC4_il2cpp_TypeInfo_var);
 		Parser__ctor_mF02374646800FFDE899E8757B208ADAA5DADFB6F(L_3, L_2, NULL);
@@ -3244,8 +3445,8 @@ FINALLY_001a:
 				}
 				{
 					Parser_t97333897DA444E01263E5652A700379E07EDEBC4* L_5 = V_0;
-					NullCheck(L_5);
-					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+					NullCheck((RuntimeObject*)L_5);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, (RuntimeObject*)L_5);
 				}
 
 IL_0023:
@@ -3256,6 +3457,7 @@ IL_0023:
 		});
 		try
 		{
+			//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:62>
 			Parser_t97333897DA444E01263E5652A700379E07EDEBC4* L_6 = V_0;
 			NullCheck(L_6);
 			RuntimeObject* L_7;
@@ -3275,21 +3477,27 @@ IL_0023:
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:64>
 		RuntimeObject* L_8 = V_1;
 		return L_8;
 	}
 }
+// Method Definition Index: 84650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_Dispose_m1A32B94103E299731EB16CF1D8CB376CE8D67C10 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:68>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
-		NullCheck(L_0);
-		TextReader_Dispose_mDCB332EFA06970A9CC7EC4596FCC5220B9512616(L_0, NULL);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
+		TextReader_Dispose_mDCB332EFA06970A9CC7EC4596FCC5220B9512616((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:69>
 		__this->___json = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___json), (void*)(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:70>
 		return;
 	}
 }
+// Method Definition Index: 84651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* Parser_ParseObject_mA6C1E47FCA7630593B7F611B0CC9EEBB92DC72A4 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3304,17 +3512,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 	String_t* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:74>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_0, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:77>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
-		NullCheck(L_1);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
 		int32_t L_2;
-		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_1);
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
 	}
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:82>
 		int32_t L_3;
 		L_3 = Parser_get_NextToken_m49E270C1069BD352DE31A480D4ADE6ADE35B9CF4(__this, NULL);
 		V_2 = L_3;
@@ -3344,20 +3555,24 @@ IL_0012:
 
 IL_0026:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:85>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:89>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_7 = V_0;
 		return L_7;
 	}
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:92>
 		String_t* L_8;
 		L_8 = Parser_ParseString_m52AB8142A74F13F0902F58E9F341CFC98F25059F(__this, NULL);
 		V_1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:93>
 		String_t* L_9 = V_1;
 		if (L_9)
 		{
@@ -3365,11 +3580,13 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:95>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:99>
 		int32_t L_10;
 		L_10 = Parser_get_NextToken_m49E270C1069BD352DE31A480D4ADE6ADE35B9CF4(__this, NULL);
 		if ((((int32_t)L_10) == ((int32_t)5)))
@@ -3378,24 +3595,29 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:101>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:104>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json;
-		NullCheck(L_11);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_11);
 		int32_t L_12;
-		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_11);
+		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_11);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:107>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_13 = V_0;
 		String_t* L_14 = V_1;
 		RuntimeObject* L_15;
 		L_15 = Parser_ParseValue_m6B92C01B9EE5808385540F9DEEF63C8DDB43C42B(__this, NULL);
 		NullCheck(L_13);
 		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(L_13, L_14, L_15, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:108>
 		goto IL_0012;
 	}
 }
+// Method Definition Index: 84652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Parser_ParseArray_m7DA8E4E7421ECF17C9460C5B7380E648FD72AB04 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3411,19 +3633,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:115>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_0, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:118>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
-		NullCheck(L_1);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
 		int32_t L_2;
-		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_1);
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:121>
 		V_1 = (bool)1;
 		goto IL_003f;
 	}
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:124>
 		int32_t L_3;
 		L_3 = Parser_get_NextToken_m49E270C1069BD352DE31A480D4ADE6ADE35B9CF4(__this, NULL);
 		V_2 = L_3;
@@ -3453,21 +3679,26 @@ IL_0016:
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:129>
 		return (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)NULL;
 	}
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:133>
 		V_1 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:134>
 		goto IL_003f;
 	}
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:136>
 		int32_t L_7 = V_2;
 		RuntimeObject* L_8;
 		L_8 = Parser_ParseByToken_mF701A93B7F3456DC6B33E9B52C4F7A50B51FBB4F(__this, L_7, NULL);
 		V_3 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:138>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_9 = V_0;
 		RuntimeObject* L_10 = V_3;
 		NullCheck(L_9);
@@ -3476,6 +3707,7 @@ IL_0030:
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:122>
 		bool L_11 = V_1;
 		if (L_11)
 		{
@@ -3483,23 +3715,28 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:143>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_12 = V_0;
 		return L_12;
 	}
 }
+// Method Definition Index: 84653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseValue_m6B92C01B9EE5808385540F9DEEF63C8DDB43C42B (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:148>
 		int32_t L_0;
 		L_0 = Parser_get_NextToken_m49E270C1069BD352DE31A480D4ADE6ADE35B9CF4(__this, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:149>
 		int32_t L_1 = V_0;
 		RuntimeObject* L_2;
 		L_2 = Parser_ParseByToken_mF701A93B7F3456DC6B33E9B52C4F7A50B51FBB4F(__this, L_1, NULL);
 		return L_2;
 	}
 }
+// Method Definition Index: 84654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mF701A93B7F3456DC6B33E9B52C4F7A50B51FBB4F (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, int32_t ___0_token, const RuntimeMethod* method) 
 {
 	{
@@ -3558,13 +3795,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mF701A93B7
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:157>
 		String_t* L_1;
 		L_1 = Parser_ParseString_m52AB8142A74F13F0902F58E9F341CFC98F25059F(__this, NULL);
-		return L_1;
+		return (RuntimeObject*)L_1;
 	}
 
 IL_003d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:159>
 		RuntimeObject* L_2;
 		L_2 = Parser_ParseNumber_m06DCB66D4E5DAAF6A358BBC6221A293AA8F6CFB1(__this, NULL);
 		return L_2;
@@ -3572,20 +3811,23 @@ IL_003d:
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:161>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_3;
 		L_3 = Parser_ParseObject_mA6C1E47FCA7630593B7F611B0CC9EEBB92DC72A4(__this, NULL);
-		return L_3;
+		return (RuntimeObject*)L_3;
 	}
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:163>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4;
 		L_4 = Parser_ParseArray_m7DA8E4E7421ECF17C9460C5B7380E648FD72AB04(__this, NULL);
-		return L_4;
+		return (RuntimeObject*)L_4;
 	}
 
 IL_0052:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:165>
 		bool L_5 = ((bool)1);
 		RuntimeObject* L_6 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_5);
 		return L_6;
@@ -3593,6 +3835,7 @@ IL_0052:
 
 IL_0059:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:167>
 		bool L_7 = ((bool)0);
 		RuntimeObject* L_8 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_7);
 		return L_8;
@@ -3600,14 +3843,17 @@ IL_0059:
 
 IL_0060:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:169>
 		return NULL;
 	}
 
 IL_0062:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:171>
 		return NULL;
 	}
 }
+// Method Definition Index: 84655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_m52AB8142A74F13F0902F58E9F341CFC98F25059F (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3623,35 +3869,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_m52AB8142A74F13F
 	StringBuilder_t* V_3 = NULL;
 	int32_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:177>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:181>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
-		NullCheck(L_1);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
 		int32_t L_2;
-		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_1);
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:183>
 		V_2 = (bool)1;
 		goto IL_0139;
 	}
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:186>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_3 = __this->___json;
-		NullCheck(L_3);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_3);
 		int32_t L_4;
-		L_4 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_3);
+		L_4 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_3);
 		if ((!(((uint32_t)L_4) == ((uint32_t)(-1)))))
 		{
 			goto IL_002e;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:188>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:189>
 		goto IL_013f;
 	}
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:192>
 		Il2CppChar L_5;
 		L_5 = Parser_get_NextChar_mBA37616F50703545A680FD160B1C0D326C44D4C9(__this, NULL);
 		V_1 = L_5;
@@ -3674,28 +3927,34 @@ IL_002e:
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:196>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:197>
 		goto IL_0139;
 	}
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:199>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_8 = __this->___json;
-		NullCheck(L_8);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_8);
 		int32_t L_9;
-		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_8);
+		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_8);
 		if ((!(((uint32_t)L_9) == ((uint32_t)(-1)))))
 		{
 			goto IL_0060;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:201>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:202>
 		goto IL_0139;
 	}
 
 IL_0060:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:205>
 		Il2CppChar L_10;
 		L_10 = Parser_get_NextChar_mBA37616F50703545A680FD160B1C0D326C44D4C9(__this, NULL);
 		V_1 = L_10;
@@ -3792,82 +4051,99 @@ IL_0094:
 
 IL_00b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:211>
 		StringBuilder_t* L_20 = V_0;
 		Il2CppChar L_21 = V_1;
 		NullCheck(L_20);
 		StringBuilder_t* L_22;
 		L_22 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_20, L_21, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:212>
 		goto IL_0139;
 	}
 
 IL_00c1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:214>
 		StringBuilder_t* L_23 = V_0;
 		NullCheck(L_23);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_23, 8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:215>
 		goto IL_0139;
 	}
 
 IL_00cb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:217>
 		StringBuilder_t* L_25 = V_0;
 		NullCheck(L_25);
 		StringBuilder_t* L_26;
 		L_26 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_25, ((int32_t)12), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:218>
 		goto IL_0139;
 	}
 
 IL_00d6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:220>
 		StringBuilder_t* L_27 = V_0;
 		NullCheck(L_27);
 		StringBuilder_t* L_28;
 		L_28 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_27, ((int32_t)10), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:221>
 		goto IL_0139;
 	}
 
 IL_00e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:223>
 		StringBuilder_t* L_29 = V_0;
 		NullCheck(L_29);
 		StringBuilder_t* L_30;
 		L_30 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_29, ((int32_t)13), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:224>
 		goto IL_0139;
 	}
 
 IL_00ec:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:226>
 		StringBuilder_t* L_31 = V_0;
 		NullCheck(L_31);
 		StringBuilder_t* L_32;
 		L_32 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_31, ((int32_t)9), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:227>
 		goto IL_0139;
 	}
 
 IL_00f7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:229>
 		StringBuilder_t* L_33 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_33, NULL);
 		V_3 = L_33;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:231>
 		V_4 = 0;
 		goto IL_0115;
 	}
 
 IL_0102:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:233>
 		StringBuilder_t* L_34 = V_3;
 		Il2CppChar L_35;
 		L_35 = Parser_get_NextChar_mBA37616F50703545A680FD160B1C0D326C44D4C9(__this, NULL);
 		NullCheck(L_34);
 		StringBuilder_t* L_36;
 		L_36 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_34, L_35, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:231>
 		int32_t L_37 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_0115:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:231>
 		int32_t L_38 = V_4;
 		if ((((int32_t)L_38) < ((int32_t)4)))
 		{
@@ -3875,11 +4151,12 @@ IL_0115:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:236>
 		StringBuilder_t* L_39 = V_0;
 		StringBuilder_t* L_40 = V_3;
-		NullCheck(L_40);
+		NullCheck((RuntimeObject*)L_40);
 		String_t* L_41;
-		L_41 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_40);
+		L_41 = VirtualFuncInvoker0< String_t* >::Invoke(3, (RuntimeObject*)L_40);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_42;
 		L_42 = Convert_ToInt32_mD1B3AFBDA26E52D0382434804364FEF8BA241FB4(L_41, ((int32_t)16), NULL);
@@ -3887,11 +4164,13 @@ IL_0115:
 		NullCheck(L_39);
 		StringBuilder_t* L_44;
 		L_44 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_39, L_43, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:237>
 		goto IL_0139;
 	}
 
 IL_0131:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:241>
 		StringBuilder_t* L_45 = V_0;
 		Il2CppChar L_46 = V_1;
 		NullCheck(L_45);
@@ -3901,6 +4180,7 @@ IL_0131:
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:184>
 		bool L_48 = V_2;
 		if (L_48)
 		{
@@ -3910,13 +4190,15 @@ IL_0139:
 
 IL_013f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:246>
 		StringBuilder_t* L_49 = V_0;
-		NullCheck(L_49);
+		NullCheck((RuntimeObject*)L_49);
 		String_t* L_50;
-		L_50 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_49);
+		L_50 = VirtualFuncInvoker0< String_t* >::Invoke(3, (RuntimeObject*)L_49);
 		return L_50;
 	}
 }
+// Method Definition Index: 84656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m06DCB66D4E5DAAF6A358BBC6221A293AA8F6CFB1 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
@@ -3924,9 +4206,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m06DCB66D4E
 	double V_1 = 0.0;
 	int64_t V_2 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:251>
 		String_t* L_0;
 		L_0 = Parser_get_NextWord_mC9E7B276D49D9082A917760EFC5F13A27C2CC94C(__this, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:253>
 		String_t* L_1 = V_0;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -3937,12 +4221,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m06DCB66D4E
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:256>
 		String_t* L_3 = V_0;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_4;
 		L_4 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
 		bool L_5;
-		L_5 = Int64_TryParse_m64CEDECE4C3F16B715CA1057801018B2957AE0E3(L_3, ((int32_t)511), L_4, (&V_2), NULL);
+		L_5 = Int64_TryParse_m64CEDECE4C3F16B715CA1057801018B2957AE0E3(L_3, ((int32_t)511), (RuntimeObject*)L_4, (&V_2), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:257>
 		int64_t L_6 = V_2;
 		int64_t L_7 = L_6;
 		RuntimeObject* L_8 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_7);
@@ -3951,18 +4237,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m06DCB66D4E
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:261>
 		String_t* L_9 = V_0;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_10;
 		L_10 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
 		bool L_11;
-		L_11 = Double_TryParse_m1D39DC22A45BC9A576B9D9130600BFD3CB6DA382(L_9, ((int32_t)511), L_10, (&V_1), NULL);
+		L_11 = Double_TryParse_m1D39DC22A45BC9A576B9D9130600BFD3CB6DA382(L_9, ((int32_t)511), (RuntimeObject*)L_10, (&V_1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:262>
 		double L_12 = V_1;
 		double L_13 = L_12;
 		RuntimeObject* L_14 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_13);
 		return L_14;
 	}
 }
+// Method Definition Index: 84657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_EatWhitespace_m51954CCC4FB0ACF69A5D1BCC3E57CFE96124306F (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3977,14 +4266,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_EatWhitespace_m51954CCC4FB0ACF69A
 
 IL_0002:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:269>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
-		NullCheck(L_0);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_0);
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:271>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_2 = __this->___json;
-		NullCheck(L_2);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_2);
 		int32_t L_3;
-		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_2);
+		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_2);
 		if ((((int32_t)L_3) == ((int32_t)(-1))))
 		{
 			goto IL_002f;
@@ -3993,6 +4284,7 @@ IL_0002:
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:267>
 		Il2CppChar L_4;
 		L_4 = Parser_get_PeekChar_mFDD28B7CB1DF0CF9679B76D3F1F68D798B7DC480(__this, NULL);
 		NullCheck(_stringLiteralEBC658B067B5C785A3F0BB67D73755F6FEE7F70C);
@@ -4006,9 +4298,11 @@ IL_001c:
 
 IL_002f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:276>
 		return;
 	}
 }
+// Method Definition Index: 84658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_mFDD28B7CB1DF0CF9679B76D3F1F68D798B7DC480 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4019,16 +4313,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_mFDD28B7CB1DF0
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:282>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
-		NullCheck(L_0);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_0);
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Il2CppChar L_2;
 		L_2 = Convert_ToChar_mF1B1B205DDEFDE52251235514E7DAFCAB37D1F24(L_1, NULL);
 		return L_2;
 	}
 }
+// Method Definition Index: 84659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mBA37616F50703545A680FD160B1C0D326C44D4C9 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4039,16 +4335,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mBA37616F50703
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:290>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
-		NullCheck(L_0);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_0);
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Il2CppChar L_2;
 		L_2 = Convert_ToChar_mF1B1B205DDEFDE52251235514E7DAFCAB37D1F24(L_1, NULL);
 		return L_2;
 	}
 }
+// Method Definition Index: 84660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_mC9E7B276D49D9082A917760EFC5F13A27C2CC94C (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4059,6 +4357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_mC9E7B276D49D90
 	}
 	StringBuilder_t* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:298>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
@@ -4067,16 +4366,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_mC9E7B276D49D90
 
 IL_0008:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:302>
 		StringBuilder_t* L_1 = V_0;
 		Il2CppChar L_2;
 		L_2 = Parser_get_NextChar_mBA37616F50703545A680FD160B1C0D326C44D4C9(__this, NULL);
 		NullCheck(L_1);
 		StringBuilder_t* L_3;
 		L_3 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:304>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_4 = __this->___json;
-		NullCheck(L_4);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_4);
 		int32_t L_5;
-		L_5 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_4);
+		L_5 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_4);
 		if ((((int32_t)L_5) == ((int32_t)(-1))))
 		{
 			goto IL_0036;
@@ -4085,6 +4386,7 @@ IL_0008:
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:300>
 		Il2CppChar L_6;
 		L_6 = Parser_get_PeekChar_mFDD28B7CB1DF0CF9679B76D3F1F68D798B7DC480(__this, NULL);
 		NullCheck(_stringLiteralF468E0BCDE9855E7830073A32AF7323CC7E46952);
@@ -4098,13 +4400,15 @@ IL_0023:
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:310>
 		StringBuilder_t* L_8 = V_0;
-		NullCheck(L_8);
+		NullCheck((RuntimeObject*)L_8);
 		String_t* L_9;
-		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_8);
+		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(3, (RuntimeObject*)L_8);
 		return L_9;
 	}
 }
+// Method Definition Index: 84661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m49E270C1069BD352DE31A480D4ADE6ADE35B9CF4 (Parser_t97333897DA444E01263E5652A700379E07EDEBC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4118,22 +4422,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m49E270C1069BD35
 	Il2CppChar V_0 = 0x0;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:318>
 		Parser_EatWhitespace_m51954CCC4FB0ACF69A5D1BCC3E57CFE96124306F(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:320>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
-		NullCheck(L_0);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(8, L_0);
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_0);
 		if ((!(((uint32_t)L_1) == ((uint32_t)(-1)))))
 		{
 			goto IL_0016;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:322>
 		return (int32_t)(0);
 	}
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:325>
 		Il2CppChar L_2;
 		L_2 = Parser_get_PeekChar_mFDD28B7CB1DF0CF9679B76D3F1F68D798B7DC480(__this, NULL);
 		V_0 = L_2;
@@ -4288,58 +4596,70 @@ IL_0096:
 
 IL_00a7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:329>
 		return (int32_t)(1);
 	}
 
 IL_00a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:331>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_9 = __this->___json;
-		NullCheck(L_9);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_9);
 		int32_t L_10;
-		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_9);
+		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_9);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:332>
 		return (int32_t)(2);
 	}
 
 IL_00b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:334>
 		return (int32_t)(3);
 	}
 
 IL_00b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:336>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json;
-		NullCheck(L_11);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_11);
 		int32_t L_12;
-		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_11);
+		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_11);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:337>
 		return (int32_t)(4);
 	}
 
 IL_00c7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:339>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_13 = __this->___json;
-		NullCheck(L_13);
+		NullCheck((TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_13);
 		int32_t L_14;
-		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(9, L_13);
+		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(10, (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7*)L_13);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:340>
 		return (int32_t)(6);
 	}
 
 IL_00d5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:342>
 		return (int32_t)(7);
 	}
 
 IL_00d7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:344>
 		return (int32_t)(5);
 	}
 
 IL_00d9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:356>
 		return (int32_t)(8);
 	}
 
 IL_00db:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:359>
 		String_t* L_15;
 		L_15 = Parser_get_NextWord_mC9E7B276D49D9082A917760EFC5F13A27C2CC94C(__this, NULL);
 		V_1 = L_15;
@@ -4375,21 +4695,25 @@ IL_00db:
 
 IL_010b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:364>
 		return (int32_t)(((int32_t)10));
 	}
 
 IL_010e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:366>
 		return (int32_t)(((int32_t)9));
 	}
 
 IL_0111:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:368>
 		return (int32_t)(((int32_t)11));
 	}
 
 IL_0114:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:371>
 		return (int32_t)(0);
 	}
 }
@@ -4409,17 +4733,22 @@ IL_0114:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer__ctor_m5C4EDC35DE1F7C91C8041A582C30E4FA3E3C6C38 (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, const RuntimeMethod* method) 
 {
 	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:390>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:392>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		__this->___builder = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___builder), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:393>
 		return;
 	}
 }
+// Method Definition Index: 84663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m9C802EA3614C3BE1A75647522B9341A7D8BC666E (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4429,20 +4758,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m9C802EA3614C3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:397>
 		Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* L_0 = (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C*)il2cpp_codegen_object_new(Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C_il2cpp_TypeInfo_var);
 		Serializer__ctor_m5C4EDC35DE1F7C91C8041A582C30E4FA3E3C6C38(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:399>
 		Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* L_1 = L_0;
 		RuntimeObject* L_2 = ___0_obj;
 		NullCheck(L_1);
 		Serializer_SerializeValue_m3DD9AAF51471BE6FA8F76E94C15213B19EB1B573(L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:401>
 		NullCheck(L_1);
 		StringBuilder_t* L_3 = L_1->___builder;
-		NullCheck(L_3);
+		NullCheck((RuntimeObject*)L_3);
 		String_t* L_4;
-		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_3);
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(3, (RuntimeObject*)L_3);
 		return L_4;
 	}
 }
+// Method Definition Index: 84664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m3DD9AAF51471BE6FA8F76E94C15213B19EB1B573 (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4457,6 +4790,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m3DD9AAF51471B
 	RuntimeObject* V_1 = NULL;
 	String_t* V_2 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:410>
 		RuntimeObject* L_0 = ___0_value;
 		if (L_0)
 		{
@@ -4464,6 +4798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m3DD9AAF51471B
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:412>
 		StringBuilder_t* L_1 = __this->___builder;
 		NullCheck(L_1);
 		StringBuilder_t* L_2;
@@ -4473,6 +4808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m3DD9AAF51471B
 
 IL_0015:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:414>
 		RuntimeObject* L_3 = ___0_value;
 		String_t* L_4 = ((String_t*)IsInstSealed((RuntimeObject*)L_3, String_t_il2cpp_TypeInfo_var));
 		V_2 = L_4;
@@ -4482,6 +4818,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:416>
 		String_t* L_5 = V_2;
 		Serializer_SerializeString_m23016F24FEDFA924B6DCB28484DF1C6F3FC2CA00(__this, L_5, NULL);
 		return;
@@ -4489,6 +4826,7 @@ IL_0015:
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:418>
 		RuntimeObject* L_6 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -4496,6 +4834,7 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:420>
 		StringBuilder_t* L_7 = __this->___builder;
 		RuntimeObject* L_8 = ___0_value;
 		NullCheck(L_8);
@@ -4512,6 +4851,7 @@ IL_0027:
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:422>
 		RuntimeObject* L_12 = ___0_value;
 		RuntimeObject* L_13 = ((RuntimeObject*)IsInst((RuntimeObject*)L_12, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var));
 		V_0 = L_13;
@@ -4521,6 +4861,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:424>
 		RuntimeObject* L_14 = V_0;
 		Serializer_SerializeArray_m059A0246B14B4A54043C56012726381411D9C550(__this, L_14, NULL);
 		return;
@@ -4528,6 +4869,7 @@ IL_0047:
 
 IL_0059:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:426>
 		RuntimeObject* L_15 = ___0_value;
 		RuntimeObject* L_16 = ((RuntimeObject*)IsInst((RuntimeObject*)L_15, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var));
 		V_1 = L_16;
@@ -4537,6 +4879,7 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:428>
 		RuntimeObject* L_17 = V_1;
 		Serializer_SerializeObject_m4FF1365077BFAA86C82B900AC99912A3B457197E(__this, L_17, NULL);
 		return;
@@ -4544,6 +4887,7 @@ IL_0059:
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:430>
 		RuntimeObject* L_18 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_18, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
 		{
@@ -4551,6 +4895,7 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:432>
 		RuntimeObject* L_19 = ___0_value;
 		NullCheck(L_19);
 		String_t* L_20;
@@ -4561,11 +4906,14 @@ IL_006b:
 
 IL_0080:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:436>
 		RuntimeObject* L_21 = ___0_value;
 		Serializer_SerializeOther_mB2E240E703D511D3E461446A8CDE6919E6C9FAC4(__this, L_21, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:438>
 		return;
 	}
 }
+// Method Definition Index: 84665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_m4FF1365077BFAA86C82B900AC99912A3B457197E (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4582,11 +4930,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_m4FF1365077BF
 	RuntimeObject* V_2 = NULL;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:442>
 		V_0 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:444>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)123), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:446>
 		RuntimeObject* L_2 = ___0_obj;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -4631,11 +4982,13 @@ IL_0079:
 
 IL_001e_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:446>
 				RuntimeObject* L_8 = V_1;
 				NullCheck(L_8);
 				RuntimeObject* L_9;
 				L_9 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_8);
 				V_2 = L_9;
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:448>
 				bool L_10 = V_0;
 				if (L_10)
 				{
@@ -4643,6 +4996,7 @@ IL_001e_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:450>
 				StringBuilder_t* L_11 = __this->___builder;
 				NullCheck(L_11);
 				StringBuilder_t* L_12;
@@ -4651,26 +5005,31 @@ IL_001e_1:
 
 IL_0036_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:453>
 				RuntimeObject* L_13 = V_2;
 				NullCheck(L_13);
 				String_t* L_14;
 				L_14 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_13);
 				Serializer_SerializeString_m23016F24FEDFA924B6DCB28484DF1C6F3FC2CA00(__this, L_14, NULL);
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:454>
 				StringBuilder_t* L_15 = __this->___builder;
 				NullCheck(L_15);
 				StringBuilder_t* L_16;
 				L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)58), NULL);
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:456>
 				RuntimeObject* L_17 = ___0_obj;
 				RuntimeObject* L_18 = V_2;
 				NullCheck(L_17);
 				RuntimeObject* L_19;
 				L_19 = InterfaceFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(0, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var, L_17, L_18);
 				Serializer_SerializeValue_m3DD9AAF51471BE6FA8F76E94C15213B19EB1B573(__this, L_19, NULL);
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:458>
 				V_0 = (bool)0;
 			}
 
 IL_005f_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:446>
 				RuntimeObject* L_20 = V_1;
 				NullCheck(L_20);
 				bool L_21;
@@ -4696,13 +5055,16 @@ IL_005f_1:
 
 IL_007a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:461>
 		StringBuilder_t* L_22 = __this->___builder;
 		NullCheck(L_22);
 		StringBuilder_t* L_23;
 		L_23 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_22, ((int32_t)125), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:462>
 		return;
 	}
 }
+// Method Definition Index: 84666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m059A0246B14B4A54043C56012726381411D9C550 (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, RuntimeObject* ___0_anArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4718,11 +5080,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m059A0246B14B4
 	RuntimeObject* V_2 = NULL;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:466>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)91), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:468>
 		V_0 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:470>
 		RuntimeObject* L_2 = ___0_anArray;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -4764,11 +5129,13 @@ IL_0054:
 
 IL_0019_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:470>
 				RuntimeObject* L_7 = V_1;
 				NullCheck(L_7);
 				RuntimeObject* L_8;
 				L_8 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_7);
 				V_2 = L_8;
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:472>
 				bool L_9 = V_0;
 				if (L_9)
 				{
@@ -4776,6 +5143,7 @@ IL_0019_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:474>
 				StringBuilder_t* L_10 = __this->___builder;
 				NullCheck(L_10);
 				StringBuilder_t* L_11;
@@ -4784,13 +5152,16 @@ IL_0019_1:
 
 IL_0031_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:477>
 				RuntimeObject* L_12 = V_2;
 				Serializer_SerializeValue_m3DD9AAF51471BE6FA8F76E94C15213B19EB1B573(__this, L_12, NULL);
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:479>
 				V_0 = (bool)0;
 			}
 
 IL_003a_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:470>
 				RuntimeObject* L_13 = V_1;
 				NullCheck(L_13);
 				bool L_14;
@@ -4816,13 +5187,16 @@ IL_003a_1:
 
 IL_0055:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:482>
 		StringBuilder_t* L_15 = __this->___builder;
 		NullCheck(L_15);
 		StringBuilder_t* L_16;
 		L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)93), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:483>
 		return;
 	}
 }
+// Method Definition Index: 84667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m23016F24FEDFA924B6DCB28484DF1C6F3FC2CA00 (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4845,14 +5219,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m23016F24FEDF
 	Il2CppChar V_2 = 0x0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:487>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)34), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:489>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_3;
 		L_3 = String_ToCharArray_m0699A92AA3E744229EF29CB9D943C47DF4FE5B46(L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:490>
 		V_0 = L_3;
 		V_1 = 0;
 		goto IL_0127;
@@ -4860,6 +5237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m23016F24FEDF
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:490>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_4 = V_0;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
@@ -4915,74 +5293,90 @@ IL_001c:
 
 IL_004f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:495>
 		StringBuilder_t* L_11 = __this->___builder;
 		NullCheck(L_11);
 		StringBuilder_t* L_12;
 		L_12 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_11, _stringLiteral848E5ED630B3142F565DD995C6E8D30187ED33CD, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:496>
 		goto IL_0123;
 	}
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:498>
 		StringBuilder_t* L_13 = __this->___builder;
 		NullCheck(L_13);
 		StringBuilder_t* L_14;
 		L_14 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_13, _stringLiteralF18840F490E42D3CE48CDCBF47229C1C240F8ABE, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:499>
 		goto IL_0123;
 	}
 
 IL_007b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:501>
 		StringBuilder_t* L_15 = __this->___builder;
 		NullCheck(L_15);
 		StringBuilder_t* L_16;
 		L_16 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_15, _stringLiteral5962E944D7340CE47999BF097B4AFD70C1501FB9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:502>
 		goto IL_0123;
 	}
 
 IL_0091:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:504>
 		StringBuilder_t* L_17 = __this->___builder;
 		NullCheck(L_17);
 		StringBuilder_t* L_18;
 		L_18 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_17, _stringLiteralA7C3FCA8C63E127B542B38A5CA5E3FEEDDD1B122, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:505>
 		goto IL_0123;
 	}
 
 IL_00a4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:507>
 		StringBuilder_t* L_19 = __this->___builder;
 		NullCheck(L_19);
 		StringBuilder_t* L_20;
 		L_20 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_19, _stringLiteral785F17F45C331C415D0A7458E6AAC36966399C51, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:508>
 		goto IL_0123;
 	}
 
 IL_00b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:510>
 		StringBuilder_t* L_21 = __this->___builder;
 		NullCheck(L_21);
 		StringBuilder_t* L_22;
 		L_22 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_21, _stringLiteralB78F235D4291950A7D101307609C259F3E1F033F, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:511>
 		goto IL_0123;
 	}
 
 IL_00ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:513>
 		StringBuilder_t* L_23 = __this->___builder;
 		NullCheck(L_23);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_23, _stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:514>
 		goto IL_0123;
 	}
 
 IL_00dd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:516>
 		Il2CppChar L_25 = V_2;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_26;
 		L_26 = Convert_ToInt32_mDBBE9318A7CCE1560974CE93F5BFED9931CF0052(L_25, NULL);
 		V_3 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:517>
 		int32_t L_27 = V_3;
 		if ((((int32_t)L_27) < ((int32_t)((int32_t)32))))
 		{
@@ -4997,6 +5391,7 @@ IL_00dd:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:519>
 		StringBuilder_t* L_29 = __this->___builder;
 		Il2CppChar L_30 = V_2;
 		NullCheck(L_29);
@@ -5007,6 +5402,7 @@ IL_00dd:
 
 IL_00fd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:523>
 		StringBuilder_t* L_32 = __this->___builder;
 		int32_t L_33 = V_3;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -5030,6 +5426,7 @@ IL_0123:
 
 IL_0127:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:490>
 		int32_t L_39 = V_1;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_40 = V_0;
 		NullCheck(L_40);
@@ -5040,13 +5437,16 @@ IL_0127:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:529>
 		StringBuilder_t* L_42 = __this->___builder;
 		NullCheck(L_42);
 		StringBuilder_t* L_43;
 		L_43 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_42, ((int32_t)34), NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:530>
 		return;
 	}
 }
+// Method Definition Index: 84668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_mB2E240E703D511D3E461446A8CDE6919E6C9FAC4 (Serializer_tC2055F9CBEA9AA74597EB6B1D22B69C8DE06250C* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5056,6 +5456,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_mB2E240E703D51
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:534>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:535>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:536>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:537>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:538>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:539>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:540>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:541>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:542>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:543>
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:544>
 		RuntimeObject* L_0 = ___0_value;
 		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -5135,6 +5546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_mB2E240E703D51
 
 IL_0058:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:546>
 		StringBuilder_t* L_11 = __this->___builder;
 		RuntimeObject* L_12 = ___0_value;
 		NullCheck(L_12);
@@ -5148,11 +5560,13 @@ IL_0058:
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:550>
 		RuntimeObject* L_15 = ___0_value;
 		NullCheck(L_15);
 		String_t* L_16;
 		L_16 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_15);
 		Serializer_SerializeString_m23016F24FEDFA924B6DCB28484DF1C6F3FC2CA00(__this, L_16, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayJson.cs:552>
 		return;
 	}
 }
@@ -5164,6 +5578,7 @@ IL_006b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 84669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_Log_m037EF0A340B21231B802B4E3144627279291DA11 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5176,14 +5591,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_Log_m037EF0A340B21231B80
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:19>
 		RuntimeObject* L_0 = ___0_message;
 		String_t* L_1;
-		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, _stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
+		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, (RuntimeObject*)_stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB((RuntimeObject*)L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:20>
 		return;
 	}
 }
+// Method Definition Index: 84670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogWarning_m9A529FD03EA9B835AA617B7AC73415631E054F59 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5196,14 +5614,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogWarning_m9A529FD03EA9
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:28>
 		RuntimeObject* L_0 = ___0_message;
 		String_t* L_1;
-		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, _stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
+		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, (RuntimeObject*)_stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_1, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9((RuntimeObject*)L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:29>
 		return;
 	}
 }
+// Method Definition Index: 84671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogError_m47F792FCD5CDDCEDFAE7E9102AF46B904B058C09 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5216,14 +5637,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogError_m47F792FCD5CDDC
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:37>
 		RuntimeObject* L_0 = ___0_message;
 		String_t* L_1;
-		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, _stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
+		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, (RuntimeObject*)_stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_1, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2((RuntimeObject*)L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:38>
 		return;
 	}
 }
+// Method Definition Index: 84672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogException_m29CD4E2209E4E154F235CC9E81513D39705269B6 (Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5237,6 +5661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogException_m29CD4E2209
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:46>
 		Exception_t* L_0 = ___0_exception;
 		if (L_0)
 		{
@@ -5244,15 +5669,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogException_m29CD4E2209
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:48>
 		Exception_t* L_1 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_1, _stringLiteral5739932CF4891E7712D9DDA23D913E73FDB32F4D, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:49>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:52>
 		Exception_t* L_2 = ___0_exception;
 		NullCheck(L_2);
 		Type_t* L_3;
@@ -5262,20 +5690,25 @@ IL_0013:
 		String_t* L_5;
 		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_4);
 		String_t* L_6;
-		L_6 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralF851814F2D3D5D38578E49FF3557DABE00118399, _stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_3, L_5, NULL);
+		L_6 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralF851814F2D3D5D38578E49FF3557DABE00118399, (RuntimeObject*)_stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, (RuntimeObject*)L_3, (RuntimeObject*)L_5, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:53>
 		Exception_t* L_7 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_7, L_6, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:54>
 		return;
 	}
 }
+// Method Definition Index: 84673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogAssertion_mA53EB176610CD12912984CFF1A1EBE720E0D0327 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:64>
 		return;
 	}
 }
+// Method Definition Index: 84674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogVerbose_mD8BD6C07A4254046B9D430D938C16F2793054555 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5288,11 +5721,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogVerbose_mD8BD6C07A425
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:75>
 		RuntimeObject* L_0 = ___0_message;
 		String_t* L_1;
-		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, _stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
+		L_1 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD, (RuntimeObject*)_stringLiteral9760554A877EC79F919447D4D1EC58F2ADBAEBD0, L_0, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB((RuntimeObject*)L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Utilities/LevelPlayLogger.cs:76>
 		return;
 	}
 }
@@ -5307,25 +5742,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelPlayLogger_LogVerbose_mD8BD6C07A425
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 84521
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t IosNativeObject_get_NativePtr_m23E72BCC7563A340C6F6F7F83B933D50202476CD_inline (IosNativeObject_t5ADCDF8ED742727260E98EEA2629D040B2B3C48D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.levelplay@55df77ed7bd4/Runtime/Platforms/iOS/IosNativeObject.cs:24>
 		intptr_t L_0 = __this->___m_NativePtr;
 		return L_0;
 	}
 }
+// Method Definition Index: 876
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 878
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_mDD1D2A12580DDBEFF089E3D42B404DBB3E2EE3DA_gshared_inline (Action_2_tD10F5E6177A537BA8FBA8AE4D5CE75EA7503049A* __this, Il2CppSharedGenericObject* ___0_arg1, Il2CppSharedGenericObject* ___1_arg2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 11324
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
